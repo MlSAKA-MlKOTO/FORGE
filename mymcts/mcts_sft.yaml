@@ -1,0 +1,11 @@
+# model_dir: "/home/v-qingczhang/containers/v-qingczhang/model/train_all_multi_turn_no_frag" 
+model_dir: "/home/v-qingczhang/workspace/sme_opt_utils/mymcts/SFM1B-GRPO/checkpoint-3700"
+tokenizer_dir: "/home/v-qingczhang/containers/v-qingczhang/model/train_all_multi_turn_no_frag"
+temperature: 0.8
+stop: [907,128001,128009]
+seed: 42
+max_depth: 8
+n_generate_sample: 6
+best_of: 6
+iterations: 8
+c_puct: 1.25

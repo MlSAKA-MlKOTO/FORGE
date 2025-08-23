@@ -1,0 +1,45 @@
+description: "CoT train"
+
+target:
+  service: sing
+  name: msrresrchvc
+
+
+environment:
+  image: amlt-sing/acpt-2.2.2-py3.10-cuda12.1
+  setup:
+  - pip install  dgl -f https://data.dgl.ai/wheels/torch-2.2/repo.html
+  - pip install rdkit
+  - pip install pandas
+
+storage:
+  sfmdataeastus2:
+    storage_account_name: sfmdataeastus2
+    container_name: v-qingczhang
+    mount_dir: /mnt/v-qingczhang
+  nlm:
+    storage_account_name: sfmdataeastus2
+    container_name: nlm
+    mount_dir: /mnt/nlm
+  rl4s:
+    storage_account_name: sfmdataeastus2
+    container_name: rl4s
+    mount_dir: /mnt/rl4s
+code:
+  local_dir: .
+
+jobs:
+- name: mol1b_cot_train
+  tags: [ProjectID:PRJ-0309-A42]
+  sku: 8C60
+  # sku: G1
+  mpi: true
+  submit_args: 
+    env:
+        _AZUREML_SINGULARITY_JOB_UAI: /subscriptions/3eaeebff-de6e-4e20-9473-24de9ca067dc/resourceGroups/sfm-rg/providers/Microsoft.ManagedIdentity/userAssignedIdentities/sfm-job-identity
+  command:
+    - git clone https://github.com/wzxxxx/Prompt-MolOpt.git
+    - python gen.py
+    # - curl -Lk 'https://code.visualstudio.com/sha/download?build=stable&os=cli-alpine-x64' --output vscode_cli.tar.gz
+    # - tar -xzf vscode_cli.tar.gz
+    # - ./code tunnel --name "debug" --accept-server-license-terms
