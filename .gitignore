@@ -4,6 +4,10 @@ __pycache__/
 sme_data/
 models/
 ./fragment_decoupling_analysis/models_chemberta
+./fragment_decoupling_analysis/data
+./fragment_decoupling_analysis/exp
+./fragment_decoupling_analysis/figures
+./deprecated
 */deprecated
 analysis/
 chembl_36
