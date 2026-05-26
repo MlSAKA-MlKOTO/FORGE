@@ -1,0 +1,31 @@
+# Stage 1 evaluation configuration
+
+# Model settings
+model_path: ../models/qwen/qwenatom+stage1_final_train
+base_model_path: ../models/qwen/qwenatom  # for comparison with untrained base
+
+# vLLM settings
+vllm:
+  tensor_parallel_size: 1
+  max_model_len: 8192
+  gpu_memory_utilization: 0.3
+
+# Generation settings
+generation:
+  temperature: 0       # greedy decoding for eval
+  max_tokens: 1024
+  top_p: 1.0
+
+# Test data
+test_data: ../sme_data/stage1_final_test.json
+
+# Evaluation settings
+max_samples_per_task: 500   # -1 for all samples
+batch_size: 256             # vLLM batch size
+seed: 42
+
+# Output
+output_dir: ./results
+
+# System prompt (same as training)
+system_prompt: "You are a chemist, you should think like a human expert and answer the question"

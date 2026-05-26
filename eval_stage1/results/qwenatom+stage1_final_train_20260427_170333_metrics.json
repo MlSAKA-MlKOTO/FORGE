@@ -1,0 +1,80 @@
+{
+  "decomposition": {
+    "precision": 0.9058434914500706,
+    "recall": 0.906957460405092,
+    "f1": 0.9061233210146264
+  },
+  "icl_ranking": {
+    "kendall_tau": 0.7532941473730945,
+    "spearman_rho": 0.7851790973732155,
+    "ndcg": 0.9686271127327838,
+    "top1_acc": 0.768,
+    "top3_acc": 0.8900000000000008,
+    "exact_match": 0.414,
+    "n_pred_frags": 6.722,
+    "n_gold_frags": 6.724
+  },
+  "icl_vulnerability": {
+    "exact_match": 0.722
+  },
+  "mmp_direct_ranking": {
+    "kendall_tau": 0.21612382812414038,
+    "spearman_rho": 0.2228856829196236,
+    "ndcg": 0.8947987440196293,
+    "top1_acc": 0.346,
+    "top3_acc": 0.6979999999999998,
+    "exact_match": 0.17,
+    "n_pred_frags": 6.812,
+    "n_gold_frags": 6.966
+  },
+  "mmp_direct_ranking_magnitude": {},
+  "mmp_direct_vulnerability": {
+    "exact_match": 0.332
+  },
+  "mmp_direct_vulnerability_magnitude": {},
+  "mmp_icl_no_desc_ranking": {
+    "kendall_tau": 0.5117182512063619,
+    "spearman_rho": 0.5357860438129585,
+    "ndcg": 0.9384579800677614,
+    "top1_acc": 0.59,
+    "top3_acc": 0.8253333333333339,
+    "exact_match": 0.4,
+    "n_pred_frags": 6.852,
+    "n_gold_frags": 6.972
+  },
+  "mmp_icl_no_desc_ranking_magnitude": {},
+  "mmp_icl_no_desc_vulnerability": {
+    "exact_match": 0.54
+  },
+  "mmp_icl_no_desc_vulnerability_magnitude": {},
+  "mmp_icl_with_desc_ranking": {
+    "kendall_tau": 0.5034107898918853,
+    "spearman_rho": 0.5212319707099344,
+    "ndcg": 0.9358351003771392,
+    "top1_acc": 0.594,
+    "top3_acc": 0.8040000000000004,
+    "exact_match": 0.41,
+    "n_pred_frags": 7.22,
+    "n_gold_frags": 7.302
+  },
+  "mmp_icl_with_desc_ranking_magnitude": {},
+  "mmp_icl_with_desc_vulnerability": {
+    "exact_match": 0.556
+  },
+  "mmp_icl_with_desc_vulnerability_magnitude": {},
+  "ranking": {
+    "kendall_tau": 0.7768549711726184,
+    "spearman_rho": 0.818884489916688,
+    "ndcg": 0.9728731553581708,
+    "top1_acc": 0.77,
+    "top3_acc": 0.9066666666666677,
+    "exact_match": 0.47,
+    "n_pred_frags": 6.238,
+    "n_gold_frags": 6.238
+  },
+  "ranking_magnitude": {},
+  "vulnerability": {
+    "exact_match": 0.87
+  },
+  "vulnerability_magnitude": {}
+}

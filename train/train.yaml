@@ -15,8 +15,8 @@ environment:
 storage:
   sfmdataeastus2:
     storage_account_name: sfmdataeastus2
-    container_name: v-qingczhang
-    mount_dir: /home/v-qingczhang/containers/v-qingczhang/
+    container_name: user
+    mount_dir: /home/user/containers/user/
   nlm:
     storage_account_name: sfmdataeastus2
     container_name: nlm

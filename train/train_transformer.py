@@ -14,13 +14,13 @@ wandb.init(project="Stage 1 - MolCoT -")
 # Training - prepare
 @dataclass
 class ModelArguments:
-    model_path: Optional[str]=field(default="/home/v-qingczhang/workspace/mol1b")
+    model_path: Optional[str]=field(default="/home/user/workspace/mol1b")
     padding_side: Optional[str]=field(default='right')
-    tokenizer_path: Optional[str]=field(default="/home/v-qingczhang/workspace/mol1b")
+    tokenizer_path: Optional[str]=field(default="/home/user/workspace/mol1b")
 
 @dataclass
 class DataArguments:
-    data_path: str = field(default="/home/v-qingczhang/workspace/Prompt-MolOpt/sme_opt_utils/data/step1_train.json", metadata={"help": "Path to the training data."})
+    data_path: str = field(default="/home/user/workspace/Prompt-MolOpt/sme_opt_utils/data/step1_train.json", metadata={"help": "Path to the training data."})
     template_variation: bool = field(default=True, metadata={"help": "whether to use template variation"})
 
 @dataclass
@@ -29,7 +29,7 @@ class TrainingArguments(transformers.TrainingArguments):
     optim: str = field(default="adamw_torch")
     model_max_length: int = field(default=4096,metadata={"help": "Maximum sequence length. Sequences will be right padded (and possibly truncated)."})
     flash_attn: bool = field(default=True)
-    output_dir: str = field(default="/home/v-qingczhang/workspace/Prompt-MolOpt/sme_opt_utils/output", metadata={"help": "The output directory where the model predictions and checkpoints will be written."})
+    output_dir: str = field(default="/home/user/workspace/Prompt-MolOpt/sme_opt_utils/output", metadata={"help": "The output directory where the model predictions and checkpoints will be written."})
     per_device_train_batch_size: int = 4
     remove_unused_columns: bool=False
 

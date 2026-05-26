@@ -1,16 +1,16 @@
 # property=ESOL
-# mnt="/mnt/v-qingczhang"
-mnt="/home/v-qingczhang/containers/v-qingczhang/"
+# mnt="/mnt/user"
+mnt="/home/user/containers/user/"
 # mol1b_inst="${mnt}/model/all_trainstage1"
 mol1b_inst="${mnt}/model/train_all_multi_turn_no_frag/"
 # datas=('BBBP_train' 'ESOL_train' 'lipop_train' 'hERG_train')
 # datas=('train_all_multi_turn_no_frag')
 datas=('subchange_data')
 
-# mol1b_inst="/home/v-qingczhang/containers/v-qingczhang/sme_trai/stage1_BBBP"
+# mol1b_inst="/home/user/containers/user/sme_trai/stage1_BBBP"
 # data_path="${mnt}/processed_molgraph/data/train_${data}.json"
-# output_dir="/home/v-qingczhang/workspace/Prompt-MolOpt/sme_opt_utils/output/${property}_single_opt_no_chain"
-# output_dir="/home/v-qingczhang/workspace/Prompt-MolOpt/sme_opt_utils/output/stage1_QED"
+# output_dir="/home/user/workspace/Prompt-MolOpt/sme_opt_utils/output/${property}_single_opt_no_chain"
+# output_dir="/home/user/workspace/Prompt-MolOpt/sme_opt_utils/output/stage1_QED"
 
 for data in "${datas[@]}"
 do
@@ -38,11 +38,11 @@ do
         --logging_steps 1 \
         --tf32 True \
         --deepspeed "ds_config.json"
-        # --data_path "/home/v-qingczhang/workspace/Prompt-MolOpt/sme_opt_utils/data/stage1/${property}_train.json"
+        # --data_path "/home/user/workspace/Prompt-MolOpt/sme_opt_utils/data/stage1/${property}_train.json"
 done
 
 # output_dir="${mnt}/model/subchange"
-# data_path="/home/v-qingczhang/workspace/sme_opt_utils/data/subchange_data.json"
+# data_path="/home/user/workspace/sme_opt_utils/data/subchange_data.json"
 # torchrun --nproc_per_node 1\
 #         train_transformer.py \
 #         --bf16 True \

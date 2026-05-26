@@ -1,0 +1,9 @@
+{
+    "fsdp_version": 2,
+    "fsdp_transformer_layer_cls_to_wrap": ["Qwen3DecoderLayer"],
+    "fsdp_state_dict_type": "FULL_STATE_DICT",
+    "min_num_params": 0,
+    "xla": false,
+    "xla_fsdp_v2": false,
+    "xla_fsdp_grad_ckpt": false
+}

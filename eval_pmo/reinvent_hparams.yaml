@@ -1,0 +1,58 @@
+# REINVENT-style RL config for ChemLactica test-time training
+# Usage: python reinvent_optimize.py --config_default reinvent_hparams.yaml --output_dir result/reinvent
+
+checkpoint_path: ../models/qwen/qwenatom+stage1_final_train+stage2_fianl_train
+tokenizer_path: ../models/qwen/qwenatom+stage1_final_train+stage2_fianl_train
+pool_size: 10
+num_similars: 5
+num_gens_per_iter: 20
+device: cuda:1       # agent (训练) + 生成
+prior_device: cuda:1   # prior (冻结, 只做 forward)   
+sim_range: [0.4, 0.9]
+generation_batch_size: 20
+generation_temperature: [1.0, 1.5]
+max_oracle_calls: 1000
+max_context_length: 4096
+
+generation_config:
+  repetition_penalty: 1.0
+  max_new_tokens: 200
+  do_sample: true
+
+seeds: [1]
+oracle_names:
+  # - "qed" 
+  # - "jnk3" 
+  # - "drd2" 
+  # - "gsk3b" 
+  # - "isomers_c9h10n2o2pf2cl" 
+  # - "perindopril_mpo" 
+  # - "sitagliptin_mpo"
+  # - "ranolazine_mpo" 
+  # - "thiothixene_rediscovery" 
+  # - "mestranol_similarity" 
+  # - "albuterol_similarity" 
+  # - "amlodipine_mpo" 
+  # - "celecoxib_rediscovery" 
+  # - "deco_hop" 
+  # - "fexofenadine_mpo" 
+  # - "isomers_c7h8n2o2" 
+  # - "median1" 
+  - "median2" 
+  # - "osimertinib_mpo" 
+  # - "scaffold_hop" 
+  # - "troglitazone_rediscovery" 
+  # - "zaleplon_mpo"
+
+# REINVENT-specific hyperparameters
+reinvent:
+  sigma: 60              # reward scaling factor
+  top_k: 32              # molecules per gradient step
+  replay_buffer_size: 100 # max unique molecules in buffer
+  replay_sample_size: 8   # samples drawn from buffer per step
+  lambda_penalty: 0.5     # entropy regularization weight
+  learning_rate: 0.00001
+  max_grad_norm: 1.0
+  micro_batch_size: 2        # RL loss 计算
+  gen_micro_batch_size: 50    # 生成 (只做 forward, 可以稍大)
+  

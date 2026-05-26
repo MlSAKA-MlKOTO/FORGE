@@ -1,0 +1,41 @@
+# ICL config for the genmol lead-optimization task.
+# Uses the same Qwen-mol checkpoint as reinvent_qwen_hparams.yaml.
+#
+# Usage:
+#   python -m scripts.exps.lead.lead_icl \
+#       --config_default scripts/exps/lead/lead_icl_hparams.yaml \
+#       --output_dir scripts/exps/lead/results
+
+checkpoint_path: /data/qingczhang/molecule/SME/models/qwen/qwenatom+stage1_final_train+stage2_fianl_train
+tokenizer_path: /data/qingczhang/molecule/SME/models/qwen/qwenatom+stage1_final_train+stage2_fianl_train
+
+device: cuda:0
+
+# Lead-task settings
+# targets: ['parp1' , 'fa7' ,'5ht1b', 'braf' , 'jak2']            # any of parp1 / fa7 / 5ht1b / braf / jak2
+targets: ['5ht1b']
+start_mol_idx: 0              # 0..2 (which row in actives.csv)
+sim_thr: 0.4
+seeds: [0]
+ds_max: 15.0                  # normalize -DS to [0,1] via score = clip(-ds, 0, ds_max) / ds_max
+
+# ICL / generation
+n_demos: 5
+pool_size: 100
+icl_min_pairs: 10             # use direct prompt until this many good pairs collected
+num_iter: 10                  # number of generate→score iterations
+num_gen: 200                  # molecules generated per iteration
+max_oracle_calls: 1000        # hard budget; loop ends when reached
+generation_temperature: [1.0, 1.5]
+max_context_length: 4096
+
+generation_config:
+  repetition_penalty: 1.0
+  max_new_tokens: 200
+  do_sample: true
+
+# Pool / batching
+reinvent:
+  top_k: 100
+  micro_batch_size: 4
+  gen_micro_batch_size: 50

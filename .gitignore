@@ -1,16 +1,32 @@
 # Byte-compiled / optimized / DLL files
 __pycache__/
-*.py[cod]
-*$py.class
 .vscode/
-test.ipynb
 sme_data/
 models/
-*/__pycache__/
+./fragment_decoupling_analysis/models_chemberta
+*/deprecated
+analysis/
+chembl_36
+_genmol/
+_mol-opt/
+*/__pycache__
+*/.claude
+*/wandb/
 Prompt-MolOpt
+mymcts/
+paperwork/
+repos/
+property_prediction/
+cache
+*.out
+*.pkl
+*.csv
 # C extensions
-*.so
 
+
+
+*.so
+# repos/
 # Distribution / packaging
 .Python
 build/
