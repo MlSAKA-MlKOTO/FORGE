@@ -85,10 +85,10 @@ def tokenize_function(example,train=True):
     )
     labels = [-100] * len(instruction["input_ids"]) + response["input_ids"] + [tokenizer.eos_token_id]
 
-    input_ids=torch.tensor(input_ids, dtype=torch.long)[:3072]
-    attention_mask=torch.tensor(attention_mask, dtype=torch.long)[:3072]
-    labels=torch.tensor(labels, dtype=torch.long)[:3072]
-    import pdb;pdb.set_trace()
+    input_ids=torch.tensor(input_ids, dtype=torch.long)[:2048]
+    attention_mask=torch.tensor(attention_mask, dtype=torch.long)[:2048]
+    labels=torch.tensor(labels, dtype=torch.long)[:2048]
+    # import pdb;pdb.set_trace()
     return dict(input_ids=input_ids,attention_mask=attention_mask,labels=labels)
 
 class DataCollator:

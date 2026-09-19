@@ -1,7 +1,13 @@
 from openai import OpenAI
+# client = OpenAI(
+# base_url="http://localhost:8000/v1",
+# api_key="token-abc123",
+# )
+key='sk-sp-djI.iw9r0iGXxJdwkgT9oj046thLFjZn793ynXcEcK4qNO7p7mqBYdDGPu_4ejOD4ZzH4MJGvTR4FtGurqe2Do-Xk1NP-Xc9-zYqPrUBs5WOAe6aooimi0T6QWSkVtP_xTtR5kaUA8BliYNLkZuvPxO3Gnb0aoEdswi6N15MoQGBL80.MEUCIQD0ulae8SNpxFHh5Iwis6vwWM78UCuzZOukDqfBNxZgTgIgeJaxJRMEw2bCbJqwp-2_0kkDWo_xl203EPGYVWsfr_o'
+# 初始化客户端，填入你的 Base URL 和想要使用的 Key
 client = OpenAI(
-base_url="http://localhost:8000/v1",
-api_key="token-abc123",
+    base_url="https://token-plan.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+    api_key=key  # 这里换成 user-1 到 user-5 的任意一个
 )
 import re
 import json
@@ -13,7 +19,8 @@ import main.molleo.crossover as co, main.molleo.mutate as mu
 # openai.api_key = ""
 import random
 MINIMUM = 1e-10
-MODEL='openai/gpt-oss-20b'
+# MODEL='openai/gpt-oss-20b'
+MODEL='deepseek-v4-flash'
 # MODEL='Qwen/Qwen3-30B-A3B-GPTQ-Int4'
 def query_LLM(question, model=MODEL, temperature=1.0):
     message = [{"role": "system", "content": "You are a helpful agent who can answer the question based on your molecule knowledge."}]

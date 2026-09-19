@@ -56,6 +56,7 @@ def main():
     parser.add_argument('--output_dir', default='../sme_data')
     parser.add_argument('--total_samples', type=int, default=2000000,
                         help='Target total training samples')
+    parser.add_argument('--seed', type=int, default=None)
 
     # Ratios (should sum to ~1.0)
     parser.add_argument('--ratio_rdkit_ranking', type=float, default=0.25)
@@ -66,6 +67,8 @@ def main():
     # Remaining 20% goes to additional GNN ranking/decomp
 
     args = parser.parse_args()
+    if args.seed is not None:
+        random.seed(args.seed)
     os.makedirs(args.output_dir, exist_ok=True)
 
     # --- Load all data ---

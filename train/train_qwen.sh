@@ -1,12 +1,20 @@
+#!/bin/bash
+#SBATCH --job-name=train_qwen
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=4         # 建议：12个任务同时跑，不要每个申请90核，按需分配即可
+#SBATCH --gres=gpu:1         
+
 # property=ESOL 
 model="qwenatom"
 # model="../models/qwen/stage2_chembl_opt_train"
 # model="stage1_final_train"
 # model='stage1_final_train+stage15_chembl_pred_train'
 # datas=('train_drd_qed_frag')
-# datas=('train_stage2_all_no_frag2')
-# datas=('train_drd_qed_e2e' 'train_drd_qed_frag')
-
+# datas=('stage2_final_shufflefrag_train')
+# datas=('stage2_fianl_train')
+# datas=('train_drd_qed_frag')
+datas=('stage1_final_train')
 # For stage1
 # datas=('stage1_final_train')
 # For stage2
@@ -14,7 +22,7 @@ model="qwenatom"
 
 
 [ -z "${MLP_WORKER_0_HOST}" ] && MLP_WORKER_0_HOST=127.0.0.1 # master IP address
-[ -z "${MLP_WORKER_0_PORT}" ] && MLP_WORKER_0_PORT=1252 # master port number
+[ -z "${MLP_WORKER_0_PORT}" ] && MLP_WORKER_0_PORT=1253 # master port number
 [ -z "${MLP_ROLE_INDEX}" ] && MLP_ROLE_INDEX=0 # current worker index
 [ -z "${MLP_WORKER_NUM}" ] && MLP_WORKER_NUM=1 # t
 
@@ -39,10 +47,10 @@ echo "DISTRIBUTED_ARGS: ${DISTRIBUTED_ARGS}"
 for data in "${datas[@]}"
 do
     echo "Processing ${data}"
-    data_path="../sme_data/${data}.json"
-    output_dir="../models/qwen/${model}+${data}"
+    data_path="../sme_data/leakage_free_v3/${data}.json"
+    output_dir="../models/qwen/clean${model}+${data}"
     model_dir="../models/qwen/${model}"
-    CUDA_VISIBLE_DEVICES=0 torchrun ${DISTRIBUTED_ARGS} \
+    torchrun ${DISTRIBUTED_ARGS} \
         train_qwen.py \
         --wandb_offline True \
         --bf16 True \
@@ -50,10 +58,10 @@ do
         --tokenizer_path $model_dir \
         --output_dir $output_dir \
         --data_path $data_path \
-        --num_train_epochs 1 \
-        --per_device_train_batch_size 2 \
+        --num_train_epochs 3 \
+        --per_device_train_batch_size 2\
         --per_device_eval_batch_size 1 \
-        --gradient_accumulation_steps 1 \
+        --gradient_accumulation_steps 4 \
         --save_strategy steps \
         --save_steps 5000 \
         --save_total_limit 20 \

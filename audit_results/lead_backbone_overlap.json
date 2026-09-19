@@ -1,0 +1,1531 @@
+{
+  "limitations": [
+    "ChEMBL IDs are not retained in final training JSON",
+    "Text alias hits are not definitive target assignments",
+    "PMO bioactivity oracle training data and non-literal MPO targets are not compared",
+    "Only docking seeds are used for structure overlap"
+  ],
+  "targets": {
+    "drd2": [
+      {
+        "tid": 72,
+        "chembl_id": "CHEMBL217",
+        "name": "D(2) dopamine receptor",
+        "type": "SINGLE PROTEIN",
+        "organism": "Homo sapiens",
+        "primary_human_target": true,
+        "component_synonyms": [
+          {
+            "name": "DRD2",
+            "type": "GENE_SYMBOL"
+          },
+          {
+            "name": "D(2) dopamine receptor",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "Dopamine D2 receptor",
+            "type": "UNIPROT"
+          }
+        ],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 11344,
+        "chembl_id": "CHEMBL2703",
+        "name": "D(2) dopamine receptor",
+        "type": "SINGLE PROTEIN",
+        "organism": "Canis lupus familiaris",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 11426,
+        "chembl_id": "CHEMBL3998",
+        "name": "D(2) dopamine receptor",
+        "type": "SINGLE PROTEIN",
+        "organism": "Bos taurus",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 11427,
+        "chembl_id": "CHEMBL3427",
+        "name": "D(2) dopamine receptor",
+        "type": "SINGLE PROTEIN",
+        "organism": "Mus musculus",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 14037,
+        "chembl_id": "CHEMBL339",
+        "name": "D(2) dopamine receptor",
+        "type": "SINGLE PROTEIN",
+        "organism": "Rattus norvegicus",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 100027,
+        "chembl_id": "CHEMBL5456",
+        "name": "D(2) dopamine receptor",
+        "type": "SINGLE PROTEIN",
+        "organism": "Chlorocebus aethiops",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 104886,
+        "chembl_id": "CHEMBL2097175",
+        "name": "Dopamine D2 receptor/Serotonin 2 (5-HT2) receptor",
+        "type": "SELECTIVITY GROUP",
+        "organism": "Rattus norvegicus",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 104906,
+        "chembl_id": "CHEMBL2109245",
+        "name": "Dopamine D2 receptor/Serotonin 2 (5-HT2) receptor",
+        "type": "SELECTIVITY GROUP",
+        "organism": "Mus musculus",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 104984,
+        "chembl_id": "CHEMBL2111460",
+        "name": "Dopamine D2 receptor and serotonin 1a receptor",
+        "type": "SELECTIVITY GROUP",
+        "organism": "Homo sapiens",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 104994,
+        "chembl_id": "CHEMBL2111468",
+        "name": "Dopamine D2 receptor and serotonin 2a receptor",
+        "type": "SELECTIVITY GROUP",
+        "organism": "Homo sapiens",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 105102,
+        "chembl_id": "CHEMBL2111406",
+        "name": "Dopamine D2 receptor and Serotonin 2a receptor (D2 and 5HT2a)",
+        "type": "SELECTIVITY GROUP",
+        "organism": "Rattus norvegicus",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 118327,
+        "chembl_id": "CHEMBL4296096",
+        "name": "D(2) dopamine receptor/Metabotropic glutamate receptor 5",
+        "type": "PROTEIN COMPLEX",
+        "organism": "Homo sapiens",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      }
+    ],
+    "5ht1b": [
+      {
+        "tid": 106,
+        "chembl_id": "CHEMBL1898",
+        "name": "5-hydroxytryptamine receptor 1B",
+        "type": "SINGLE PROTEIN",
+        "organism": "Homo sapiens",
+        "primary_human_target": true,
+        "component_synonyms": [
+          {
+            "name": "HTR1B",
+            "type": "GENE_SYMBOL"
+          },
+          {
+            "name": "HTR1DB",
+            "type": "GENE_SYMBOL_OTHER"
+          },
+          {
+            "name": "5-HT-1B",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "5-HT-1D-beta",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "5-HT1B",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "5-hydroxytryptamine receptor 1B",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "S12",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "Serotonin 1D beta receptor",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "Serotonin receptor 1B",
+            "type": "UNIPROT"
+          }
+        ],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 10577,
+        "chembl_id": "CHEMBL3459",
+        "name": "5-hydroxytryptamine receptor 1B",
+        "type": "SINGLE PROTEIN",
+        "organism": "Rattus norvegicus",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 17105,
+        "chembl_id": "CHEMBL4104",
+        "name": "5-hydroxytryptamine receptor 1B",
+        "type": "SINGLE PROTEIN",
+        "organism": "Sus scrofa",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 101298,
+        "chembl_id": "CHEMBL5717",
+        "name": "5-hydroxytryptamine receptor 1B",
+        "type": "SINGLE PROTEIN",
+        "organism": "Oryctolagus cuniculus",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 105571,
+        "chembl_id": "CHEMBL2304408",
+        "name": "5-hydroxytryptamine receptor 1B",
+        "type": "SINGLE PROTEIN",
+        "organism": "Gorilla gorilla",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 109997,
+        "chembl_id": "CHEMBL3707466",
+        "name": "5-hydroxytryptamine receptor 1B",
+        "type": "SINGLE PROTEIN",
+        "organism": "Cricetulus griseus",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 110652,
+        "chembl_id": "CHEMBL3708691",
+        "name": "5-hydroxytryptamine receptor 1B",
+        "type": "SINGLE PROTEIN",
+        "organism": "Mus musculus",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 120637,
+        "chembl_id": "CHEMBL5169098",
+        "name": "5-hydroxytryptamine receptor 1B",
+        "type": "SINGLE PROTEIN",
+        "organism": "Cavia porcellus",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      }
+    ],
+    "gsk3b": [
+      {
+        "tid": 10197,
+        "chembl_id": "CHEMBL262",
+        "name": "Glycogen synthase kinase-3 beta",
+        "type": "SINGLE PROTEIN",
+        "organism": "Homo sapiens",
+        "primary_human_target": true,
+        "component_synonyms": [
+          {
+            "name": "GSK3B",
+            "type": "GENE_SYMBOL"
+          },
+          {
+            "name": "GSK-3 beta",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "Glycogen synthase kinase-3 beta",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "Serine/threonine-protein kinase GSK3B",
+            "type": "UNIPROT"
+          }
+        ],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 20084,
+        "chembl_id": "CHEMBL3669",
+        "name": "Glycogen synthase kinase-3 beta",
+        "type": "SINGLE PROTEIN",
+        "organism": "Rattus norvegicus",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 103169,
+        "chembl_id": "CHEMBL1075321",
+        "name": "Glycogen synthase kinase-3 beta",
+        "type": "SINGLE PROTEIN",
+        "organism": "Mus musculus",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 109969,
+        "chembl_id": "CHEMBL3638364",
+        "name": "Glycogen synthase kinase-3 beta splice variant X1",
+        "type": "SINGLE PROTEIN",
+        "organism": "Bos taurus",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 117022,
+        "chembl_id": "CHEMBL3883309",
+        "name": "Axin-1/Glycogen synthase kinase-3 beta",
+        "type": "PROTEIN-PROTEIN INTERACTION",
+        "organism": "Homo sapiens",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 120306,
+        "chembl_id": "CHEMBL4802033",
+        "name": "Protein cereblon/Glycogen synthase kinase-3 beta",
+        "type": "PROTEIN-PROTEIN INTERACTION",
+        "organism": "Rattus norvegicus",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 123192,
+        "chembl_id": "CHEMBL6067425",
+        "name": "GSK3B-interacting protein",
+        "type": "SINGLE PROTEIN",
+        "organism": "Homo sapiens",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      }
+    ],
+    "jak2": [
+      {
+        "tid": 10938,
+        "chembl_id": "CHEMBL2971",
+        "name": "Tyrosine-protein kinase JAK2",
+        "type": "SINGLE PROTEIN",
+        "organism": "Homo sapiens",
+        "primary_human_target": true,
+        "component_synonyms": [
+          {
+            "name": "JAK2",
+            "type": "GENE_SYMBOL"
+          },
+          {
+            "name": "JAK-2",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "Janus kinase 2",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "Tyrosine-protein kinase JAK2",
+            "type": "UNIPROT"
+          }
+        ],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 102924,
+        "chembl_id": "CHEMBL1075225",
+        "name": "Tyrosine-protein kinase JAK2",
+        "type": "SINGLE PROTEIN",
+        "organism": "Rattus norvegicus",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 103845,
+        "chembl_id": "CHEMBL1649049",
+        "name": "Tyrosine-protein kinase JAK2",
+        "type": "SINGLE PROTEIN",
+        "organism": "Mus musculus",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 107918,
+        "chembl_id": "CHEMBL3038492",
+        "name": "JAK2/JAK1",
+        "type": "PROTEIN COMPLEX",
+        "organism": "Homo sapiens",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 108404,
+        "chembl_id": "CHEMBL3301390",
+        "name": "JAK1/JAK2/TYK2",
+        "type": "PROTEIN COMPLEX",
+        "organism": "Homo sapiens",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 108406,
+        "chembl_id": "CHEMBL3301392",
+        "name": "JAK2/TYK2",
+        "type": "PROTEIN COMPLEX",
+        "organism": "Homo sapiens",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 117186,
+        "chembl_id": "CHEMBL3885642",
+        "name": "TYK2/JAK1/JAK2",
+        "type": "PROTEIN FAMILY",
+        "organism": "Mus musculus",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 117193,
+        "chembl_id": "CHEMBL3885649",
+        "name": "Tyrosine-protein kinase JAK1/JAK2",
+        "type": "PROTEIN FAMILY",
+        "organism": "Mus musculus",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 119869,
+        "chembl_id": "CHEMBL4630750",
+        "name": "E3 ubiquitin-protein ligase XIAP/JAK2",
+        "type": "PROTEIN-PROTEIN INTERACTION",
+        "organism": "Homo sapiens",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 120203,
+        "chembl_id": "CHEMBL4742263",
+        "name": "Protein cereblon/Tyrosine-protein kinase JAK2",
+        "type": "PROTEIN-PROTEIN INTERACTION",
+        "organism": "Homo sapiens",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 120308,
+        "chembl_id": "CHEMBL4802035",
+        "name": "JAK2/JAK3",
+        "type": "PROTEIN FAMILY",
+        "organism": "Homo sapiens",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 121515,
+        "chembl_id": "CHEMBL5482983",
+        "name": "JAK2-STAT3",
+        "type": "PROTEIN COMPLEX",
+        "organism": "Homo sapiens",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      }
+    ],
+    "jnk3": [
+      {
+        "tid": 11408,
+        "chembl_id": "CHEMBL2637",
+        "name": "Mitogen-activated protein kinase 10",
+        "type": "SINGLE PROTEIN",
+        "organism": "Homo sapiens",
+        "primary_human_target": true,
+        "component_synonyms": [
+          {
+            "name": "MAPK10",
+            "type": "GENE_SYMBOL"
+          },
+          {
+            "name": "JNK3",
+            "type": "GENE_SYMBOL_OTHER"
+          },
+          {
+            "name": "JNK3A",
+            "type": "GENE_SYMBOL_OTHER"
+          },
+          {
+            "name": "PRKM10",
+            "type": "GENE_SYMBOL_OTHER"
+          },
+          {
+            "name": "SAPK1B",
+            "type": "GENE_SYMBOL_OTHER"
+          },
+          {
+            "name": "MAP kinase 10",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "MAP kinase p49 3F12",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "MAPK 10",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "Mitogen-activated protein kinase 10",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "SAPK1b",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "Stress-activated protein kinase 1b",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "Stress-activated protein kinase JNK3",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "c-Jun N-terminal kinase 3",
+            "type": "UNIPROT"
+          }
+        ],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 20110,
+        "chembl_id": "CHEMBL4092",
+        "name": "Mitogen-activated protein kinase 10",
+        "type": "SINGLE PROTEIN",
+        "organism": "Rattus norvegicus",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 105653,
+        "chembl_id": "CHEMBL2331057",
+        "name": "Mitogen-activated protein kinase 10",
+        "type": "SINGLE PROTEIN",
+        "organism": "Mus musculus",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 107928,
+        "chembl_id": "CHEMBL3038502",
+        "name": "JNK2/JNK3",
+        "type": "PROTEIN FAMILY",
+        "organism": "Homo sapiens",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 117146,
+        "chembl_id": "CHEMBL3885602",
+        "name": "Mitogen-activated protein kinase 10/Receptor-interacting serine/threonine-protein kinase 1",
+        "type": "PROTEIN FAMILY",
+        "organism": "Homo sapiens",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      }
+    ],
+    "parp1": [
+      {
+        "tid": 11663,
+        "chembl_id": "CHEMBL3105",
+        "name": "Poly [ADP-ribose] polymerase 1",
+        "type": "SINGLE PROTEIN",
+        "organism": "Homo sapiens",
+        "primary_human_target": true,
+        "component_synonyms": [
+          {
+            "name": "PARP1",
+            "type": "GENE_SYMBOL"
+          },
+          {
+            "name": "ADPRT",
+            "type": "GENE_SYMBOL_OTHER"
+          },
+          {
+            "name": "PPOL",
+            "type": "GENE_SYMBOL_OTHER"
+          },
+          {
+            "name": "Synonyms=ADPRT",
+            "type": "GENE_SYMBOL_OTHER"
+          },
+          {
+            "name": "ADP-ribosyltransferase diphtheria toxin-like 1",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "ADPRT 1",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "ARTD1",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "DNA ADP-ribosyltransferase PARP1",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "NAD(+) ADP-ribosyltransferase 1",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "NT-PARP-1",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "PARP-1",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "Poly [ADP-ribose] polymerase 1",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "Poly [ADP-ribose] polymerase 1, 24-kDa form",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "Poly [ADP-ribose] polymerase 1, 28-kDa form",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "Poly [ADP-ribose] polymerase 1, 89-kDa form",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "Poly [ADP-ribose] polymerase 1, processed C-terminus",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "Poly [ADP-ribose] polymerase 1, processed N-terminus",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "Poly[ADP-ribose] synthase 1",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "Protein poly-ADP-ribosyltransferase PARP1",
+            "type": "UNIPROT"
+          }
+        ],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 11832,
+        "chembl_id": "CHEMBL3740",
+        "name": "Poly [ADP-ribose] polymerase 1",
+        "type": "SINGLE PROTEIN",
+        "organism": "Mus musculus",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 100626,
+        "chembl_id": "CHEMBL4664",
+        "name": "Poly [ADP-ribose] polymerase 1",
+        "type": "SINGLE PROTEIN",
+        "organism": "Rattus norvegicus",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 101289,
+        "chembl_id": "CHEMBL5691",
+        "name": "Poly [ADP-ribose] polymerase 1",
+        "type": "SINGLE PROTEIN",
+        "organism": "Bos taurus",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 105627,
+        "chembl_id": "CHEMBL2321638",
+        "name": "Poly [ADP-ribose] polymerase 1",
+        "type": "SINGLE PROTEIN",
+        "organism": "Cricetulus griseus",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 120211,
+        "chembl_id": "CHEMBL4742271",
+        "name": "Protein cereblon/PARP1",
+        "type": "PROTEIN-PROTEIN INTERACTION",
+        "organism": "Homo sapiens",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 120260,
+        "chembl_id": "CHEMBL4748223",
+        "name": "von Hippel-Lindau disease tumor suppressor/PARP1",
+        "type": "PROTEIN-PROTEIN INTERACTION",
+        "organism": "Homo sapiens",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      }
+    ],
+    "fa7": [
+      {
+        "tid": 12000,
+        "chembl_id": "CHEMBL3991",
+        "name": "Coagulation factor VII",
+        "type": "SINGLE PROTEIN",
+        "organism": "Homo sapiens",
+        "primary_human_target": true,
+        "component_synonyms": [
+          {
+            "name": "F7",
+            "type": "GENE_SYMBOL"
+          },
+          {
+            "name": "Coagulation factor VII",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "Factor VII heavy chain",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "Factor VII light chain",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "INN=Eptacog alfa",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "Proconvertin",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "SPCA",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "Serum prothrombin conversion accelerator",
+            "type": "UNIPROT"
+          }
+        ],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 104778,
+        "chembl_id": "CHEMBL2095194",
+        "name": "Coagulation factor VII/tissue factor",
+        "type": "PROTEIN COMPLEX",
+        "organism": "Homo sapiens",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 104919,
+        "chembl_id": "CHEMBL2111412",
+        "name": "Coagulation factor VII and X",
+        "type": "SELECTIVITY GROUP",
+        "organism": "Homo sapiens",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 105006,
+        "chembl_id": "CHEMBL2111477",
+        "name": "Thrombin and coagulation factor VII",
+        "type": "SELECTIVITY GROUP",
+        "organism": "Homo sapiens",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 109511,
+        "chembl_id": "CHEMBL3351187",
+        "name": "Coagulation factor VII",
+        "type": "SINGLE PROTEIN",
+        "organism": "Oryctolagus cuniculus",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      }
+    ],
+    "braf": [
+      {
+        "tid": 100126,
+        "chembl_id": "CHEMBL5145",
+        "name": "Serine/threonine-protein kinase B-raf",
+        "type": "SINGLE PROTEIN",
+        "organism": "Homo sapiens",
+        "primary_human_target": true,
+        "component_synonyms": [
+          {
+            "name": "BRAF",
+            "type": "GENE_SYMBOL"
+          },
+          {
+            "name": "BRAF1",
+            "type": "GENE_SYMBOL_OTHER"
+          },
+          {
+            "name": "RAFB1",
+            "type": "GENE_SYMBOL_OTHER"
+          },
+          {
+            "name": "Proto-oncogene B-Raf",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "Serine/threonine-protein kinase B-raf",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "p94",
+            "type": "UNIPROT"
+          },
+          {
+            "name": "v-Raf murine sarcoma viral oncogene homolog B1",
+            "type": "UNIPROT"
+          }
+        ],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 105657,
+        "chembl_id": "CHEMBL2331061",
+        "name": "Serine/threonine-protein kinase B-raf",
+        "type": "SINGLE PROTEIN",
+        "organism": "Mus musculus",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 117759,
+        "chembl_id": "CHEMBL4106189",
+        "name": "BRAF/CRAF",
+        "type": "PROTEIN COMPLEX",
+        "organism": "Homo sapiens",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 119404,
+        "chembl_id": "CHEMBL4523687",
+        "name": "Protein cereblon/BRAF",
+        "type": "PROTEIN-PROTEIN INTERACTION",
+        "organism": "Homo sapiens",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      },
+      {
+        "tid": 121062,
+        "chembl_id": "CHEMBL5291967",
+        "name": "von Hippel-Lindau disease tumor suppressor/BRAF",
+        "type": "PROTEIN-PROTEIN INTERACTION",
+        "organism": "Homo sapiens",
+        "primary_human_target": false,
+        "component_synonyms": [],
+        "legacy_filter_matches": false
+      }
+    ]
+  },
+  "references": {
+    "parp1:0": {
+      "smiles": "CN(C)Cc3ccc2c(CNC(=O)c1cccn12)c3"
+    },
+    "parp1:1": {
+      "smiles": "COc1[nH]c3cccc2C(=O)NCCc1c23"
+    },
+    "parp1:2": {
+      "smiles": "O/N=C/c1cn3CCNC(=O)c2cccc1c23"
+    },
+    "fa7:3": {
+      "smiles": "CC(C)CCN(Cc2ccc1ccc(C(N)=N)cc1c2)C(=O)c3cccc4ccccc34"
+    },
+    "fa7:4": {
+      "smiles": "N[C@H](Cc1ccccc1)C(=O)N2CCC[C@H]2C(=O)N[C@H](CCl)CCCN=C(N)N"
+    },
+    "fa7:5": {
+      "smiles": "CC(C)Nc3ccc(c1cc(N)cc(C(O)=O)c1)n(CC(=O)NCc2ccc(C(N)=N)cc2)c3=O"
+    },
+    "5ht1b:6": {
+      "smiles": "Cc1nc(-c2ccc(-c3ccc(C(=O)N4CCc5cc6c(cc54)[C@]4(CC[N@H+](C)CC4)CO6)cc3)c(C)c2)no1"
+    },
+    "5ht1b:7": {
+      "smiles": "FC(F)(F)c1cccc(N2CC[NH2+]CC2)c1"
+    },
+    "5ht1b:8": {
+      "smiles": "C1=CC2=NC=C(CCCN3CC[NH+](CCc4ccccc4)CC3)[C@H]2C=C1n1cnnc1"
+    },
+    "braf:9": {
+      "smiles": "CCN(CC)CCNC(=O)c3cnn4c(c2cccc(NC(=O)Nc1ccc(Cl)c(C(F)(F)F)c1)c2)ccnc34"
+    },
+    "braf:10": {
+      "smiles": "FC(F)(F)c4cc(NC(=O)Nc3ccc(Oc2ccnc(C(=O)NCCN1CCOCC1)c2)cc3)ccc4Cl"
+    },
+    "braf:11": {
+      "smiles": "FC(F)(F)c4cc(NC(=O)Nc3ccc(Oc2ccnc(C(=O)Nc1cccnc1)c2)cc3)ccc4Cl"
+    },
+    "jak2:12": {
+      "smiles": "OCCCCc2nc1ccccc1c4ncnc3[nH]cc2c34"
+    },
+    "jak2:13": {
+      "smiles": "COC(=O)CC2Nc1ccccc1c3ccnc4[nH]cc2c34"
+    },
+    "jak2:14": {
+      "smiles": "Oc5ccc(C2NC(=O)c1ccccc1c3ccnc4[nH]cc2c34)c(F)c5"
+    }
+  },
+  "training": {
+    "/data/qingczhang/molecule/SME/sme_data/stage1_final_train.json": {
+      "rows": 2000000,
+      "task_counts": {
+        "ranking": 544080,
+        "molecule_design": 300000,
+        "decomposition": 200000,
+        "mmp_icl_no_desc_ranking": 85088,
+        "ranking_magnitude": 130979,
+        "mmp_icl_with_desc_ranking_magnitude": 76382,
+        "mmp_direct_vulnerability_magnitude": 10306,
+        "vulnerability": 81066,
+        "mmp_direct_ranking_magnitude": 30255,
+        "mmp_icl_with_desc_ranking": 142084,
+        "mmp_icl_no_desc_vulnerability": 28516,
+        "mmp_icl_with_desc_vulnerability": 47828,
+        "mmp_icl_no_desc_ranking_magnitude": 45647,
+        "mmp_icl_with_desc_vulnerability_magnitude": 25654,
+        "vulnerability_magnitude": 43875,
+        "mmp_direct_vulnerability": 18812,
+        "icl_ranking": 87731,
+        "mmp_direct_ranking": 57299,
+        "icl_vulnerability": 29118,
+        "mmp_icl_no_desc_vulnerability_magnitude": 15280
+      },
+      "text_hits": {
+        "drd2": 374,
+        "jak2": 388,
+        "parp1": 563,
+        "braf": 187,
+        "jnk3": 197,
+        "fa7": 139,
+        "5ht1b": 209,
+        "gsk3b": 234
+      },
+      "molecules": 2214020,
+      "invalid_or_fragments": 14989346,
+      "exact_stereo": {
+        "braf:9": 7,
+        "jak2:13": 1,
+        "jak2:14": 4
+      },
+      "exact_no_stereo": {
+        "5ht1b:6": 1,
+        "braf:9": 7,
+        "jak2:13": 1,
+        "jak2:14": 4
+      },
+      "scaffold": {
+        "fa7:4": 482,
+        "5ht1b:6": 1,
+        "braf:9": 18,
+        "5ht1b:7": 16,
+        "jak2:13": 1,
+        "jak2:14": 6
+      },
+      "examples": {
+        "fa7:4": [
+          {
+            "row": 2794,
+            "task": "ranking",
+            "field": "input",
+            "match": "scaffold",
+            "smiles": "COC(=O)[C@@]1(F)CCN(C(=O)CCc2cc(C)c(O)c(C)c2)C1"
+          },
+          {
+            "row": 8055,
+            "task": "ranking",
+            "field": "input",
+            "match": "scaffold",
+            "smiles": "N#C[C@@H]1CCCN1C(=O)[C@@H](N)Cc1cccc(F)c1"
+          },
+          {
+            "row": 9809,
+            "task": "molecule_design",
+            "field": "output",
+            "match": "scaffold",
+            "smiles": "NC(N)=NCCC[C@@H](NC(=O)[C@H]1CCCN1C(=O)[C@H](N)Cc1ccccc1)C(=O)CCl"
+          },
+          {
+            "row": 12039,
+            "task": "vulnerability_magnitude",
+            "field": "input",
+            "match": "scaffold",
+            "smiles": "CCN[C@@H]1CN(C(=O)CCc2ccc(Cl)cc2)C[C@H]1C"
+          },
+          {
+            "row": 12711,
+            "task": "icl_ranking",
+            "field": "input",
+            "match": "scaffold",
+            "smiles": "CC[C@]1(C)CCN(C(=O)CCc2cccc(OC)c2F)C1"
+          }
+        ],
+        "5ht1b:6": [
+          {
+            "row": 91498,
+            "task": "molecule_design",
+            "field": "output",
+            "match": "exact_no_stereo",
+            "smiles": "Cc1nc(-c2ccc(-c3ccc(C(=O)N4CCc5cc6c(cc54)C4(CC[NH+](C)CC4)CO6)cc3)c(C)c2)no1"
+          },
+          {
+            "row": 91498,
+            "task": "molecule_design",
+            "field": "output",
+            "match": "scaffold",
+            "smiles": "Cc1nc(-c2ccc(-c3ccc(C(=O)N4CCc5cc6c(cc54)C4(CC[NH+](C)CC4)CO6)cc3)c(C)c2)no1"
+          }
+        ],
+        "braf:9": [
+          {
+            "row": 123744,
+            "task": "ranking",
+            "field": "input",
+            "match": "exact_stereo",
+            "smiles": "CCN(CC)CCNC(=O)c1cnn2c(-c3cccc(NC(=O)Nc4ccc(Cl)c(C(F)(F)F)c4)c3)ccnc12"
+          },
+          {
+            "row": 123744,
+            "task": "ranking",
+            "field": "input",
+            "match": "exact_no_stereo",
+            "smiles": "CCN(CC)CCNC(=O)c1cnn2c(-c3cccc(NC(=O)Nc4ccc(Cl)c(C(F)(F)F)c4)c3)ccnc12"
+          },
+          {
+            "row": 123744,
+            "task": "ranking",
+            "field": "input",
+            "match": "scaffold",
+            "smiles": "CCN(CC)CCNC(=O)c1cnn2c(-c3cccc(NC(=O)Nc4ccc(Cl)c(C(F)(F)F)c4)c3)ccnc12"
+          },
+          {
+            "row": 330595,
+            "task": "ranking",
+            "field": "instruction",
+            "match": "exact_stereo",
+            "smiles": "CCN(CC)CCNC(=O)c1cnn2c(-c3cccc(NC(=O)Nc4ccc(Cl)c(C(F)(F)F)c4)c3)ccnc12"
+          },
+          {
+            "row": 330595,
+            "task": "ranking",
+            "field": "instruction",
+            "match": "exact_no_stereo",
+            "smiles": "CCN(CC)CCNC(=O)c1cnn2c(-c3cccc(NC(=O)Nc4ccc(Cl)c(C(F)(F)F)c4)c3)ccnc12"
+          }
+        ],
+        "5ht1b:7": [
+          {
+            "row": 204954,
+            "task": "decomposition",
+            "field": "instruction",
+            "match": "scaffold",
+            "smiles": "CC[N+]1(CC)CCN(c2ccc(OC)cc2)CC1"
+          },
+          {
+            "row": 204954,
+            "task": "decomposition",
+            "field": "input",
+            "match": "scaffold",
+            "smiles": "CC[N+]1(CC)CCN(c2ccc(OC)cc2)CC1"
+          },
+          {
+            "row": 379786,
+            "task": "ranking",
+            "field": "instruction",
+            "match": "scaffold",
+            "smiles": "CC[N+]1(CC)CCN(c2ccc(OC)cc2)CC1"
+          },
+          {
+            "row": 379786,
+            "task": "ranking",
+            "field": "input",
+            "match": "scaffold",
+            "smiles": "CC[N+]1(CC)CCN(c2ccc(OC)cc2)CC1"
+          },
+          {
+            "row": 414786,
+            "task": "ranking",
+            "field": "input",
+            "match": "scaffold",
+            "smiles": "C[N+]1(C)CCN(c2ccc([N+](=O)[O-])cc2)CC1"
+          }
+        ],
+        "jak2:13": [
+          {
+            "row": 221182,
+            "task": "decomposition",
+            "field": "input",
+            "match": "exact_stereo",
+            "smiles": "COC(=O)CC1Nc2ccccc2-c2ccnc3[nH]cc1c23"
+          },
+          {
+            "row": 221182,
+            "task": "decomposition",
+            "field": "input",
+            "match": "exact_no_stereo",
+            "smiles": "COC(=O)CC1Nc2ccccc2-c2ccnc3[nH]cc1c23"
+          },
+          {
+            "row": 221182,
+            "task": "decomposition",
+            "field": "input",
+            "match": "scaffold",
+            "smiles": "COC(=O)CC1Nc2ccccc2-c2ccnc3[nH]cc1c23"
+          }
+        ],
+        "jak2:14": [
+          {
+            "row": 633543,
+            "task": "ranking",
+            "field": "instruction",
+            "match": "scaffold",
+            "smiles": "COc1ccc(C2NC(=O)c3ccccc3-c3ccnc4[nH]cc2c34)cc1"
+          },
+          {
+            "row": 633543,
+            "task": "ranking",
+            "field": "input",
+            "match": "scaffold",
+            "smiles": "COc1ccc(C2NC(=O)c3ccccc3-c3ccnc4[nH]cc2c34)cc1"
+          },
+          {
+            "row": 642804,
+            "task": "decomposition",
+            "field": "input",
+            "match": "exact_stereo",
+            "smiles": "O=C1NC(c2ccc(O)cc2F)c2c[nH]c3nccc(c23)-c2ccccc21"
+          },
+          {
+            "row": 642804,
+            "task": "decomposition",
+            "field": "input",
+            "match": "exact_no_stereo",
+            "smiles": "O=C1NC(c2ccc(O)cc2F)c2c[nH]c3nccc(c23)-c2ccccc21"
+          },
+          {
+            "row": 642804,
+            "task": "decomposition",
+            "field": "input",
+            "match": "scaffold",
+            "smiles": "O=C1NC(c2ccc(O)cc2F)c2c[nH]c3nccc(c23)-c2ccccc21"
+          }
+        ]
+      }
+    },
+    "/data/qingczhang/molecule/SME/sme_data/stage2_fianl_train.json": {
+      "rows": 684285,
+      "task_counts": {
+        "chembl_icl_no_desc": 51712,
+        "chembl_direct_name": 9004,
+        "chembl_direct_name_value": 36062,
+        "chembl_icl_no_desc_value": 206145,
+        "chembl_icl_desc": 12739,
+        "chembl_icl_desc_value": 51826,
+        "chembl_direct_desc_value": 35941,
+        "chembl_direct_desc": 9008,
+        "sme_direct_name_value": 79574,
+        "sme_direct_desc_value": 80194,
+        "sme_icl_desc_value": 11632,
+        "sme_icl_no_desc_value": 46074,
+        "sme_direct_desc": 20010,
+        "sme_direct_name": 20198,
+        "sme_icl_desc": 2850,
+        "sme_icl_no_desc": 11316
+      },
+      "text_hits": {
+        "jak2": 1278,
+        "braf": 359,
+        "gsk3b": 289,
+        "drd2": 633,
+        "parp1": 367,
+        "fa7": 152,
+        "5ht1b": 164,
+        "jnk3": 98
+      },
+      "molecules": 5311510,
+      "invalid_or_fragments": 5311510,
+      "exact_stereo": {
+        "fa7:3": 21,
+        "jak2:13": 1,
+        "fa7:5": 1,
+        "braf:11": 1
+      },
+      "exact_no_stereo": {
+        "fa7:3": 21,
+        "jak2:13": 1,
+        "fa7:5": 1,
+        "braf:11": 1
+      },
+      "scaffold": {
+        "fa7:4": 712,
+        "fa7:5": 6,
+        "fa7:3": 27,
+        "jak2:13": 2,
+        "parp1:2": 4,
+        "parp1:1": 5,
+        "braf:11": 1,
+        "5ht1b:7": 44
+      },
+      "examples": {
+        "fa7:4": [
+          {
+            "row": 833,
+            "task": "chembl_icl_no_desc_value",
+            "field": "input",
+            "match": "scaffold",
+            "smiles": "CC(=O)N[C@H](C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@H](Cc1ccc(I)cc1)C(=O)N1CCC[C@@H]1C(N)=O)C(C)C"
+          },
+          {
+            "row": 2277,
+            "task": "chembl_icl_no_desc",
+            "field": "input",
+            "match": "scaffold",
+            "smiles": "N=C(N)NCCC[C@H](NC(=O)[C@H](CCCCN)NC(=O)[C@@H]1CCCN1C(=O)CCc1ccc(O)cc1)C(N)=O"
+          },
+          {
+            "row": 2326,
+            "task": "chembl_icl_no_desc_value",
+            "field": "output",
+            "match": "scaffold",
+            "smiles": "CC(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@H](Cc1ccc(I)cc1)C(=O)N1CCC[C@@H]1C(N)=O"
+          },
+          {
+            "row": 4691,
+            "task": "chembl_icl_no_desc",
+            "field": "input",
+            "match": "scaffold",
+            "smiles": "N#C[C@@H]1C[C@H](F)CN1C(=O)[C@@H](N)Cc1ccccc1"
+          },
+          {
+            "row": 4691,
+            "task": "chembl_icl_no_desc",
+            "field": "output",
+            "match": "scaffold",
+            "smiles": "N#C[C@@H]1C[C@H](F)CN1C(=O)[C@@H](N)Cc1ccc(F)cc1"
+          }
+        ],
+        "fa7:5": [
+          {
+            "row": 9769,
+            "task": "chembl_icl_no_desc_value",
+            "field": "input",
+            "match": "scaffold",
+            "smiles": "CC(C)Nc1ccc(-c2cc(C(=O)O)cc([N+](=O)[O-])c2)n(CC(=O)NCc2ccc(C(=N)N)cc2)c1=O"
+          },
+          {
+            "row": 9769,
+            "task": "chembl_icl_no_desc_value",
+            "field": "input",
+            "match": "scaffold",
+            "smiles": "CC(C)Nc1ccc(-c2cc(N)cc([N+](=O)[O-])c2)n(CC(=O)NCc2ccc(C(=N)N)cc2)c1=O"
+          },
+          {
+            "row": 39515,
+            "task": "chembl_icl_desc_value",
+            "field": "input",
+            "match": "scaffold",
+            "smiles": "CC(C)Nc1ccc(-c2cc(C(=O)O)cc([N+](=O)[O-])c2)n(CC(=O)NCc2ccc(C(=N)N)cc2)c1=O"
+          },
+          {
+            "row": 39515,
+            "task": "chembl_icl_desc_value",
+            "field": "input",
+            "match": "scaffold",
+            "smiles": "CC(C)Nc1ccc(-c2cc(N)cc([N+](=O)[O-])c2)n(CC(=O)NCc2ccc(C(=N)N)cc2)c1=O"
+          },
+          {
+            "row": 345653,
+            "task": "chembl_icl_no_desc_value",
+            "field": "input",
+            "match": "exact_stereo",
+            "smiles": "CC(C)Nc1ccc(-c2cc(N)cc(C(=O)O)c2)n(CC(=O)NCc2ccc(C(=N)N)cc2)c1=O"
+          }
+        ],
+        "fa7:3": [
+          {
+            "row": 16098,
+            "task": "chembl_icl_no_desc",
+            "field": "input",
+            "match": "exact_stereo",
+            "smiles": "CC(C)CCN(Cc1ccc2ccc(C(=N)N)cc2c1)C(=O)c1cccc2ccccc12"
+          },
+          {
+            "row": 16098,
+            "task": "chembl_icl_no_desc",
+            "field": "input",
+            "match": "exact_no_stereo",
+            "smiles": "CC(C)CCN(Cc1ccc2ccc(C(=N)N)cc2c1)C(=O)c1cccc2ccccc12"
+          },
+          {
+            "row": 16098,
+            "task": "chembl_icl_no_desc",
+            "field": "input",
+            "match": "scaffold",
+            "smiles": "CC(C)CCN(Cc1ccc2ccc(C(=N)N)cc2c1)C(=O)c1cccc2ccccc12"
+          },
+          {
+            "row": 26970,
+            "task": "chembl_icl_no_desc_value",
+            "field": "input",
+            "match": "exact_stereo",
+            "smiles": "CC(C)CCN(Cc1ccc2ccc(C(=N)N)cc2c1)C(=O)c1cccc2ccccc12"
+          },
+          {
+            "row": 26970,
+            "task": "chembl_icl_no_desc_value",
+            "field": "input",
+            "match": "exact_no_stereo",
+            "smiles": "CC(C)CCN(Cc1ccc2ccc(C(=N)N)cc2c1)C(=O)c1cccc2ccccc12"
+          }
+        ],
+        "jak2:13": [
+          {
+            "row": 116711,
+            "task": "chembl_icl_no_desc_value",
+            "field": "input",
+            "match": "scaffold",
+            "smiles": "CC(C)C1Nc2ccccc2-c2ccnc3[nH]cc1c23"
+          },
+          {
+            "row": 308556,
+            "task": "chembl_icl_no_desc_value",
+            "field": "output",
+            "match": "exact_stereo",
+            "smiles": "COC(=O)CC1Nc2ccccc2-c2ccnc3[nH]cc1c23"
+          },
+          {
+            "row": 308556,
+            "task": "chembl_icl_no_desc_value",
+            "field": "output",
+            "match": "exact_no_stereo",
+            "smiles": "COC(=O)CC1Nc2ccccc2-c2ccnc3[nH]cc1c23"
+          },
+          {
+            "row": 308556,
+            "task": "chembl_icl_no_desc_value",
+            "field": "output",
+            "match": "scaffold",
+            "smiles": "COC(=O)CC1Nc2ccccc2-c2ccnc3[nH]cc1c23"
+          }
+        ],
+        "parp1:2": [
+          {
+            "row": 122094,
+            "task": "chembl_direct_desc_value",
+            "field": "input",
+            "match": "scaffold",
+            "smiles": "O=C1NCCn2cc(I)c3cccc1c32"
+          },
+          {
+            "row": 122094,
+            "task": "chembl_direct_desc_value",
+            "field": "output",
+            "match": "scaffold",
+            "smiles": "Cc1cn2c3c(cccc13)C(=O)NCC2"
+          },
+          {
+            "row": 222816,
+            "task": "chembl_icl_desc_value",
+            "field": "input",
+            "match": "scaffold",
+            "smiles": "CC(=O)c1cn2c3c(cccc13)C(=O)NCC2"
+          },
+          {
+            "row": 222816,
+            "task": "chembl_icl_desc_value",
+            "field": "input",
+            "match": "scaffold",
+            "smiles": "Cc1cn2c3c(cccc13)C(=O)NCC2"
+          }
+        ],
+        "parp1:1": [
+          {
+            "row": 363159,
+            "task": "chembl_icl_desc_value",
+            "field": "input",
+            "match": "scaffold",
+            "smiles": "O=C1NCCc2c(O)[nH]c3cccc1c23"
+          },
+          {
+            "row": 363159,
+            "task": "chembl_icl_desc_value",
+            "field": "input",
+            "match": "scaffold",
+            "smiles": "N#Cc1[nH]c2cccc3c2c1CCNC3=O"
+          },
+          {
+            "row": 386035,
+            "task": "chembl_icl_desc_value",
+            "field": "input",
+            "match": "scaffold",
+            "smiles": "N#Cc1[nH]c2cccc3c2c1CCNC3=O"
+          },
+          {
+            "row": 450988,
+            "task": "sme_icl_desc_value",
+            "field": "input",
+            "match": "scaffold",
+            "smiles": "C[C@@H](Oc1[nH]c2cccc3c2c1CCNC3=O)C(=O)O"
+          },
+          {
+            "row": 586912,
+            "task": "sme_icl_desc_value",
+            "field": "input",
+            "match": "scaffold",
+            "smiles": "C[C@@H](Oc1[nH]c2cccc3c2c1CCNC3=O)C(=O)O"
+          }
+        ],
+        "braf:11": [
+          {
+            "row": 398021,
+            "task": "chembl_icl_no_desc_value",
+            "field": "input",
+            "match": "exact_stereo",
+            "smiles": "O=C(Nc1ccc(Oc2ccnc(C(=O)Nc3cccnc3)c2)cc1)Nc1ccc(Cl)c(C(F)(F)F)c1"
+          },
+          {
+            "row": 398021,
+            "task": "chembl_icl_no_desc_value",
+            "field": "input",
+            "match": "exact_no_stereo",
+            "smiles": "O=C(Nc1ccc(Oc2ccnc(C(=O)Nc3cccnc3)c2)cc1)Nc1ccc(Cl)c(C(F)(F)F)c1"
+          },
+          {
+            "row": 398021,
+            "task": "chembl_icl_no_desc_value",
+            "field": "input",
+            "match": "scaffold",
+            "smiles": "O=C(Nc1ccc(Oc2ccnc(C(=O)Nc3cccnc3)c2)cc1)Nc1ccc(Cl)c(C(F)(F)F)c1"
+          }
+        ],
+        "5ht1b:7": [
+          {
+            "row": 414736,
+            "task": "sme_direct_name",
+            "field": "input",
+            "match": "scaffold",
+            "smiles": "CC[N+]1(CC=C(C)Cl)CCN(c2cccc(C(C)F)c2)CC1"
+          },
+          {
+            "row": 414736,
+            "task": "sme_direct_name",
+            "field": "output",
+            "match": "scaffold",
+            "smiles": "CC(Cl)=CC[N+]1(CCBr)CCN(c2cccc(C(C)F)c2)CC1"
+          },
+          {
+            "row": 416106,
+            "task": "sme_direct_name_value",
+            "field": "input",
+            "match": "scaffold",
+            "smiles": "CC(Cl)=CC[N+]1(CCBr)CCN(c2cccc(C(C)F)c2)CC1"
+          },
+          {
+            "row": 416106,
+            "task": "sme_direct_name_value",
+            "field": "output",
+            "match": "scaffold",
+            "smiles": "C#CN(Br)[N+]1(CC=C(C)Cl)CCN(c2cccc(C(C)F)c2)CC1"
+          },
+          {
+            "row": 416465,
+            "task": "sme_icl_no_desc",
+            "field": "input",
+            "match": "scaffold",
+            "smiles": "CC[N+]1(CCO)CCN(c2cccc(Br)c2)CC1"
+          }
+        ]
+      }
+    }
+  }
+}

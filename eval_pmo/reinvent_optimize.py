@@ -6,9 +6,7 @@ with fragment modification format instead of ChemLactica's tag-based format.
 Supports both Qwen (ChatML) and ChemLactica/OPT models.
 
 Usage:
-    python reinvent_optimize.py \
-        --config_default reinvent_hparams.yaml \
-        --output_dir result/reinvent_icl
+    python reinvent_optimize.py --config_default reinvent_hparams.yaml --output_dir result/new
 """
 
 from typing import List, Optional, Tuple
@@ -28,11 +26,12 @@ from rdkit import Chem, RDLogger
 from rdkit.Chem import rdMMPA
 from tdc import Oracle
 import math
+# sys.path.append('/data/qingczhang/molecule/SME/repos/ChemLactica')
 from rl_utils import (
     compute_sequence_logprobs, ExperienceReplayBuffer,
     prepare_rl_batch, topk_filter,
 )
-sys.path.append('../train')
+sys.path.append('/data/qingczhang/molecule/SME/train')
 from qwen3_mol_tokenizer import Qwen3MolTokenizer
 RDLogger.DisableLog("rdApp.*")
 
@@ -226,7 +225,7 @@ class MolPool:
                 query_temperature = 1.0 
                 weights = [math.exp((v - max_val) / query_temperature) for v in vals]
 
-                # query_smi, query_score = random.choices(candidates, weights=weights, k=1)[0]
+                query_smi, query_score = random.choices(candidates, weights=weights, k=1)[0]
                 query_smi, query_score = random.choice(candidates)
             else:
                 query_smi, query_score = random.choice(sorted_entries)
@@ -508,14 +507,14 @@ def reinvent_optimize(agent, prior, tokenizer, oracle, config):
 
     # Bootstrap pool with ZINC molecules
     from tdc.generation import MolGen
-    zinc_smiles = MolGen(name="ZINC").get_data()["smiles"].tolist()[:100]
+    zinc_smiles = MolGen(name="ZINC").get_data()["smiles"].tolist()[:20]
     boot_scores = oracle(zinc_smiles)
     pool.add(zinc_smiles, boot_scores)
     max_score = max(boot_scores)
     best_score_for_plateau = max_score
-    
-    print(f"Bootstrap: {len(pool)} molecules from ZINC, max_score={max_score:.4f}")
     plateau_counter = 0
+    print(f"Bootstrap: {len(pool)} molecules from ZINC, max_score={max_score:.4f}")
+
     micro_bs = rc.get("micro_batch_size", 4)
 
     while not oracle.finish:
@@ -528,7 +527,7 @@ def reinvent_optimize(agent, prior, tokenizer, oracle, config):
         pool_sorted = pool.get_sorted()
 
         for _ in range(batch_size):
-            if len(pool.pair_history) >= 100:
+            if len(pool.pair_history) >= n_demos:
                 # ICL mode: build demos from successful modification history
                 result = pool.build_icl_demos(n_demos, oracle_name)
                 if result:
@@ -548,9 +547,7 @@ def reinvent_optimize(agent, prior, tokenizer, oracle, config):
         # ── 2. Generate (mini-batched) ────────────────────────────────────
         gen_micro_bs = rc.get("gen_micro_batch_size", micro_bs)
         max_ctx = config.get("max_context_length", 2048) - gen_config["max_new_tokens"]
-        output_texts = []          # full decoded text (prompt+completion), pad stripped
-        completion_texts = []      # decoded completion only
-        prompt_decoded_texts = []  # decoded prompt only (matches what tokenizer round-trips)
+        output_texts = []
         for gb in range(0, len(prompts), gen_micro_bs):
             gb_prompts = prompts[gb:gb + gen_micro_bs]
             data = tokenizer(gb_prompts, return_tensors="pt", padding=True).to(device)
@@ -558,39 +555,16 @@ def reinvent_optimize(agent, prior, tokenizer, oracle, config):
                 del data["token_type_ids"]
             for key in data:
                 data[key] = data[key][:, -max_ctx:]
-            input_len = data["input_ids"].shape[1]
             with torch.no_grad():
                 output = agent.generate(**data, **gen_config)
 
-            # Split by token boundary: first input_len tokens are the (left-padded) prompt
-            prompt_ids = output[:, :input_len]
-            # Decode FULL sequence to avoid Qwen3MolTokenizer.convert_tokens_to_string
-            # silently swallowing <smi>X tokens when gen_ids starts mid-molecule
-            # (i.e. when <start_smiles> ends up on the prompt side of the split).
-            decoded_full = tokenizer.batch_decode(output, skip_special_tokens=False)
-            decoded_prompts = tokenizer.batch_decode(prompt_ids, skip_special_tokens=False)
-            pad_tok = tokenizer.pad_token or ""
-            for df, dp in zip(decoded_full, decoded_prompts):
-                df_clean = df.replace(pad_tok, "") if pad_tok else df
-                df_clean = df_clean.replace('<smi>', '')
-                dp_clean = dp.replace(pad_tok, "") if pad_tok else dp
-                dp_clean = dp_clean.replace('<smi>', '')
-                # Locate boundary by stripping the prompt prefix from the full text
-                if df_clean.startswith(dp_clean):
-                    dg = df_clean[len(dp_clean):]
-                else:
-                    # Fallback: split at assistant marker
-                    marker = "<|im_start|>assistant\n"
-                    if marker in df_clean:
-                        dg = df_clean.split(marker, 1)[1]
-                        dp_clean = df_clean[: df_clean.index(marker) + len(marker)]
-                    else:
-                        dg = df_clean[len(dp_clean):]
-                dg_trim = dg.split('<|endoftext|>')[0]
-                
-                prompt_decoded_texts.append(dp_clean)
-                completion_texts.append(dg_trim)
-                output_texts.append(dp_clean + dg_trim)
+            
+            input_len = data["input_ids"].shape[1]
+            generated_tokens = output[:, input_len:]
+            output_text=tokenizer.batch_decode(generated_tokens, skip_special_tokens=False)
+            output_text=[t.split('<|endoftext|>')[0].replace('<smi>','')+'<|endoftext|>' for t in output_text]
+            # output_texts.extend(tokenizer.batch_decode(output, skip_special_tokens=False))
+            output_texts.extend(output_text)
             # import pdb;pdb.set_trace()
             del data, output
             gc.collect()
@@ -600,37 +574,27 @@ def reinvent_optimize(agent, prior, tokenizer, oracle, config):
         molecules = []  # (smi, prompt, completion, query_smi, frag_src, frag_tgt)
         mol_prompts = []
         mol_completions = []
-        sminone=0
-        smirepeat=0
         for i, text in enumerate(output_texts):
-            # Parse Result SMILES from completion only (avoids matching demo lines in prompt)
-            completion = completion_texts[i]
-            smi = parse_result_smiles(completion)
+            # Parse Result SMILES directly from model output
+            smi = parse_result_smiles(text)
             if smi is None:
-                sminone+=1
-                
                 continue
             if smi in oracle.mol_buffer:
-                smirepeat+=1
                 continue
             if any(s == smi for s, _, _, _, _, _ in molecules):
-                smirepeat+=1
                 continue
 
             # Also parse modification for pair history (optional, best-effort)
-            mod = parse_modification(completion)
+            mod = parse_modification(text)
             frag_src = mod[0] if mod else ""
             frag_tgt = mod[1] if mod else ""
 
-            # Use the round-tripped decoded prompt so prompt_lengths in
-            # prepare_rl_batch line up exactly with the generated tokens.
-            prompt_text = prompt_decoded_texts[i]
+            prompt_text = prompts[i]
+            completion = text[len(prompt_text):] if text.startswith(prompt_text) else text.split(prompt_text[-20:])[-1] if len(prompt_text) > 20 else text
             molecules.append((smi, prompt_text, completion, query_smiles_list[i], frag_src, frag_tgt))
             mol_prompts.append(prompt_text)
             mol_completions.append(completion)
-        # if sminone:
-        #     import pdb;pdb.set_trace()
-        print(len(output_texts),'sminone',sminone,'smirepeat',smirepeat)
+
         if not molecules:
             continue
 
@@ -685,18 +649,18 @@ def reinvent_optimize(agent, prior, tokenizer, oracle, config):
         # all_prior_logprobs = []  # for replay buffer storage
         # total_loss = 0.0
         # total_reinvent = 0.0
-        # # import pdb;pdb.set_trace()
         # for mb in range(n_micro):
         #     s = mb * micro_bs
         #     e = min(s + micro_bs, n_top)
         #     mb_prompts = top_prompts[s:e]
         #     mb_completions = top_completions[s:e]
         #     mb_scores = top_scores[s:e]
+
         #     mb_batch = prepare_rl_batch(
         #         mb_prompts, mb_completions, tokenizer,
         #         max_seq_length=max_seq, device=device,
         #     )
-            
+
         #     with torch.no_grad():
         #         if prior_device != device:
         #             prior_ids = mb_batch["input_ids"].to(prior_device)
@@ -734,7 +698,7 @@ def reinvent_optimize(agent, prior, tokenizer, oracle, config):
         #     torch.cuda.empty_cache()
 
         # # ── 9. Experience replay (only when training) ────────────────────
-        # if should_update and len(replay_buffer) >= rc["replay_sample_size"]:
+        # if should_update and len(replay_buffer) >= rc["replay_sample_size"] and (step % 10) == 1:
         #     replay_entries = replay_buffer.sample(rc["replay_sample_size"])
         #     r_prompts = [en["prompt_text"] for en in replay_entries]
         #     r_completions = [en["completion"] for en in replay_entries]
@@ -765,7 +729,7 @@ def reinvent_optimize(agent, prior, tokenizer, oracle, config):
         #         del r_batch, r_agent_lp
         #         gc.collect()
         #         torch.cuda.empty_cache()
-        #     # import pdb;pdb.set_trace()
+
         # # ── 10. Store in replay buffer (always — keeps growing in warmup) ──
         # for smi, sc, plp, pt, comp in zip(
         #     top_smiles, top_scores,

@@ -9,10 +9,10 @@
 tasks=("qed" "jnk3" "drd2" "gsk3b" "isomers_c9h10n2o2pf2cl" "perindopril_mpo" "sitagliptin_mpo" "ranolazine_mpo" "thiothixene_rediscovery" "mestranol_similarity" "albuterol_similarity" "amlodipine_mpo" "celecoxib_rediscovery" "deco_hop" "fexofenadine_mpo" "isomers_c7h8n2o2" "median1" "median2" "osimertinib_mpo" "scaffold_hop" "troglitazone_rediscovery" "zaleplon_mpo")
 
 # 2. 新增：定义所有需要并行的 seed
-seeds=(1)
+seeds=(2 3)
 
 # 3. 设置最大并行任务数
-MAX_JOBS=128
+MAX_JOBS=4
 
 
 
@@ -32,7 +32,7 @@ done | xargs -n 2 -P "$MAX_JOBS" -I {} bash -c '
     set -- {}
     task_name="$1"
     seed_value="$2"
-    output_dir="oss"
+    output_dir="dsv4flash"
     
     echo "正在处理任务: $task_name, Seed: $seed_value"
     python run.py molleo --mol_lm GPT-4-qed --oracles "$task_name" --seed "$seed_value" --output_dir "$output_dir"

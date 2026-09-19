@@ -394,12 +394,16 @@ def main():
     parser.add_argument('--n_demos', type=int, default=5,
                         help='Number of demo examples per ICL sample')
     parser.add_argument('--n_cores', type=int, default=min(24, cpu_count()))
+    parser.add_argument('--seed', type=int, default=None)
     parser.add_argument('--vulnerability_ratio', type=float, default=0.25)
     parser.add_argument('--no_desc_ratio', type=float, default=0.3,
                         help='Ratio of ICL samples without target description')
     parser.add_argument('--no_icl_ratio', type=float, default=0.2,
                         help='Ratio of direct ranking samples (no ICL demos)')
     args = parser.parse_args()
+
+    if args.seed is not None:
+        random.seed(args.seed)
 
     os.makedirs(args.output_dir, exist_ok=True)
 

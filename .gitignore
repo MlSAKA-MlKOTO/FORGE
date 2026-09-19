@@ -27,8 +27,8 @@ cache
 *.csv
 # C extensions
 
-
-
+/paperwork2
+/ReaSyn
 *.so
 # repos/
 # Distribution / packaging

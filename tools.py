@@ -9,9 +9,10 @@ from rdkit.Contrib.SA_Score import sascorer
 from typing import List
 import pickle as pkl
 import json
-sys.path.append('../')
+sys.path.append('./smep')
 import subprocess
-from smep.opt_mol_all_pred import SME_pred_for_mols
+
+from opt_mol_all_pred import SME_pred_for_mols
 cache_dir='./cache'
 code = f"""
 import sys
@@ -71,5 +72,5 @@ def similarity(smiles1, smiles2):
     return DataStructs.TanimotoSimilarity(fp1, fp2)
 
 if __name__ == '__main__':
-    smi='OC1=CC=C(C=C1)/C=C/C1=CC=C(C=C1)OCCOCCOCC[18F]'
-    print(compute_property([smi],'BBBP'))
+    smi='CON(C)C(=O)Nc1ccc(Cl)c(Cl)c1'
+    print(compute_property([smi],'qed'))

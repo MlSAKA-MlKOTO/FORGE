@@ -169,7 +169,7 @@ def compute_decoupling_metrics(df: pd.DataFrame, property_name: str, model_name:
 
     if len(results_df) > 0:
         print(f"  Mean variance reduction: {results_df['variance_reduction'].mean():.2f}%")
-        print(f"  Median variance reduction: {results_df['variance_reduction'].median():.2f}%")
+        print(f"  Median variance reduction: {results_df['variance_reduction']  .median():.2f}%")
         print(f"  Fraction originally multimodal: {results_df['original_is_multimodal'].mean():.2f}")
 
     return results_df
