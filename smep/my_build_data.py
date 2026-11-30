@@ -2,7 +2,7 @@ from rdkit import Chem
 from rdkit.Chem import BRICS
 from rdkit.Chem.Scaffolds import MurckoScaffold
 from EFGs import mol2frag
-from build_data import construct_RGCN_mol_graph_from_smiles
+from .build_data import construct_RGCN_mol_graph_from_smiles
 
 def find_env_length_2(mol:Chem.Mol, atom_ids):
     bond_set = set()

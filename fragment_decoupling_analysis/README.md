@@ -178,20 +178,56 @@ In `run_topk_findenv.py` / `run_radius_sweep.py`:
 - `SEED = 0`
 - `RADIUS = 2` (only in `run_topk_findenv.py`; `run_radius_sweep.py` sweeps 1–4)
 
-Cell filter: `sub_connect_num <= 2` (drop multi-attachment fragments),
-n_mol ≥ 5 per fragment, n_groups ≥ 2 envs with ≥ 2 mols each.
+Cell filter: `sub_connect_num <= 2` (at most two attachment markers),
+at least 5 attribution occurrences per fragment, and at least 2 environment
+groups with at least 2 occurrences each. The `n_mol` output column counts
+occurrences (rows), not necessarily distinct host molecules.
 
 ## 7. Definitions
 
 - **`attri_mean`** = `pred(full) − pred(masked)` for one (mol, fragment) pair.
 - **`env`** = ECFP-style SMARTS of the atoms within `radius` hops outside
   the masked fragment (see `compare_ecfp_radius.find_env`).
-- **VR (variance reduction)** for a (property, fragment) cell:
-  $$\mathrm{VR} = \left(1 - \frac{\sum_e n_e \sigma_e}{n \cdot \sigma_\mathrm{all}}\right) \times 100\%$$
-  where $\sigma_e$ is the std of `attri_mean` within env $e$.
+- **VR (standard-deviation reduction)** for a (property, fragment) cell in
+  the canonical `run_topk_findenv.py` and `run_radius_sweep.py`:
+  let $N$ be the number of all eligible occurrences, $I_e$ the occurrences in
+  environment $e$, $n_e=|I_e|$, and $\mathcal E_2=\{e:n_e\ge2\}$. Then
+  $$s_e=\sqrt{\frac1{n_e}\sum_{i\in I_e}(a_i-\bar a_e)^2},\qquad
+    s_{\rm all}=\sqrt{\frac1N\sum_{i=1}^N(a_i-\bar a)^2},$$
+  $$s_{\rm grouped}=\frac{\sum_{e\in\mathcal E_2}n_e s_e}
+                              {\sum_{e\in\mathcal E_2}n_e},\qquad
+    \mathrm{VR}=100\left(1-\frac{s_{\rm grouped}}{s_{\rm all}}\right)\%.$$
+  This is a size-weighted arithmetic mean of within-group SDs, **not** the
+  classical pooled SD (square root of a pooled variance). Both SDs use
+  `ddof=0`. Singleton groups are omitted only from the grouped numerator
+  and its weight normalization; they remain in $s_{\rm all}$. Groups of
+  size 2 or 3 are retained with no shrinkage. Cells with $N<5$, fewer than
+  two non-singleton groups, or zero overall SD are excluded. Legacy scripts
+  may use different `ddof` conventions; do not mix their outputs with the
+  canonical results.
 - **Shuffled-null VR**: same formula but `attri_mean` permuted within the
-  fragment's rows (envs preserved), averaged over `N_SHUFFLE` permutations.
-- **Δ** = real VR − shuffled VR (the genuine, bin-size-corrected signal).
+  fragment/property/model's rows (including singleton rows), averaged over
+  20 independent permutation draws, using NumPy `default_rng(0)` separately
+  for each model. Environment labels stay fixed: every bin size, singleton
+  membership position, and group eligibility rule is preserved exactly.
+- **Δ** = real VR − mean shuffled VR, in percentage points. Headline values
+  are unweighted means over eligible (property, fragment) cells at each K.
+  This is excess in-sample SD reduction relative to the matched partition
+  null, not a causal effect or an out-of-sample variance-explained statistic.
+
+### Recover variability for the reviewer
+
+```bash
+/home/qingczhang/.conda/envs/sme/bin/python fragment_decoupling_analysis/audit_vr_shuffle_variability.py
+```
+
+Run from the repository root (the script also accepts other working directories).
+This reuses cached attributions, recomputes radius-2 environments, checks row
+identity, and reproduces all canonical real/null cell means to `atol=1e-9`.
+It writes per-draw values and summaries under `results/reviewer_vr_audit/`.
+The aggregate shuffle SD is the sample SD of the 20 cell-averaged gaps;
+the Monte Carlo SE of the mean is that SD divided by $\sqrt{20}$.
+Neither quantity measures uncertainty from sampling a new molecule pool.
 
 ## 8. Output files reference
 

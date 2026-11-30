@@ -1,0 +1,195 @@
+{
+  "statistics": {
+    "BBBP": {
+      "n": 355,
+      "same_string": 45,
+      "same_canonical": 45,
+      "same_no_stereo": 46,
+      "sim1": 46
+    },
+    "Mutagenicity": {
+      "n": 6127,
+      "same_string": 1187,
+      "same_canonical": 1188,
+      "same_no_stereo": 1210,
+      "sim1": 1210
+    },
+    "hERG": {
+      "n": 1639,
+      "same_string": 722,
+      "same_canonical": 722,
+      "same_no_stereo": 728,
+      "sim1": 729
+    },
+    "lipop": {
+      "n": 1652,
+      "same_string": 120,
+      "same_canonical": 120,
+      "same_no_stereo": 121,
+      "sim1": 121
+    },
+    "ESOL": {
+      "n": 532,
+      "same_string": 64,
+      "same_canonical": 64,
+      "same_no_stereo": 64,
+      "sim1": 64
+    }
+  },
+  "fingerprint1_but_different_examples": {
+    "Mutagenicity": [
+      {
+        "inputs": "CCCCCc1[nH]c2ccccc2c1/N=C/c1ccc(C)cc1",
+        "outputs": "CCCCCc1[nH]c2ccccc2c1N=Cc1ccc(C)cc1",
+        "properties": {
+          "Mutagenicity": -0.1
+        },
+        "sims": 1.0
+      },
+      {
+        "inputs": "O=C(O)c1c2nc3ccccc3c-2nnn1/N=C/c1ccc(CCS)cc1",
+        "outputs": "O=C(O)c1c2nc3ccccc3c-2nnn1N=Cc1ccc(CCS)cc1",
+        "properties": {
+          "Mutagenicity": -0.1
+        },
+        "sims": 1.0
+      },
+      {
+        "inputs": "COCCc1[nH]c2ccccc2c1/N=C/c1ccc(O)cc1",
+        "outputs": "COCCc1[nH]c2ccccc2c1N=Cc1ccc(O)cc1",
+        "properties": {
+          "Mutagenicity": -0.1
+        },
+        "sims": 1.0
+      }
+    ],
+    "hERG": [
+      {
+        "inputs": "Cn1cc(-c2cnc3ccc4ccc(CCCCCCC[C@H]5CCOC5)cc4c(=O)c3c2)cn1",
+        "outputs": "Cn1cc(-c2cnc3ccc4ccc(CCCCCC[C@H]5CCOC5)cc4c(=O)c3c2)cn1",
+        "properties": {
+          "hERG": -0.2
+        },
+        "sims": 1.0
+      },
+      {
+        "inputs": "CC(COCc1ccc(CS(C)(=O)=O)cc1)N1CCN([C@H](CO)CC(F)(F)F)C[C@H]1C",
+        "outputs": "CC(COCc1ccc(CS(C)(=O)=O)cc1)N1CCN([C@H](CO)CC(F)(F)F)C[C@@H]1C",
+        "properties": {
+          "hERG": -0.2
+        },
+        "sims": 1.0
+      },
+      {
+        "inputs": "COC1COCCC1CCC(C)[C@H]1C[C@H]2CN(C(=O)/C=C/c3ccccc3)C[C@@]2(ON2CCc3ncc(C(F)(F)F)cc3C2)C1",
+        "outputs": "COC1COCCC1CCC(C)[C@H]1C[C@H]2CN(C(=O)C=Cc3ccccc3)C[C@@]2(ON2CCc3ncc(C(F)(F)F)cc3C2)C1",
+        "properties": {
+          "hERG": -0.2
+        },
+        "sims": 1.0
+      }
+    ],
+    "lipop": [
+      {
+        "inputs": "C[C@@H](NC1=CC(=O)CC1)C(=O)C(CO)N[N+]1(C)[C@H]2CC[C@@H]1C[C@@H](c1ccncc1)C2",
+        "outputs": "C[C@@H](NC1=CC(=O)CC1)C(=O)C(CO)N[N+]1(C)[C@H]2CC[C@@H]1C[C@H](c1ccncc1)C2",
+        "properties": {
+          "lipop": 0.5
+        },
+        "sims": 1.0
+      }
+    ],
+    "BBBP": [
+      {
+        "inputs": "CC(=O)NN(Cc1cnc(C)nc1C(C)O)/C(C)=C(\\CCOC(=O)c1ccccc1)SS/C(CCOC(=O)c1ccccc1)=C(\\C)N(C=O)Cc1cnc(C)nc1N",
+        "outputs": "CC(=O)NN(Cc1cnc(C)nc1C(C)O)C(C)=C(\\CCOC(=O)c1ccccc1)SS/C(CCOC(=O)c1ccccc1)=C(\\C)N(C=O)Cc1cnc(C)nc1N",
+        "properties": {
+          "BBBP": 0.2
+        },
+        "sims": 1.0
+      }
+    ]
+  },
+  "group_feature_means": {
+    "BBBP_edited": [
+      24.34516129032258,
+      2.7193548387096773,
+      1.9026324516129047,
+      96.71525806451612,
+      2.270967741935484,
+      49.08387096774194
+    ],
+    "Mutagenicity_edited": [
+      18.660660052642235,
+      1.9641627859890667,
+      2.118889866369713,
+      79.76483903624225,
+      2.3199028143348857,
+      34.46325167037862
+    ],
+    "hERG_edited": [
+      31.31515812431843,
+      4.162486368593239,
+      4.78827552889859,
+      62.645474372955256,
+      3.548527808069793,
+      56.42420937840785
+    ],
+    "lipop_copy": [
+      29.683333333333334,
+      3.3583333333333334,
+      1.4240776666666686,
+      109.28933333333332,
+      4.7,
+      55.166666666666664
+    ],
+    "lipop_edited": [
+      27.112924281984334,
+      2.9693211488250655,
+      1.33494791775457,
+      119.21004569190609,
+      4.090078328981723,
+      50.52023498694517
+    ],
+    "Mutagenicity_copy": [
+      20.213804713804713,
+      2.308080808080808,
+      2.6517706565656556,
+      69.78088383838386,
+      2.0202020202020203,
+      35.7516835016835
+    ],
+    "ESOL_edited": [
+      17.29059829059829,
+      1.8034188034188035,
+      3.8659749572649633,
+      27.97952991452989,
+      0.7564102564102564,
+      30.243589743589745
+    ],
+    "ESOL_copy": [
+      17.734375,
+      1.96875,
+      2.8020668750000017,
+      44.163593750000004,
+      0.78125,
+      31.65625
+    ],
+    "hERG_copy": [
+      32.729916897506925,
+      4.39196675900277,
+      4.648402797783946,
+      69.37150969529088,
+      3.8545706371191137,
+      59.34903047091413
+    ],
+    "BBBP_copy": [
+      25.555555555555557,
+      2.911111111111111,
+      2.2525204444444458,
+      87.40333333333334,
+      3.111111111111111,
+      46.977777777777774
+    ]
+  }
+}

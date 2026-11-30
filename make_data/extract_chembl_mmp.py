@@ -273,7 +273,8 @@ def fragment_molecule(smi, max_cuts=2):
     """Fragment a molecule using rdMMPA with maxCuts=1 and optionally maxCuts=2.
 
     maxCuts=1: (core_empty, "fragA.fragB") - single bond cut, two pieces
-    maxCuts=2: (core_smiles, "fragA.fragB") - two bond cuts, core + two variable parts
+    maxCuts=2: (core_smiles, "fragA.fragB") - keep both variable parts together
+    as a dot-separated SMILES so context + variable reconstructs the molecule.
     """
     try:
         mol = Chem.MolFromSmiles(smi)
@@ -302,15 +303,13 @@ def fragment_molecule(smi, max_cuts=2):
                                      _normalize_dummy(variable), smi, 1))
 
                 elif n_cuts == 2 and core and len(parts) == 2:
-                    # Double cut: core is the shared scaffold, each part is a variable
-                    # Store both fragments as a combined variable key
-                    # For MMP matching: same core + different (fragA OR fragB)
-                    for part in parts:
-                        p = Chem.MolFromSmiles(part)
-                        if p is None or p.GetNumAtoms() > 15:
-                            continue
-                        results.append((_normalize_dummy(core),
-                                         _normalize_dummy(part), smi, 2))
+                    # Both side chains belong to one replacement. Keeping only
+                    # one would omit atoms and leave an unmatched attachment.
+                    side_chains = [Chem.MolFromSmiles(part) for part in parts]
+                    if any(p is None or p.GetNumAtoms() > 15 for p in side_chains):
+                        continue
+                    results.append((_normalize_dummy(core),
+                                     _normalize_dummy(chains), smi, 2))
 
         return results if results else None
     except Exception:

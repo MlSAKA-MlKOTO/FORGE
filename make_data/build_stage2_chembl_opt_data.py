@@ -1,6 +1,11 @@
 """
 Build molecular optimization SFT data from ChEMBL MMP pairs.
 
+After orienting each pair, validate both labeled decompositions ignoring
+stereo, keep the source SMILES, and align the target traversal to the source
+while preserving the recorded target's stereo.
+Invalid pairs are excluded from direct samples and ICL demos/queries alike.
+
 Variants:
   Instruction: direct_with_desc (30%), direct_with_name (30%),
                icl_with_desc (20%), icl_no_desc (20%)
@@ -18,8 +23,14 @@ import argparse
 import json
 import pickle
 import random
-from collections import defaultdict
+from collections import Counter, defaultdict
 import re
+from multiprocessing import get_context
+
+if __package__:
+    from .chembl_mmp_alignment import align_mmp_target
+else:
+    from chembl_mmp_alignment import align_mmp_target
 # ── Formatting helpers ──────────────────────────────────────────────────────
 
 # wrap_smi = lambda x: f'<start_smiles>{x}<end_smiles>'
@@ -125,9 +136,16 @@ def _count_heavy_atoms(smi):
     return sum(1 for c in smi if c.isalpha() and c.upper() != 'H')
 
 
-def orient_and_normalize(mmp_data, max_frag_atoms=15, max_frag_ratio=0.5):
+def _align_record(record):
+    return align_mmp_target(record['src_smi'], record['tgt_smi'], record['context'],
+                            record['frag_src'], record['frag_tgt'])
+
+
+def orient_and_normalize(mmp_data, max_frag_atoms=15, max_frag_ratio=0.5, num_workers=1):
     """Orient pairs so delta > 0 (improvement), compute per-target min-max normalization.
-    Filter out pairs where fragments are too large."""
+    Filter oversized/invalid replacements and align target traversal to source.
+    Direct samples and every ICL demo/query share these processed records.
+    """
     # Collect per-target pChEMBL values for normalization
     target_values = defaultdict(list)
     for d in mmp_data:
@@ -144,6 +162,7 @@ def orient_and_normalize(mmp_data, max_frag_atoms=15, max_frag_ratio=0.5):
     # Orient, filter, and normalize
     oriented = []
     n_filtered = 0
+    alignment_counts = Counter()
     for d in mmp_data:
         tid = d["tid"]
         v_min, v_range = target_stats[tid]
@@ -183,7 +202,30 @@ def orient_and_normalize(mmp_data, max_frag_atoms=15, max_frag_ratio=0.5):
             "src_score": round(src_score, 2),
         })
 
-    print(f"  Filtered out {n_filtered} pairs ({n_filtered/len(mmp_data)*100:.1f}%)")
+    print(f"  Validating/alignment: {len(oriented):,} size-filtered pairs", flush=True)
+    pool = get_context('spawn').Pool(num_workers) if num_workers > 1 else None
+    try:
+        results = (pool.imap(_align_record, oriented, chunksize=256) if pool
+                   else map(_align_record, oriented))
+        kept = []
+        for index, (record, (target, status)) in enumerate(zip(oriented, results), 1):
+            alignment_counts[status] += 1
+            if target is None:
+                n_filtered += 1
+            else:
+                # Copy rather than mutate records while a pool feeder may
+                # still be serializing nearby input records.
+                record = dict(record, tgt_smi=target, alignment_status=status)
+                kept.append(record)
+            if index % 100_000 == 0:
+                print(f"  Aligned {index:,}/{len(oriented):,}", flush=True)
+    finally:
+        if pool:
+            pool.close()
+            pool.join()
+    oriented = kept
+    print(f"  Filtered out {n_filtered} pairs ({n_filtered/max(1, len(mmp_data))*100:.1f}%)")
+    print(f"  MMP validation/alignment: {dict(alignment_counts)}")
     return oriented, target_stats
 
 

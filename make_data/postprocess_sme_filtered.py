@@ -33,7 +33,7 @@ Output : ./sme_data/verified_{property}_{mode}.pickle
          (list[list[step_dict]] — each inner list is one contiguous sub-trajectory)
 
 step_dict keys:
-  src_smi, tgt_smi          (canonical SMILES)
+  src_smi, tgt_smi          (original SMILES, preserving upstream traversal order)
   src_value, tgt_value      (float, raw GNN output as in filtered)
   frag_src, frag_tgt        (str, with `[k*]` isotope labels, molzip-verified)
   other_frags               (list[str], the unchanged labeled fragments)
@@ -265,8 +265,10 @@ def verify_one_row(df, i):
         frag_tgt_labeled, other, frag_src_labeled, match_kind = verified
 
         return {
-            'src_smi': src_canon,
-            'tgt_smi': tgt_canon,
+            # Canonical forms are only for validation; preserve the original
+            # traversal for training and keep smask_idx aligned with src_smi.
+            'src_smi': src_smi_raw,
+            'tgt_smi': tgt_smi_raw,
             'src_value': float(df['input_value'][i]),
             'tgt_value': float(df['input_value'][i + 1]),
             'frag_src': frag_src_labeled,

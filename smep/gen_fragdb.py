@@ -9,7 +9,7 @@ import build_data
 import itertools
 from rdkit import Chem
 # from build_data import build_mol_graph_for_one_mol, construct_RGCN_mol_graph_from_smiles
-from my_build_data import build_mol_graph_for_one_mol, construct_RGCN_mol_graph_from_smiles
+from .my_build_data import build_mol_graph_for_one_mol, construct_RGCN_mol_graph_from_smiles
 from typing import List
 import dgl
 import tqdm
@@ -310,7 +310,7 @@ if __name__ == '__main__':
 
     model_names = ['ESOL','BBBP','hERG','lipop','Mutagenicity']
     for model_name in model_names:
-        with open('../Prompt-MolOpt/result/hyperparameter_{}.pkl'.format(model_name), 'rb') as f:
+        with open('../repos/Prompt-MolOpt/result/hyperparameter_{}.pkl'.format(model_name), 'rb') as f:
             hyperparameter = pkl.load(f)
         sme_opt_detects=pd.DataFrame()
         preprocessed_path = '../sme_data/preprocess'

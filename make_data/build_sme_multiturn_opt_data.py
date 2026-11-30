@@ -410,10 +410,10 @@ def main():
     os.makedirs(args.output_dir, exist_ok=True)
     train_path = os.path.join(args.output_dir, "stage2_sme_multiturn_train.json")
     test_path = os.path.join(args.output_dir, "stage2_sme_multiturn_test.json")
-    # with open(train_path, "w") as f:
-    #     json.dump(train, f)
-    # with open(test_path, "w") as f:
-    #     json.dump(test, f)
+    with open(train_path, "w") as f:
+        json.dump(train, f)
+    with open(test_path, "w") as f:
+        json.dump(test, f)
     print(f"\nSaved -> {train_path}")
     print(f"Saved -> {test_path}")
 

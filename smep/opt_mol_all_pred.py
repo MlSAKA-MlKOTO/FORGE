@@ -1,10 +1,10 @@
 import pandas as pd
 from rdkit import Chem
 import torch as th
-from maskgnn import collate_molgraphs, EarlyStopping, run_a_train_epoch, \
+from .maskgnn import collate_molgraphs, EarlyStopping, run_a_train_epoch, \
     run_an_eval_epoch, set_random_seed, RGCN, Meter
 import pickle as pkl
-from build_data import build_mol_graph_for_one_mol, MolGraphDataset, collate_molgraphs
+from .build_data import build_mol_graph_for_one_mol, MolGraphDataset, collate_molgraphs
 from torch.utils.data import DataLoader
 from rdkit import Chem
 import itertools

@@ -19,7 +19,7 @@ class ModelArguments:
     model_path: Optional[str]=field(default="/home/user/workspace/mol1b")
     padding_side: Optional[str]=field(default='right')
     tokenizer_path: Optional[str]=None
-    use_flash_attn: bool = field(default=True, metadata={"help": "Use Flash Attention 2"})
+    use_flash_attn: bool = field(default=False, metadata={"help": "Use Flash Attention 2"})
     use_torch_compile: bool = field(default=False, metadata={"help": "Apply torch.compile to the model"})
 
 @dataclass
@@ -49,8 +49,11 @@ parser = transformers.HfArgumentParser((ModelArguments, DataArguments, WandbArgu
 model_args, data_args, wandb_args, training_args = parser.parse_args_into_dataclasses()
 
 from qwen3_mol_tokenizer import Qwen3MolTokenizer
-tokenizer=Qwen3MolTokenizer.from_pretrained(model_args.model_path)
-# tokenizer = transformers.AutoTokenizer.from_pretrained(model_args.model_path)
+try:
+    tokenizer = transformers.AutoTokenizer.from_pretrained(model_args.model_path)
+except:
+    tokenizer= Qwen3MolTokenizer.from_pretrained(model_args.model_path)
+
 wandb.init(
     project=wandb_args.wandb_project,
     id=f"{wandb_args.wandb_name}",
@@ -75,7 +78,7 @@ def tokenize_function(example,train=True):
     a=example['output']
     PROMPT="You are a chemist, you should think like a human expert and answer the question"
     instruction = tokenizer(
-            "<|im_start|>system\n{}<|im_end|>\n<|im_start|>user\n{}<|im_end|>\n<|im_start|>assistant\n".format(PROMPT,q+'\n'+i) ,
+            "<|im_start|>system\n{}<|im_end|>\n<|im_start|>user\n{}<|im_end|>\n<|im_start|>assistant\n".format(PROMPT,q+i) ,
             add_special_tokens=False,
         )
     response = tokenizer(a, add_special_tokens=False)
@@ -105,6 +108,7 @@ class DataCollator:
 transformers.logging.set_verbosity_info()
 file=json.load(open(data_args.data_path))
 df = pd.json_normalize(file)
+# df=pd.read_json(data_args.data_path,lines=True)
 dataset = datasets.Dataset.from_pandas(df)
 
 # Load model with Flash Attention 2 if requested

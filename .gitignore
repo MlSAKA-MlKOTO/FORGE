@@ -9,6 +9,10 @@ models/
 ./fragment_decoupling_analysis/figures
 ./deprecated
 */deprecated
+./old
+./eval_pmo/result
+./audit_results
+.claude
 analysis/
 chembl_36
 _genmol/
@@ -25,6 +29,7 @@ cache
 *.out
 *.pkl
 *.csv
+*.json
 # C extensions
 
 /paperwork2

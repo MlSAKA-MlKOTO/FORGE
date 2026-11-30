@@ -1,0 +1,3015 @@
+C=CCn1ccnc1CC(=O)Nc1cccc(-c2cccc(C(F)(F)F)n2)n1:
+- 0.25
+- 904
+CC(=O)Nc1cc(C#N)ccc1Cc1ccccc1NC(=O)[C@@H]1CC(=O)N(c2ccc(C)cc2)C1:
+- 0.26865671641791045
+- 581
+CC(=O)c1cc(Cc2ccccc2NC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)cc(F)c1O:
+- 0.26717557251908397
+- 552
+CC(=O)c1ccc(NCc2ccccc2NC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)cc1C(F)(F)F:
+- 0.3384615384615385
+- 263
+CC(=O)c1cccc(Nc2ccccc2NC(=O)[C@H]2CC(=O)N(c3ccc(C)cc3)C2)c1:
+- 0.2857142857142857
+- 322
+CC(=O)c1ccnc(CNC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)c1:
+- 0.2743362831858407
+- 403
+CC(C)(C)c1ccc2occ(CC(=O)NCCc3cccs3)c2c1:
+- 0.15833333333333333
+- 29
+CC(C)(C)c1ccc2occ(CC(=O)NCc3ccc(OC(F)(F)F)cc3)c2c1:
+- 0.24793388429752067
+- 50
+CC(C)(C)c1ccc2occ(CC(=O)Nc3ccccc3F)c2c1:
+- 0.2
+- 1
+CC(C)Cc1nc(SCC(=O)NC[C@@H]2CCCO2)c2c(=O)n(C)c(=O)n(C)c2n1:
+- 0.07857142857142857
+- 16
+CC(C)N1C[C@H](C(=O)Nc2ccccc2Cc2cccc(C(F)(F)F)n2)CC1=O:
+- 0.25833333333333336
+- 675
+CC(C)Oc1ccccc1-c1ccc(N2C[C@H](C(=O)Nc3cccc(C(F)(F)F)n3)CC2=O)cc1:
+- 0.352
+- 612
+CC(C)[C@@H](Oc1cccc(Cl)c1)C(=O)N1CCC(n2cccn2)CC1:
+- 0.12698412698412698
+- 20
+CC(C)c1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cccc(C(F)(F)F)c3)CC2=O)cc1:
+- 0.2932330827067669
+- 204
+CC(C)c1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3cccc(C(F)(F)F)n3)CC2=O)cc1:
+- 0.3203125
+- 686
+CC(O)CNc1cccc(-c2ccc(C(F)(F)F)nc2)n1:
+- 0.27722772277227725
+- 965
+CCC(Cc1ccccc1NC(=O)[C@H]1CC(=O)N(c2ccc(C)cc2)C1)C(C)(C)C:
+- 0.26229508196721313
+- 265
+CCCCC(=O)NC(=S)Nc1ccccc1C(=O)N1CCOCC1:
+- 0.09448818897637795
+- 18
+CCCCc1ccc(N2C[C@H](C(=O)Nc3cccc(C(F)(F)F)n3)CC2=O)cc1:
+- 0.3103448275862069
+- 442
+CCCOc1cnccc1Cc1ccccc1NC(=O)[C@H]1CC(=O)N(c2ccc(C)cc2)C1:
+- 0.26717557251908397
+- 544
+CCCc1cc(NC(=O)CN2C(=O)NC3(CCC(C)CC3)C2=O)n(C)n1:
+- 0.0916030534351145
+- 15
+CCCc1cc(NCc2ccccc2NC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)cc(C(F)(F)F)n1:
+- 0.34615384615384615
+- 305
+CCCc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCc3ccc(C(F)(F)F)nc3)CC2=O)cc1:
+- 0.3106060606060606
+- 418
+CCCc1cccc(NC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)n1:
+- 0.27927927927927926
+- 971
+CCCc1cnc(CNC(=O)[C@H]2CC(=O)N(c3ccc(C)cc3)C2)s1:
+- 0.23478260869565218
+- 340
+CCCc1csc(-c2ccccc2NC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)n1:
+- 0.2764227642276423
+- 377
+CCNc1cc(-c2cccc(NC(=O)[C@@H]3CC(=O)N(c4ccc(C)cc4)C3)n2)ccc1O:
+- 0.3170731707317073
+- 661
+CCOC(=O)[C@@H]1CCCN(C(=O)c2nc(-c3ccc(C)cc3)n3c2CCCCC3)C1:
+- 0.1984732824427481
+- 4
+CCOC(=O)c1csc(CNC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)c1:
+- 0.23529411764705882
+- 341
+CCOC(C)(C)c1cccc(NC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)n1:
+- 0.28448275862068967
+- 942
+CCOc1cc(NCc2ccccc2NC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)cc(C(F)(F)F)n1:
+- 0.34615384615384615
+- 300
+CCOc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cccc(C(F)(F)F)c3)CC2=O)cc1:
+- 0.291044776119403
+- 220
+CCOc1ccc(OCC)c([C@H]2C(=O)C3=C(CCC3)N(c3ccccc3C(F)(F)F)C(N)=C2c2nnc(Cc3ccccc3)o2)c1:
+- 0.20958083832335328
+- 23
+CCOc1ccc(OCC)c([C@H]2C(C#N)=C(N)N(c3ccc(Cl)cc3OC)C3=C2C(=O)CCC3)c1:
+- 0.14189189189189189
+- 37
+CCOc1ccc(OCC)c([C@H]2C(C#N)=C(N)N(c3ccccc3)C3=C2C(=O)CCC3)c1:
+- 0.17391304347826086
+- 40
+CCOc1ccc(OCC)c([C@H]2C(C#N)=C(N)N(c3ccccc3C(F)(F)F)C3=C2C(=O)CCC3)c1:
+- 0.2127659574468085
+- 11
+CCOc1ccc(OCC)c([C@H]2C(C#N)=C(N)N(c3ccccc3[N+](=O)[O-])C3=C2C(=O)CCC3)c1:
+- 0.15753424657534246
+- 28
+CCOc1ccc(SCc2ccccc2NC(=O)[C@H]2CC(=O)N(c3ccc(C)cc3)C2)cn1:
+- 0.27692307692307694
+- 490
+CCOc1cccc(-c2cccc(NC(=O)[C@@H]3CC(=O)N(c4ccc(C)cc4)C3)n2)c1:
+- 0.3114754098360656
+- 932
+CCOc1cccc(NC(=O)[C@H]2CC(=O)N(c3ccc(C)cc3)C2)n1:
+- 0.27927927927927926
+- 975
+CC[C@H](COc1ccc(-c2cccc(NC(=O)[C@H]3CC(=O)N(c4ccc(C)cc4)C3)n2)cc1)C(N)=O:
+- 0.3007518796992481
+- 979
+CC[NH+](CC)[C@](C)(CC)[C@H](O)c1cscc1Br:
+- 0.05454545454545454
+- 6
+CCc1c(F)cc(F)cc1NC(=O)[C@H]1CC(=O)N(c2ccc(C)cc2)C1:
+- 0.2767857142857143
+- 633
+CCc1cc(CNC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)nc(OC)c1:
+- 0.2564102564102564
+- 533
+CCc1cc(Nc2ccccc2NC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)cc(C(F)(F)F)n1:
+- 0.3629032258064516
+- 299
+CCc1cc(Nc2ccccc2NC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)nc(CC)n1:
+- 0.2692307692307692
+- 323
+CCc1cc(Nc2ccccc2NC(=O)[C@@H]2CC(=O)N(c3ccc(F)cc3)C2)cc(C(F)(F)F)n1:
+- 0.31007751937984496
+- 312
+CCc1ccc(C(=O)Nc2ccccc2Cc2cccc(C(F)(F)F)n2)cc1O:
+- 0.29914529914529914
+- 724
+CCc1ccc(CNC(=O)c2ccccc2NC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)cc1:
+- 0.2631578947368421
+- 62
+CCc1ccc(N2C[C@H](C(=O)NCc3cccc(C(F)(F)F)n3)CC2=O)cc1:
+- 0.3185840707964602
+- 814
+CCc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc(C(F)(F)F)c4)n3)CC2=O)cc1:
+- 0.3333333333333333
+- 597
+CCc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc(C(F)(F)F)n4)n3)CC2=O)cc1:
+- 0.3333333333333333
+- 901
+CCc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(C)cc3)CC2=O)cc1:
+- 0.2692307692307692
+- 74
+CCc1ccc(NC(=O)c2ccccc2NC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)cc1:
+- 0.2692307692307692
+- 60
+CCc1ccc(NCc2ccccc2NC(=O)[C@H]2CC(=O)N(c3ccc(C)cc3)C2)cc1:
+- 0.2734375
+- 216
+CCc1cccc(C(=O)Nc2ccccc2Sc2cccc(C(F)(F)F)n2)c1C:
+- 0.29914529914529914
+- 647
+CCc1ccccc1NC(=O)c1ccccc1NC(=O)[C@H]1CC(=O)N(c2ccc(C)cc2)C1:
+- 0.2692307692307692
+- 135
+CCc1ccnc(CNC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)c1:
+- 0.27927927927927926
+- 722
+CCc1nc(-c2cccc(NC(=O)[C@@H]3CC(=O)N(c4ccc(C)cc4)C3)n2)cnc1Br:
+- 0.2619047619047619
+- 885
+CCc1nc(NC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)ccc1C:
+- 0.2818181818181818
+- 683
+CNC(=O)Nc1cccc(-c2cccc(NC(=O)[C@@H]3CC(=O)N(c4ccc(C)cc4)C3)n2)n1:
+- 0.27906976744186046
+- 899
+CNC(=O)c1cnc(-c2ccccc2NC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)s1:
+- 0.272
+- 412
+COC(=O)[C@@H]1CO[C@H]2O[C@@H]1[C@@H]2N1C[C@H](C(=O)Nc2cccc(C(F)(F)F)n2)CC1=O:
+- 0.17557251908396945
+- 1000
+COC(=O)c1cc(Cc2ccccc2NC(=O)[C@H]2CC(=O)N(c3ccc(C)cc3)C2)ccc1Cl:
+- 0.2748091603053435
+- 173
+COC(=O)c1ccc(Cl)cc1NCc1ccccc1NC(=O)[C@@H]1CC(=O)N(c2ccc(C)cc2)C1:
+- 0.26865671641791045
+- 251
+COC(=O)c1cccc(N2C[C@H](C(=O)Nc3ccccc3Cc3cccc(C(F)(F)F)n3)CC2=O)c1:
+- 0.2835820895522388
+- 450
+COC(=O)c1cccc(NCc2ccccc2NC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)c1:
+- 0.2727272727272727
+- 238
+COC(=O)c1cccc(Oc2cccc(NC(=O)[C@@H]3CC(=O)N(c4ccc(C)cc4)C3)n2)c1:
+- 0.2890625
+- 623
+COC(=O)c1ccccc1NC(=O)c1ccccc1NC(=O)[C@@H]1CC(=O)N(c2ccc(C)cc2)C1:
+- 0.25925925925925924
+- 92
+COC(=O)c1cnc(N2C[C@H](C(=O)Nc3cccc(C(F)(F)F)n3)CC2=O)cc1Cl:
+- 0.23387096774193547
+- 817
+COC1(c2cccc(Sc3ccccc3NC(=O)[C@@H]3CC(=O)N(c4ccc(C)cc4)C3)n2)CCOCC1:
+- 0.2535211267605634
+- 503
+COCCCc1ccccc1NC(=O)[C@@H]1CC(=O)N(c2ccc(C)cc2)C1:
+- 0.26495726495726496
+- 467
+COCCN1C[C@H](C(=O)Nc2ccccc2C(=O)Nc2cccc(C(F)(F)F)c2)CC1=O:
+- 0.23076923076923078
+- 235
+COCc1cccc(NC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)n1:
+- 0.27927927927927926
+- 866
+COCc1cnn(-c2cccc(NC(=O)[C@@H]3CC(=O)N(c4ccc(C)cc4)C3)n2)c1:
+- 0.2764227642276423
+- 931
+CON(C)c1cc(-c2cccc(NC(=O)[C@@H]3CC(=O)N(c4ccc(C)cc4)C3)n2)ccn1:
+- 0.296
+- 921
+COc1c(-c2cccc(NC(=O)[C@@H]3CC(=O)N(c4ccc(C)cc4)C3)n2)ccnc1C(F)(F)F:
+- 0.34959349593495936
+- 823
+COc1cc(C(F)(F)F)ccc1N1C[C@H](C(=O)Nc2ccccc2CNc2ccc(C(F)(F)F)cc2F)CC1=O:
+- 0.23129251700680273
+- 225
+COc1cc(C(F)(F)F)ccc1NC(=O)c1ccccc1NC(=O)[C@H]1CC(=O)N(c2ccc(C)cc2)C1:
+- 0.3384615384615385
+- 153
+COc1cc(C(F)(F)F)ccc1NCc1ccccc1NC(=O)[C@@H]1CC(=O)N(c2ccc(C)cc2)C1:
+- 0.34375
+- 205
+COc1cc(C)ccc1N1C[C@H](C(=O)Nc2ccccc2C(=O)Nc2cccc(C(F)(F)F)c2)CC1=O:
+- 0.27007299270072993
+- 178
+COc1cc(Cl)ccc1N1C[C@H](C(=O)Nc2cccc(C(F)(F)F)n2)CC1=O:
+- 0.27586206896551724
+- 828
+COc1cc(Cl)ccc1NC(=O)c1ccccc1NC(=O)[C@@H]1CC(=O)N(c2ccc(C)cc2)C1:
+- 0.2748091603053435
+- 123
+COc1cc(Oc2ccccc2NC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)ccc1C#N:
+- 0.27906976744186046
+- 329
+COc1cc(Sc2ccccc2NC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)ccn1:
+- 0.2903225806451613
+- 486
+COc1cc(Sc2ccccc2NC(=O)[C@H]2CC(=O)N(c3ccc(C)cc3)C2)ncn1:
+- 0.28
+- 525
+COc1ccc(-c2ccc(N3C[C@H](C(=O)Nc4cccc(C(F)(F)F)n4)CC3=O)cc2)nn1:
+- 0.36666666666666664
+- 603
+COc1ccc(-c2cccc(NC(=O)[C@@H]3CC(=O)N(c4ccc(C)cc4)C3)n2)cn1:
+- 0.31932773109243695
+- 956
+COc1ccc(C(=O)N(C)[C@@H](C)C/C(N)=N/O)cc1O:
+- 0.10714285714285714
+- 7
+COc1ccc(CCCc2ccccc2NC(=O)[C@H]2CC(=O)N(c3ccc(C)cc3)C2)cc1F:
+- 0.2824427480916031
+- 357
+COc1ccc(CCc2ccccc2NC(=O)[C@H]2CC(=O)N(c3ccc(C)cc3)C2)cn1:
+- 0.28346456692913385
+- 384
+COc1ccc(CNC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)cc1F:
+- 0.2972972972972973
+- 382
+COc1ccc(CNC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)cn1:
+- 0.27927927927927926
+- 519
+COc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3cc(C)cc(C)c3)CC2=O)cc1:
+- 0.22794117647058823
+- 57
+COc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(C(F)(F)F)c(F)c3)CC2=O)cc1:
+- 0.28888888888888886
+- 143
+COc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(C)c(C)c3)CC2=O)c(C)c1:
+- 0.19014084507042253
+- 87
+COc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(C)cc3)CC2=O)cc1:
+- 0.2692307692307692
+- 85
+COc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccccc3)CC2=O)cc1:
+- 0.22556390977443608
+- 80
+COc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cccc(C(F)(F)F)c3)CC2=O)cc1:
+- 0.29770992366412213
+- 208
+COc1ccc(NC(=O)c2ccccc2NC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)c(C)c1:
+- 0.2748091603053435
+- 52
+COc1ccc(NC(=O)c2ccccc2NC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)c(O)c1:
+- 0.2748091603053435
+- 61
+COc1ccc(NC(=O)c2ccccc2NC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)c(OC)c1:
+- 0.26865671641791045
+- 43
+COc1ccc(NC(=O)c2ccccc2NC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)cc1:
+- 0.2692307692307692
+- 63
+COc1ccc(NC(=O)c2ccccc2NC(=O)[C@H]2CC(=O)N(c3ccc(C)cc3)C[C@@H]2C(=O)Nc2ccc(C)cc2F)cc1C:
+- 0.22699386503067484
+- 132
+COc1ccc(OC(F)F)cc1NCc1ccccc1NC(=O)[C@H]1CC(=O)N(c2ccc(C)cc2)C1:
+- 0.2814814814814815
+- 283
+COc1ccc(OCc2ccccc2NC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)c(OC)n1:
+- 0.2727272727272727
+- 737
+COc1cccc(NC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)n1:
+- 0.28703703703703703
+- 642
+COc1cccc(NC(=O)[C@H]2CC(=O)N(c3ccc(C)cc3)C2)n1:
+- 0.28703703703703703
+- 801
+COc1cccc(NCc2ccccc2NC(=O)[C@H]2CC(=O)N(c3ccc(C)cc3)C2)c1:
+- 0.28346456692913385
+- 261
+COc1ccccc1N1C[C@H](C(=O)Nc2ccccc2C(=O)Nc2ccccc2C(F)(F)F)CC1=O:
+- 0.23741007194244604
+- 119
+COc1ccccc1NCc1ccccc1NC(=O)[C@@H]1CC(=O)N(c2ccc(C)cc2)C1:
+- 0.2734375
+- 279
+COc1cccnc1NCc1ccc(N2C[C@H](C(=O)Nc3cccc(C(F)(F)F)n3)CC2=O)cc1:
+- 0.3076923076923077
+- 669
+COc1ccnc(-c2cccc(NC(=O)[C@H]3CC(=O)N(c4ccc(C)cc4)C3)n2)c1:
+- 0.2975206611570248
+- 747
+COc1nc(F)cc(NC(=O)[C@H]2CC(=O)N(c3ccc(C)cc3)C2)n1:
+- 0.2702702702702703
+- 902
+COc1nc(NC(=O)[C@H]2CC(=O)N(c3ccc(C)cc3)C2)cc(C(F)(F)F)n1:
+- 0.3577981651376147
+- 569
+COc1nccc(-c2ccccc2NC(=O)[C@H]2CC(=O)N(c3ccc(C)cc3)C2)n1:
+- 0.28688524590163933
+- 461
+COc1ncccc1NC(=O)[C@@H]1CC(=O)N(c2ccc(C)cc2)C1:
+- 0.27522935779816515
+- 608
+CSCc1cccc(NC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)n1:
+- 0.27927927927927926
+- 961
+CSc1cc(COc2cccc(NC(=O)[C@H]3CC(=O)N(c4ccc(C)cc4)C3)n2)cnc1C(F)(F)F:
+- 0.3333333333333333
+- 830
+CSc1cc(Cc2ccccc2NC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)nc(C(F)(F)F)n1:
+- 0.3412698412698413
+- 472
+CSc1ccc(COc2ccc(CNC(=O)[C@@H]3CC(=O)N(c4ccc(C)cc4)C3)cn2)cc1:
+- 0.27692307692307694
+- 791
+CSc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccnc(C(F)(F)F)c4)n3)CC2=O)cc1:
+- 0.3442622950819672
+- 805
+CSc1ccc(N2C[C@H](C(=O)Nc3cccc(C(F)(F)F)n3)CC2=O)cc1:
+- 0.32727272727272727
+- 588
+CSc1ccc(N2C[C@H](C(=O)Nc3ccccc3Sc3cccc(C(F)(F)F)n3)CC2=O)cc1:
+- 0.3253968253968254
+- 535
+CSc1ccc(NC(=O)c2ccccc2NC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)cc1:
+- 0.2692307692307692
+- 78
+C[C@@H]1CC(Nc2cncc(-c3nncn3C)c2)C[C@@H](C)C1:
+- 0.10084033613445378
+- 2
+C[C@@H]1CN(C(=O)c2cc(Br)cn2C)CC[C@H]1[NH3+]:
+- 0.07339449541284404
+- 10
+C[C@H]1c2cc(F)ccc2CC[C@@H]1N1C[C@H](C(=O)Nc2ccccc2CNc2ccc(C(F)(F)F)cc2F)CC1=O:
+- 0.22818791946308725
+- 276
+Cc1c(/C=N/c2cc(Br)ccn2)c(O)n2c(nc3ccccc32)c1C#N:
+- 0.1693548387096774
+- 9
+Cc1c(NC(=O)CSc2nc3sc4c(c3c(=O)[nH]2)CCCC4)c(=O)n(-c2ccccc2)n1C:
+- 0.13793103448275862
+- 19
+Cc1cc(Br)ccc1C(=O)Nc1ccccc1CNc1ccc(C(F)(F)F)cc1F:
+- 0.2727272727272727
+- 215
+Cc1cc(C(F)(F)F)ccc1NCc1ccccc1NC(=O)[C@@H]1CC(=O)N(c2ccc(C(F)(F)F)cc2)C1:
+- 0.29411764705882354
+- 222
+Cc1cc(C(F)(F)F)ccc1NCc1ccccc1NC(=O)[C@@H]1CC(=O)N(c2ccc(F)cc2)C1:
+- 0.31007751937984496
+- 252
+Cc1cc(C(F)(F)F)ccc1NCc1ccccc1NC(=O)[C@@H]1CC(=O)N(c2ccc(NS(C)(=O)=O)cc2)C1:
+- 0.3161764705882353
+- 233
+Cc1cc(C(F)(F)F)ccc1NCc1ccccc1NC(=O)[C@H]1CC(=O)N(c2ccc(C(F)(F)F)cc2)C1:
+- 0.29411764705882354
+- 268
+Cc1cc(C)cc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(C(F)(F)F)cc3F)CC2=O)c1:
+- 0.25735294117647056
+- 237
+Cc1cc(C)cc(NC(=O)c2ccccc2NC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3C)C2)c1:
+- 0.19424460431654678
+- 44
+Cc1cc(C)cc(NC(=O)c2ccccc2NC(=O)[C@@H]2CC(=O)N(c3ccc(Cl)cc3)C2)c1:
+- 0.23308270676691728
+- 48
+Cc1cc(F)c(F)c(N2C[C@H](C(=O)Nc3cccc(-c4cccc(C(F)(F)F)c4)n3)CC2=O)n1:
+- 0.2595419847328244
+- 750
+Cc1cc(F)ccc1N1C[C@H](C(=O)Nc2cccc(-c3ccnc(C(F)(F)F)c3)n2)CC1=O:
+- 0.304
+- 844
+Cc1cc(O)cc(C)c1N1C[C@H](C(=O)NCc2ccc(C(F)(F)F)nc2)CC1=O:
+- 0.25
+- 368
+Cc1ccc(-c2cccc(NC(=O)[C@@H]3CC(=O)N(c4ccc(C)cc4)C3)n2)cc1:
+- 0.3391304347826087
+- 711
+Cc1ccc(-c2nc(C(=O)N(C)C3CCOC3)c3n2CCCCC3)cc1:
+- 0.2066115702479339
+- 27
+Cc1ccc(-c2nc(C(=O)N(CC(N)=O)CC(C)C)c3n2CCCCC3)cc1:
+- 0.22131147540983606
+- 32
+Cc1ccc(-c2nc(C(=O)N3CCCC3)c3n2CCCCC3)cc1:
+- 0.21551724137931033
+- 31
+Cc1ccc(-c2nc(C(=O)N3CCCC3C)c3n2CCCCC3)cc1:
+- 0.211864406779661
+- 25
+Cc1ccc(-c2nc(C(=O)NC3CCCCC3)c3n2CCCCC3)cc1:
+- 0.20491803278688525
+- 30
+Cc1ccc(-c2nc(NC(=O)CN3CCOCC3)c3n2CCCCC3)cc1:
+- 0.2
+- 26
+Cc1ccc(C(=O)Nc2nccn2C)cc1:
+- 0.23404255319148937
+- 743
+Cc1ccc(C)c(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3cccc(C(F)(F)F)c3)CC2=O)c1:
+- 0.27611940298507465
+- 109
+Cc1ccc(CNC(=O)Cc2coc3ccc(C(C)(C)C)cc23)cc1:
+- 0.25892857142857145
+- 36
+Cc1ccc(CNC(=O)Cc2coc3ccc(C(C)(C)Cl)cc23)cc1:
+- 0.25892857142857145
+- 53
+Cc1ccc(CNC(=O)Cc2coc3ccc(NC4CC5C=CC4C5)cc23)cc1:
+- 0.2283464566929134
+- 41
+Cc1ccc(CNC(=O)c2ccccc2NC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)cc1:
+- 0.2692307692307692
+- 17
+Cc1ccc(N2C[C@@H](C(=O)Nc3cccc(-c4cccc(C)c4)n3)CC2=O)cc1:
+- 0.3275862068965517
+- 913
+Cc1ccc(N2C[C@@H](C(=O)Nc3cccc(C)n3)CC2=O)cc1:
+- 0.29523809523809524
+- 819
+Cc1ccc(N2C[C@@H](C(=O)Nc3ccccc3-c3nc(C)no3)CC2=O)cc1:
+- 0.2796610169491525
+- 414
+Cc1ccc(N2C[C@@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(Cl)c(C(F)(F)F)c3)CC2=O)cc1:
+- 0.3464566929133858
+- 134
+Cc1ccc(N2C[C@@H](C(=O)Nc3ccccc3CCNc3cc(C(F)(F)F)c(C)cc3C)CC2=O)cc1:
+- 0.3181818181818182
+- 324
+Cc1ccc(N2C[C@@H](C(=O)Nc3ccccc3CNc3cc(C)ccc3C)CC2=O)cc1:
+- 0.2857142857142857
+- 274
+Cc1ccc(N2C[C@@H](C(=O)Nc3ccccc3CNc3cccc(C)c3)CC2=O)cc1:
+- 0.2903225806451613
+- 179
+Cc1ccc(N2C[C@@H](C(=O)Nc3ccsc3C)CC2=O)cc1:
+- 0.26666666666666666
+- 457
+Cc1ccc(N2C[C@H](C(=O)N(C)c3ccc(C)s3)CC2=O)cc1:
+- 0.27358490566037735
+- 806
+Cc1ccc(N2C[C@H](C(=O)N(C)c3ccccc3F)CC2=O)cc1:
+- 0.3018867924528302
+- 701
+Cc1ccc(N2C[C@H](C(=O)NC(=C3C=CC(=O)C3)c3ccccc3)CC2=O)cc1:
+- 0.2727272727272727
+- 411
+Cc1ccc(N2C[C@H](C(=O)NC(C)c3cc(C)ccc3F)CC2=O)cc1:
+- 0.3
+- 559
+Cc1ccc(N2C[C@H](C(=O)NCC(C)c3ccccn3)CC2=O)cc1:
+- 0.26785714285714285
+- 338
+Cc1ccc(N2C[C@H](C(=O)NCCCc3ccccc3)CC2=O)cc1:
+- 0.2767857142857143
+- 349
+Cc1ccc(N2C[C@H](C(=O)NCCCc3ccccn3)CC2=O)cc1:
+- 0.26548672566371684
+- 396
+Cc1ccc(N2C[C@H](C(=O)NCCOc3ccc(F)cc3)CC2=O)cc1:
+- 0.3063063063063063
+- 652
+Cc1ccc(N2C[C@H](C(=O)NCCOc3cccc(F)n3)CC2=O)cc1:
+- 0.2831858407079646
+- 370
+Cc1ccc(N2C[C@H](C(=O)NCCSc3cc(C)ccn3)CC2=O)cc1:
+- 0.2719298245614035
+- 452
+Cc1ccc(N2C[C@H](C(=O)NCCc3c[nH]cn3)CC2=O)cc1:
+- 0.24545454545454545
+- 372
+Cc1ccc(N2C[C@H](C(=O)NCCc3ccnc(Cl)c3)CC2=O)cc1:
+- 0.27927927927927926
+- 319
+Cc1ccc(N2C[C@H](C(=O)NCCc3nc(Cl)c(C(F)(F)F)s3)CC2=O)cc1:
+- 0.30973451327433627
+- 816
+Cc1ccc(N2C[C@H](C(=O)NCNc3ccc(C(F)(F)F)nn3)CC2=O)cc1:
+- 0.3669724770642202
+- 677
+Cc1ccc(N2C[C@H](C(=O)NCSc3cc(Cl)ncn3)CC2=O)cc1:
+- 0.25663716814159293
+- 515
+Cc1ccc(N2C[C@H](C(=O)NCc3cc(Br)cc(C(F)F)n3)CC2=O)cc1:
+- 0.2807017543859649
+- 689
+Cc1ccc(N2C[C@H](C(=O)NCc3cc(Br)ccn3)CC2=O)cc1:
+- 0.28703703703703703
+- 682
+Cc1ccc(N2C[C@H](C(=O)NCc3cc(C(F)(F)F)ccc3C)CC2=O)cc1:
+- 0.37037037037037035
+- 318
+Cc1ccc(N2C[C@H](C(=O)NCc3cc(C(F)(F)F)ccc3CN3C(=O)c4ccccc4C3=O)CC2=O)cc1:
+- 0.3235294117647059
+- 352
+Cc1ccc(N2C[C@H](C(=O)NCc3cc(C(F)(F)F)n[nH]3)CC2=O)cc1:
+- 0.3619047619047619
+- 710
+Cc1ccc(N2C[C@H](C(=O)NCc3cc(C(F)F)ccn3)CC2=O)cc1:
+- 0.2972972972972973
+- 656
+Cc1ccc(N2C[C@H](C(=O)NCc3cc(C)c(Br)s3)CC2=O)cc1:
+- 0.2545454545454545
+- 780
+Cc1ccc(N2C[C@H](C(=O)NCc3cc(Cl)cc(C(F)(F)F)c3)CC2=O)cc1:
+- 0.34545454545454546
+- 360
+Cc1ccc(N2C[C@H](C(=O)NCc3cc(Cl)ccn3)CC2=O)cc1:
+- 0.28703703703703703
+- 524
+Cc1ccc(N2C[C@H](C(=O)NCc3cc(F)c4[nH]ncc4c3)CC2=O)cc1:
+- 0.27586206896551724
+- 611
+Cc1ccc(N2C[C@H](C(=O)NCc3cc(SCC4CCCCC4)ncn3)CC2=O)cc1:
+- 0.2196969696969697
+- 685
+Cc1ccc(N2C[C@H](C(=O)NCc3ccc(-c4ccccc4C(C)(C)C#N)nc3)CC2=O)cc1:
+- 0.2846153846153846
+- 696
+Cc1ccc(N2C[C@H](C(=O)NCc3ccc(-c4cccnc4)nc3)CC2=O)cc1:
+- 0.3025210084033613
+- 751
+Cc1ccc(N2C[C@H](C(=O)NCc3ccc(-c4ccco4)nc3)CC2=O)cc1:
+- 0.29914529914529914
+- 379
+Cc1ccc(N2C[C@H](C(=O)NCc3ccc(-c4nccc(CO)n4)nc3)CC2=O)cc1:
+- 0.28
+- 712
+Cc1ccc(N2C[C@H](C(=O)NCc3ccc(-c4ncnc5ncccc45)nc3)CC2=O)cc1:
+- 0.26515151515151514
+- 670
+Cc1ccc(N2C[C@H](C(=O)NCc3ccc(Br)nc3)CC2=O)cc1:
+- 0.28703703703703703
+- 561
+Cc1ccc(N2C[C@H](C(=O)NCc3ccc(C(F)(F)F)cn3)CC2=O)cc1:
+- 0.3644859813084112
+- 364
+Cc1ccc(N2C[C@H](C(=O)NCc3ccc(C(F)(F)F)nc3)CC2=O)cc1:
+- 0.3904761904761905
+- 316
+Cc1ccc(N2C[C@H](C(=O)NCc3ccc(C(F)F)nc3)CC2=O)cc1:
+- 0.2972972972972973
+- 548
+Cc1ccc(N2C[C@H](C(=O)NCc3ccc(C)cn3)CC2=O)cc1:
+- 0.28703703703703703
+- 808
+Cc1ccc(N2C[C@H](C(=O)NCc3ccc(C=C(Cl)Cl)cn3)CC2=O)cc1:
+- 0.2672413793103448
+- 726
+Cc1ccc(N2C[C@H](C(=O)NCc3ccc(CC4CC4)cc3)CC2=O)cc1:
+- 0.28695652173913044
+- 348
+Cc1ccc(N2C[C@H](C(=O)NCc3ccc(Cc4cccc(F)c4F)nc3)CC2=O)cc1:
+- 0.3064516129032258
+- 365
+Cc1ccc(N2C[C@H](C(=O)NCc3ccc(Cl)cc3C(F)(F)F)CC2=O)cc1:
+- 0.37037037037037035
+- 344
+Cc1ccc(N2C[C@H](C(=O)NCc3ccc(Cl)nc3)CC2=O)cc1:
+- 0.28703703703703703
+- 583
+Cc1ccc(N2C[C@H](C(=O)NCc3ccc(N4CCOCC4)nc3)CC2=O)cc1:
+- 0.25
+- 476
+Cc1ccc(N2C[C@H](C(=O)NCc3ccc(OC(F)(F)F)cc3)CC2=O)cc1:
+- 0.3669724770642202
+- 824
+Cc1ccc(N2C[C@H](C(=O)NCc3ccc(OC(F)(F)F)nc3)CC2=O)cc1:
+- 0.34234234234234234
+- 517
+Cc1ccc(N2C[C@H](C(=O)NCc3ccc(OC(F)F)nc3)CC2=O)cc1:
+- 0.2894736842105263
+- 516
+Cc1ccc(N2C[C@H](C(=O)NCc3ccc(Oc4cccc(C(F)(F)F)n4)nc3)CC2=O)cc1:
+- 0.38016528925619836
+- 553
+Cc1ccc(N2C[C@H](C(=O)NCc3ccc(Sc4ccccn4)nc3)CC2=O)cc1:
+- 0.2845528455284553
+- 773
+Cc1ccc(N2C[C@H](C(=O)NCc3ccc4c(c3)OC(F)(F)O4)CC2=O)cc1:
+- 0.29310344827586204
+- 678
+Cc1ccc(N2C[C@H](C(=O)NCc3ccc4ccccc4n3)CC2=O)cc1:
+- 0.3185840707964602
+- 428
+Cc1ccc(N2C[C@H](C(=O)NCc3ccc4cccnc4c3)CC2=O)cc1:
+- 0.3185840707964602
+- 564
+Cc1ccc(N2C[C@H](C(=O)NCc3cccc(-c4cc(C(F)(F)F)ccn4)n3)CC2=O)cc1:
+- 0.36666666666666664
+- 767
+Cc1ccc(N2C[C@H](C(=O)NCc3cccc(-c4ccsc4)n3)CC2=O)cc1:
+- 0.3103448275862069
+- 742
+Cc1ccc(N2C[C@H](C(=O)NCc3cccc(-c4cncs4)c3)CC2=O)cc1:
+- 0.3103448275862069
+- 574
+Cc1ccc(N2C[C@H](C(=O)NCc3cccc(C#N)n3)CC2=O)cc1:
+- 0.27927927927927926
+- 448
+Cc1ccc(N2C[C@H](C(=O)NCc3cccc(C(F)(F)F)c3)CC2=O)cc1:
+- 0.37735849056603776
+- 778
+Cc1ccc(N2C[C@H](C(=O)NCc3cccc(C(F)(F)F)n3)CC2=O)cc1:
+- 0.3904761904761905
+- 704
+Cc1ccc(N2C[C@H](C(=O)NCc3cccc(C(N)=O)c3)CC2=O)cc1:
+- 0.2972972972972973
+- 731
+Cc1ccc(N2C[C@H](C(=O)NCc3cccc(Cl)n3)CC2=O)cc1:
+- 0.28703703703703703
+- 716
+Cc1ccc(N2C[C@H](C(=O)NCc3cccc(Cn4cnnc4)c3)CC2=O)cc1:
+- 0.2809917355371901
+- 328
+Cc1ccc(N2C[C@H](C(=O)NCc3cccc(F)c3)CC2=O)cc1:
+- 0.3113207547169811
+- 446
+Cc1ccc(N2C[C@H](C(=O)NCc3cccc(SC(F)(F)F)c3)CC2=O)cc1:
+- 0.35454545454545455
+- 378
+Cc1ccc(N2C[C@H](C(=O)NCc3ccccc3)CC2=O)cc1:
+- 0.29245283018867924
+- 491
+Cc1ccc(N2C[C@H](C(=O)NCc3ccccc3Br)CC2=O)cc1:
+- 0.28703703703703703
+- 643
+Cc1ccc(N2C[C@H](C(=O)NCc3cccs3)CC2=O)cc1:
+- 0.2641509433962264
+- 523
+Cc1ccc(N2C[C@H](C(=O)NCc3ccncc3C(F)(F)F)CC2=O)cc1:
+- 0.35185185185185186
+- 753
+Cc1ccc(N2C[C@H](C(=O)NCc3ccno3)CC2=O)cc1:
+- 0.2641509433962264
+- 766
+Cc1ccc(N2C[C@H](C(=O)NCc3ccoc3)CC2=O)cc1:
+- 0.2641509433962264
+- 951
+Cc1ccc(N2C[C@H](C(=O)NCc3ccsc3F)CC2=O)cc1:
+- 0.27102803738317754
+- 572
+Cc1ccc(N2C[C@H](C(=O)NCc3cn[nH]c3)CC2=O)cc1:
+- 0.2523364485981308
+- 769
+Cc1ccc(N2C[C@H](C(=O)NCc3cnc(C(F)(F)F)nc3)CC2=O)cc1:
+- 0.32727272727272727
+- 437
+Cc1ccc(N2C[C@H](C(=O)NCc3cnc(C(F)F)cn3)CC2=O)cc1:
+- 0.2631578947368421
+- 598
+Cc1ccc(N2C[C@H](C(=O)NCc3cnc(C)s3)CC2=O)cc1:
+- 0.24770642201834864
+- 480
+Cc1ccc(N2C[C@H](C(=O)NCc3cnc(C4CC4)c(Cl)c3)CC2=O)cc1:
+- 0.2564102564102564
+- 454
+Cc1ccc(N2C[C@H](C(=O)NCc3cnc(Cl)cn3)CC2=O)cc1:
+- 0.25225225225225223
+- 794
+Cc1ccc(N2C[C@H](C(=O)NCc3cnc(O)cn3)CC2=O)cc1:
+- 0.25225225225225223
+- 477
+Cc1ccc(N2C[C@H](C(=O)NCc3cnc(OC(F)(F)F)cn3)CC2=O)cc1:
+- 0.30701754385964913
+- 550
+Cc1ccc(N2C[C@H](C(=O)NCc3cncc(C(F)(F)F)c3)CC2=O)cc1:
+- 0.35185185185185186
+- 580
+Cc1ccc(N2C[C@H](C(=O)NCc3cncc(C(F)(F)F)n3)CC2=O)cc1:
+- 0.35185185185185186
+- 527
+Cc1ccc(N2C[C@H](C(=O)NCc3cncc(Cl)c3)CC2=O)cc1:
+- 0.27522935779816515
+- 474
+Cc1ccc(N2C[C@H](C(=O)NCc3cnccc3[N+](=O)[O-])CC2=O)cc1:
+- 0.2631578947368421
+- 782
+Cc1ccc(N2C[C@H](C(=O)NCc3csc(C(F)(F)F)n3)CC2=O)cc1:
+- 0.32407407407407407
+- 605
+Cc1ccc(N2C[C@H](C(=O)NCc3nc(C(F)(F)F)no3)CC2=O)cc1:
+- 0.3119266055045872
+- 529
+Cc1ccc(N2C[C@H](C(=O)NCc3nc(Cl)ccc3Br)CC2=O)cc1:
+- 0.2818181818181818
+- 626
+Cc1ccc(N2C[C@H](C(=O)NCc3nc4ccccc4[nH]3)CC2=O)cc1:
+- 0.2920353982300885
+- 371
+Cc1ccc(N2C[C@H](C(=O)NCc3ncc(C(F)(F)F)s3)CC2=O)cc1:
+- 0.32407407407407407
+- 627
+Cc1ccc(N2C[C@H](C(=O)NCc3ncc(C(F)F)cn3)CC2=O)cc1:
+- 0.2631578947368421
+- 800
+Cc1ccc(N2C[C@H](C(=O)NCc3ncc(C)cn3)CC2=O)cc1:
+- 0.25225225225225223
+- 406
+Cc1ccc(N2C[C@H](C(=O)NCc3ncc(Cl)cc3Cl)CC2=O)cc1:
+- 0.2702702702702703
+- 518
+Cc1ccc(N2C[C@H](C(=O)NCc3ncccc3C(F)(F)F)CC2=O)cc1:
+- 0.35185185185185186
+- 662
+Cc1ccc(N2C[C@H](C(=O)NCc3nccs3)CC2=O)cc1:
+- 0.2523364485981308
+- 498
+Cc1ccc(N2C[C@H](C(=O)NCc3noc(C(F)(F)F)n3)CC2=O)cc1:
+- 0.3119266055045872
+- 771
+Cc1ccc(N2C[C@H](C(=O)NN(C)Cc3ccccc3)CC2=O)cc1:
+- 0.27927927927927926
+- 489
+Cc1ccc(N2C[C@H](C(=O)N[C@@H]3CC[C@@H]3C(F)(F)F)CC2=O)cc1:
+- 0.2803738317757009
+- 690
+Cc1ccc(N2C[C@H](C(=O)N[C@H](c3ccc(F)cc3)c3cncs3)CC2=O)cc1:
+- 0.3162393162393162
+- 509
+Cc1ccc(N2C[C@H](C(=O)N[C@H](c3ccccc3)C(F)(F)F)CC2=O)cc1:
+- 0.35185185185185186
+- 592
+Cc1ccc(N2C[C@H](C(=O)N[C@H]3CCC[C@@H]3c3ccccc3)CC2=O)cc1:
+- 0.2627118644067797
+- 785
+Cc1ccc(N2C[C@H](C(=O)N[C@H]3CC[C@H](Nc4cccc(C(F)(F)F)c4)C3)CC2=O)cc1:
+- 0.3305785123966942
+- 620
+Cc1ccc(N2C[C@H](C(=O)Nc3c(-c4ccccc4C)ccc[n+]3C)CC2=O)cc1:
+- 0.2786885245901639
+- 366
+Cc1ccc(N2C[C@H](C(=O)Nc3c(F)cncc3Br)CC2=O)cc1:
+- 0.2777777777777778
+- 813
+Cc1ccc(N2C[C@H](C(=O)Nc3cc(C(F)(F)F)ccn3)CC2=O)cc1:
+- 0.375
+- 460
+Cc1ccc(N2C[C@H](C(=O)Nc3cc(C(F)F)cc(Cl)n3)CC2=O)cc1:
+- 0.2882882882882883
+- 739
+Cc1ccc(N2C[C@H](C(=O)Nc3cc(Cl)ccc3C(F)(F)F)CC2=O)cc1:
+- 0.38095238095238093
+- 883
+Cc1ccc(N2C[C@H](C(=O)Nc3cc([N+](=O)[O-])cs3)CC2=O)cc1:
+- 0.2545454545454545
+- 693
+Cc1ccc(N2C[C@H](C(=O)Nc3cc4cncnc4s3)CC2=O)cc1:
+- 0.2767857142857143
+- 852
+Cc1ccc(N2C[C@H](C(=O)Nc3ccc(C(F)(F)F)nc3)CC2=O)cc1:
+- 0.4019607843137255
+- 982
+Cc1ccc(N2C[C@H](C(=O)Nc3ccc(CCCC4CCC4)nc3)CC2=O)cc1:
+- 0.25203252032520324
+- 994
+Cc1ccc(N2C[C@H](C(=O)Nc3ccc(Cl)c(OC(F)(F)F)c3)CC2=O)cc1:
+- 0.3577981651376147
+- 981
+Cc1ccc(N2C[C@H](C(=O)Nc3ccc(Cl)nc3F)CC2=O)cc1:
+- 0.3018867924528302
+- 772
+Cc1ccc(N2C[C@H](C(=O)Nc3ccc4c(c3)C(O)CC4)CC2=O)cc1:
+- 0.2831858407079646
+- 556
+Cc1ccc(N2C[C@H](C(=O)Nc3ccc4cn[nH]c4c3)CC2=O)cc1:
+- 0.3119266055045872
+- 978
+Cc1ccc(N2C[C@H](C(=O)Nc3ccc4nonc4c3)CC2=O)cc1:
+- 0.3
+- 679
+Cc1ccc(N2C[C@H](C(=O)Nc3ccc4occc4c3)CC2=O)cc1:
+- 0.32407407407407407
+- 793
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4c(C(N)=O)cccc4C(F)(F)F)n3)CC2=O)cc1:
+- 0.36585365853658536
+- 898
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4c(F)ccc(Cl)c4CO)n3)CC2=O)cc1:
+- 0.29838709677419356
+- 968
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4c(F)ccnc4N)n3)CC2=O)cc1:
+- 0.31092436974789917
+- 960
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cc(Br)cc(C(F)(F)F)n4)n3)CC2=O)cc1:
+- 0.3813559322033898
+- 748
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cc(C#N)ccn4)n3)CC2=O)cc1:
+- 0.2975206611570248
+- 788
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cc(C(F)(F)F)c(C)s4)n3)CC2=O)cc1:
+- 0.3559322033898305
+- 967
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cc(C(F)(F)F)ccn4)n3)CC2=O)cc1:
+- 0.37606837606837606
+- 906
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cc(C(F)F)c5ncn(C)c5c4)n3)CC2=O)cc1:
+- 0.2878787878787879
+- 838
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cc(C(F)F)cc(C(F)(F)F)n4)n3)CC2=O)cc1:
+- 0.36585365853658536
+- 781
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cc(CC(F)(F)F)c[nH]4)n3)CC2=O)cc1:
+- 0.35294117647058826
+- 878
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cc(CO)ccc4F)n3)CC2=O)cc1:
+- 0.3140495867768595
+- 958
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cc(Cl)c(F)c(Cl)n4)n3)CC2=O)cc1:
+- 0.2845528455284553
+- 880
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cc(Cl)nc(O)n4)n3)CC2=O)cc1:
+- 0.2786885245901639
+- 1001
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cc(F)cc(Cl)c4)n3)CC2=O)cc1:
+- 0.31092436974789917
+- 862
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cc5c(cc4C(F)(F)F)COC5)n3)CC2=O)cc1:
+- 0.33858267716535434
+- 976
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cc5ccccc5[nH]4)n3)CC2=O)cc1:
+- 0.29838709677419356
+- 957
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cc[nH]n4)n3)CC2=O)cc1:
+- 0.30701754385964913
+- 1003
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc(-c5ccccc5)cc4)n3)CC2=O)cc1:
+- 0.29770992366412213
+- 923
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc(Br)cc4)n3)CC2=O)cc1:
+- 0.3391304347826087
+- 1004
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc(C#N)nc4)n3)CC2=O)cc1:
+- 0.31932773109243695
+- 955
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc(C(C)(C)O)cn4)n3)CC2=O)cc1:
+- 0.29838709677419356
+- 836
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc(C(Cl)(Cl)Cl)cc4)n3)CC2=O)cc1:
+- 0.3305785123966942
+- 969
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc(C(F)(F)F)cc4)n3)CC2=O)cc1:
+- 0.41228070175438597
+- 820
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc(C(F)(F)F)nc4)n3)CC2=O)cc1:
+- 0.4247787610619469
+- 936
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc(C(F)(F)F)o4)n3)CC2=O)cc1:
+- 0.38596491228070173
+- 667
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc(C(F)(F)F)s4)n3)CC2=O)cc1:
+- 0.38596491228070173
+- 943
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc(C(N)=O)cc4)n3)CC2=O)cc1:
+- 0.33613445378151263
+- 949
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc(C)nc4)n3)CC2=O)cc1:
+- 0.3275862068965517
+- 933
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc(C5CCCCC5)cc4)n3)CC2=O)cc1:
+- 0.29770992366412213
+- 991
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc(CC(=O)C(F)(F)F)nc4)n3)CC2=O)cc1:
+- 0.3629032258064516
+- 945
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc(CF)cc4)n3)CC2=O)cc1:
+- 0.3418803418803419
+- 954
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc(CNC5CC5)cn4)n3)CC2=O)cc1:
+- 0.27692307692307694
+- 935
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc(Cl)c(Cl)c4F)n3)CC2=O)cc1:
+- 0.30578512396694213
+- 997
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc(Cl)cc4)n3)CC2=O)cc1:
+- 0.3391304347826087
+- 888
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc(Cl)nc4)n3)CC2=O)cc1:
+- 0.3275862068965517
+- 983
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc(Cl)s4)n3)CC2=O)cc1:
+- 0.3130434782608696
+- 985
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc(F)c(F)c4)n3)CC2=O)cc1:
+- 0.3565217391304348
+- 837
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc(F)cc4)n3)CC2=O)cc1:
+- 0.3508771929824561
+- 895
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc(F)cc4F)n3)CC2=O)cc1:
+- 0.3333333333333333
+- 998
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc(F)nc4)n3)CC2=O)cc1:
+- 0.3391304347826087
+- 797
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc(N)nc4)n3)CC2=O)cc1:
+- 0.3391304347826087
+- 999
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc(O)c(F)c4)n3)CC2=O)cc1:
+- 0.3448275862068966
+- 973
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc(OC(F)(F)F)cc4)n3)CC2=O)cc1:
+- 0.3898305084745763
+- 834
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc(OC(F)(F)F)cn4)n3)CC2=O)cc1:
+- 0.35537190082644626
+- 822
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc(OC(F)F)nc4)n3)CC2=O)cc1:
+- 0.32786885245901637
+- 870
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc(OC(F)F)nn4)n3)CC2=O)cc1:
+- 0.3064516129032258
+- 839
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc(S(F)(F)(F)(F)F)cc4)n3)CC2=O)cc1:
+- 0.34146341463414637
+- 986
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc([N+](=O)[O-])cc4)n3)CC2=O)cc1:
+- 0.325
+- 856
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc([N+](=O)[O-])cn4)n3)CC2=O)cc1:
+- 0.2926829268292683
+- 713
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc5[nH]ncc5c4)n3)CC2=O)cc1:
+- 0.319672131147541
+- 506
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc5nc(C(F)(F)F)cn5n4)n3)CC2=O)cc1:
+- 0.3821138211382114
+- 938
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc5nc(C(F)(F)F)nn5c4)n3)CC2=O)cc1:
+- 0.3821138211382114
+- 876
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc5ncc(F)n5c4)n3)CC2=O)cc1:
+- 0.31451612903225806
+- 868
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc5oncc5c4)n3)CC2=O)cc1:
+- 0.319672131147541
+- 992
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccc5sccc5c4)n3)CC2=O)cc1:
+- 0.319672131147541
+- 694
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc(C#N)c4)n3)CC2=O)cc1:
+- 0.31932773109243695
+- 972
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc(C(=O)N5CCOC5)c4)n3)CC2=O)cc1:
+- 0.2835820895522388
+- 853
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc(C(=O)O)c4)n3)CC2=O)cc1:
+- 0.3140495867768595
+- 809
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc(C(=O)c5ccsc5)c4)n3)CC2=O)cc1:
+- 0.2835820895522388
+- 846
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc(C(C)(C)C)c4)n3)CC2=O)cc1:
+- 0.319672131147541
+- 930
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc(C(C)C(=O)NC5CC5)c4)n3)CC2=O)cc1:
+- 0.2814814814814815
+- 887
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc(C(C)C)c4)n3)CC2=O)cc1:
+- 0.3140495867768595
+- 458
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc(C(F)(F)F)c4)n3)CC2=O)cc1:
+- 0.4
+- 528
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc(C(F)(F)F)n4)n3)CC2=O)cc1:
+- 0.4
+- 803
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc(C(F)F)n4)n3)CC2=O)cc1:
+- 0.3140495867768595
+- 875
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc(C5(C#N)CCC5)c4)n3)CC2=O)cc1:
+- 0.2923076923076923
+- 910
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc(C5=CN(C6=NC7CNCC7N6)C5=O)n4)n3)CC2=O)cc1:
+- 0.23376623376623376
+- 884
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc(Cl)c4)n3)CC2=O)cc1:
+- 0.3275862068965517
+- 877
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc(Cl)n4)n3)CC2=O)cc1:
+- 0.3050847457627119
+- 609
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc(F)c4)n3)CC2=O)cc1:
+- 0.3391304347826087
+- 702
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc(I)c4F)n3)CC2=O)cc1:
+- 0.31092436974789917
+- 988
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc(N)c4)n3)CC2=O)cc1:
+- 0.3391304347826087
+- 831
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc(N)n4)n3)CC2=O)cc1:
+- 0.3162393162393162
+- 589
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc(N5CCSCC5)n4)n3)CC2=O)cc1:
+- 0.26865671641791045
+- 939
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc(NC5CC5)c4)n3)CC2=O)cc1:
+- 0.304
+- 786
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc(NS(=O)(=O)C(F)(F)F)c4)n3)CC2=O)cc1:
+- 0.3902439024390244
+- 796
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc(NS(=O)(=O)C(F)(F)F)n4)n3)CC2=O)cc1:
+- 0.368
+- 815
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc(OC(F)(F)F)c4)n3)CC2=O)cc1:
+- 0.37815126050420167
+- 549
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc(OC(F)(F)F)n4)n3)CC2=O)cc1:
+- 0.35537190082644626
+- 757
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc(OC(F)F)c4)n3)CC2=O)cc1:
+- 0.32786885245901637
+- 654
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc(OC(F)F)n4)n3)CC2=O)cc1:
+- 0.3064516129032258
+- 897
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc(S(C)(=O)=O)c4)n3)CC2=O)cc1:
+- 0.35294117647058826
+- 740
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc(SC(F)(F)F)c4)n3)CC2=O)cc1:
+- 0.37815126050420167
+- 798
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc(SC(F)(F)F)n4)n3)CC2=O)cc1:
+- 0.35537190082644626
+- 804
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc([N+](=O)[O-])c4)n3)CC2=O)cc1:
+- 0.3140495867768595
+- 929
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc5nsnc45)n3)CC2=O)cc1:
+- 0.288
+- 950
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccccc4Br)n3)CC2=O)cc1:
+- 0.3050847457627119
+- 671
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccccc4C#N)n3)CC2=O)cc1:
+- 0.2975206611570248
+- 947
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccccn4)n3)CC2=O)cc1:
+- 0.29914529914529914
+- 756
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccnc4)n3)CC2=O)cc1:
+- 0.3103448275862069
+- 847
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccs4)n3)CC2=O)cc1:
+- 0.30701754385964913
+- 851
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccnc(-c5cc(C(F)(F)F)ncn5)c4)n3)CC2=O)cc1:
+- 0.3560606060606061
+- 860
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccnc(-c5coc(C(F)(F)F)c5)c4)n3)CC2=O)cc1:
+- 0.3435114503816794
+- 890
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccnc(/C=C/C(F)(F)F)c4)n3)CC2=O)cc1:
+- 0.35772357723577236
+- 827
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccnc(Br)c4)n3)CC2=O)cc1:
+- 0.3162393162393162
+- 825
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccnc(C(F)(F)F)c4)n3)CC2=O)cc1:
+- 0.41228070175438597
+- 728
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccnc(C(F)(F)F)n4)n3)CC2=O)cc1:
+- 0.3644067796610169
+- 854
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccnc(C(F)F)c4)n3)CC2=O)cc1:
+- 0.325
+- 912
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccnc(CC#N)c4)n3)CC2=O)cc1:
+- 0.3008130081300813
+- 818
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccnc(Cl)c4)n3)CC2=O)cc1:
+- 0.3162393162393162
+- 850
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccnc(F)c4)n3)CC2=O)cc1:
+- 0.3275862068965517
+- 916
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccnc(N(C)C)c4)n3)CC2=O)cc1:
+- 0.30327868852459017
+- 952
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccnc(OC(F)(F)F)c4)n3)CC2=O)cc1:
+- 0.36666666666666664
+- 908
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ccnc(OC(F)F)c4)n3)CC2=O)cc1:
+- 0.3170731707317073
+- 867
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cn(C5CC5)nc4C(F)F)n3)CC2=O)cc1:
+- 0.28125
+- 754
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cnc(Br)cn4)n3)CC2=O)cc1:
+- 0.2833333333333333
+- 759
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cnc(C(F)(F)F)n4O)n3)CC2=O)cc1:
+- 0.3559322033898305
+- 485
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cnc(N)c(C(F)(F)F)c4)n3)CC2=O)cc1:
+- 0.3813559322033898
+- 970
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cncc(C(F)(F)F)c4)n3)CC2=O)cc1:
+- 0.37606837606837606
+- 542
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cncc(F)c4)n3)CC2=O)cc1:
+- 0.3162393162393162
+- 873
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cnccc4C(F)(F)F)n3)CC2=O)cc1:
+- 0.3644067796610169
+- 879
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cnco4)n3)CC2=O)cc1:
+- 0.2956521739130435
+- 905
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4coc(C(F)(F)F)c4)n3)CC2=O)cc1:
+- 0.38596491228070173
+- 795
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4nc(Br)cs4)n3)CC2=O)cc1:
+- 0.2796610169491525
+- 864
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4nc(C(F)(F)F)ccc4F)n3)CC2=O)cc1:
+- 0.39316239316239315
+- 835
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4nc(C(F)(F)F)n[nH]4)n3)CC2=O)cc1:
+- 0.3389830508474576
+- 787
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4nc5ncc(F)cc5o4)n3)CC2=O)cc1:
+- 0.28346456692913385
+- 695
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4nc5ncc(F)cc5s4)n3)CC2=O)cc1:
+- 0.28346456692913385
+- 966
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ncc(C(F)F)o4)n3)CC2=O)cc1:
+- 0.2892561983471074
+- 948
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ncc(Cl)cc4Cl)n3)CC2=O)cc1:
+- 0.2892561983471074
+- 874
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ncc(F)cc4C)n3)CC2=O)cc1:
+- 0.3
+- 919
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ncc(F)cc4C4CC4)n3)CC2=O)cc1:
+- 0.2857142857142857
+- 859
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ncc(SC(F)(F)F)cn4)n3)CC2=O)cc1:
+- 0.3333333333333333
+- 918
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ncc[nH]4)n3)CC2=O)cc1:
+- 0.2956521739130435
+- 840
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4nccc(C(F)(F)F)n4)n3)CC2=O)cc1:
+- 0.3879310344827586
+- 829
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ncco4)n3)CC2=O)cc1:
+- 0.2956521739130435
+- 915
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4nccs4)n3)CC2=O)cc1:
+- 0.2956521739130435
+- 692
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ncnc(OC5CCOC5)n4)n3)CC2=O)cc1:
+- 0.24087591240875914
+- 755
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ncnc5ncccc45)n3)CC2=O)cc1:
+- 0.2713178294573643
+- 832
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4ncsc4C(F)(F)F)n3)CC2=O)cc1:
+- 0.3504273504273504
+- 892
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-c4nnc(C)s4)n3)CC2=O)cc1:
+- 0.2689075630252101
+- 886
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-n4c(C(F)(F)F)nc5ccccc54)n3)CC2=O)cc1:
+- 0.3492063492063492
+- 848
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-n4ccc(C)nc4=O)n3)CC2=O)cc1:
+- 0.2892561983471074
+- 990
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-n4ccc(C5CC5)c4)n3)CC2=O)cc1:
+- 0.28688524590163933
+- 917
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-n4cccn4)n3)CC2=O)cc1:
+- 0.28448275862068967
+- 629
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-n4ccnc4)n3)CC2=O)cc1:
+- 0.28448275862068967
+- 925
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-n4ccnc4C)n3)CC2=O)cc1:
+- 0.2905982905982906
+- 922
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-n4ccnc4F)n3)CC2=O)cc1:
+- 0.3017241379310345
+- 628
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(-n4nccn4)c3)CC2=O)cc1:
+- 0.2956521739130435
+- 924
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(/C=C/C(F)(F)F)n3)CC2=O)cc1:
+- 0.34234234234234234
+- 733
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(/C=C/C4CC4(F)F)n3)CC2=O)cc1:
+- 0.2773109243697479
+- 774
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(Br)n3)CC2=O)cc1:
+- 0.29523809523809524
+- 776
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(C#N)n3)CC2=O)cc1:
+- 0.28703703703703703
+- 872
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(C(C)(C)C)c3)CC2=O)cc1:
+- 0.3
+- 438
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(C(C)(C)F)n3)CC2=O)cc1:
+- 0.32407407407407407
+- 764
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(C(C)(C)NS(=O)(=O)C(F)(F)F)n3)CC2=O)cc1:
+- 0.3559322033898305
+- 903
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(C(C)(F)CO)n3)CC2=O)cc1:
+- 0.3153153153153153
+- 881
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(C(F)(F)F)c3Cl)CC2=O)cc1:
+- 0.36792452830188677
+- 993
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(C(F)(F)F)n3)CC2=O)cc1:
+- 0.4019607843137255
+- 419
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(C(F)F)n3)CC2=O)cc1:
+- 0.3055555555555556
+- 953
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(C)c3Cc3nn[nH]n3)CC2=O)cc1:
+- 0.26229508196721313
+- 648
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(C)n3)CC2=O)cc1:
+- 0.29523809523809524
+- 723
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(C45CC6CC(CC(O)(C6)C4)C5)n3)CC2=O)cc1:
+- 0.22962962962962963
+- 807
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(C4=C[C@]5(CC5(F)F)OC4=O)n3)CC2=O)cc1:
+- 0.28
+- 567
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(C4CC4)n3)CC2=O)cc1:
+- 0.27927927927927926
+- 462
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(CC4CC4)n3)CC2=O)cc1:
+- 0.2719298245614035
+- 565
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(CCc4ccc(OC(F)(F)F)cc4)n3)CC2=O)cc1:
+- 0.33858267716535434
+- 964
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(CCl)n3)CC2=O)cc1:
+- 0.28703703703703703
+- 861
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(CNC(=O)c4ccccc4C#N)n3)CC2=O)cc1:
+- 0.2727272727272727
+- 639
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(C[C@@H](O)c4ccccc4)n3)CC2=O)cc1:
+- 0.2903225806451613
+- 573
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(C[C@H](OC(F)(F)F)C(C)(C)C)n3)CC2=O)cc1:
+- 0.3089430894308943
+- 744
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(Cc4ccc(OC(F)(F)F)nn4)n3)CC2=O)cc1:
+- 0.3467741935483871
+- 779
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(Cl)c3)CC2=O)cc1:
+- 0.3076923076923077
+- 558
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(Cl)c3C)CC2=O)cc1:
+- 0.2897196261682243
+- 456
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(Cl)n3)CC2=O)cc1:
+- 0.29523809523809524
+- 557
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(N)n3)CC2=O)cc1:
+- 0.3076923076923077
+- 709
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(N4CCCC(Cl)(Cl)C4)n3)CC2=O)cc1:
+- 0.248
+- 843
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(N4CCSCC4)n3)CC2=O)cc1:
+- 0.256198347107438
+- 845
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(N4CSC(F)(F)C4=O)n3)CC2=O)cc1:
+- 0.2809917355371901
+- 624
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(NC(=O)Cc4ccncc4)n3)CC2=O)cc1:
+- 0.28346456692913385
+- 907
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(NC4CCOCC4)n3)CC2=O)cc1:
+- 0.25
+- 625
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(NCc4cccc(C(F)(F)F)c4)n3)CC2=O)cc1:
+- 0.36885245901639346
+- 826
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(Nc4cccs4)n3)CC2=O)cc1:
+- 0.29914529914529914
+- 842
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(Nc4ccnc(C(F)(F)F)c4Br)n3)CC2=O)cc1:
+- 0.34959349593495936
+- 668
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(O)c3)CC2=O)cc1:
+- 0.3076923076923077
+- 995
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(OC(F)(F)F)c3)CC2=O)cc1:
+- 0.3644859813084112
+- 736
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(OC(F)(F)F)n3)CC2=O)cc1:
+- 0.35185185185185186
+- 855
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(OC(F)F)n3)CC2=O)cc1:
+- 0.2972972972972973
+- 634
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(OC4CCC4)n3)CC2=O)cc1:
+- 0.26495726495726496
+- 871
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(OCC(C)N4CCOCC4)n3)CC2=O)cc1:
+- 0.23484848484848486
+- 959
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(OCC(F)(F)F)n3)CC2=O)cc1:
+- 0.34234234234234234
+- 833
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(OCCN)n3)CC2=O)cc1:
+- 0.2831858407079646
+- 974
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(OCCc4nccn4C)n3)CC2=O)cc1:
+- 0.2698412698412698
+- 920
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(OCc4cccc(CC#N)c4)n3)CC2=O)cc1:
+- 0.2868217054263566
+- 674
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(O[C@H](C)c4ccccc4)n3)CC2=O)cc1:
+- 0.2903225806451613
+- 607
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(Oc4ccc(C(F)(F)F)cc4)n3)CC2=O)cc1:
+- 0.36666666666666664
+- 546
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(Oc4ccc(Cl)c(F)c4F)n3)CC2=O)cc1:
+- 0.3089430894308943
+- 768
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(SC(F)(F)F)n3)CC2=O)cc1:
+- 0.35185185185185186
+- 987
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(Sc4cc(C(F)F)ccn4)n3)CC2=O)cc1:
+- 0.3064516129032258
+- 688
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc(Sc4cncc(Cl)c4)n3)CC2=O)cc1:
+- 0.28688524590163933
+- 630
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc([C@@H]4C[C@@H]5OC(F)(F)O[C@@H]5C4)n3)CC2=O)cc1:
+- 0.2558139534883721
+- 891
+Cc1ccc(N2C[C@H](C(=O)Nc3cccc([N+](=O)[O-])c3C)CC2=O)cc1:
+- 0.2767857142857143
+- 914
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3-c3cc(C(F)(F)F)cc(C(F)(F)F)c3)CC2=O)cc1:
+- 0.33858267716535434
+- 551
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3-c3cc(N)cc(Cl)n3)CC2=O)cc1:
+- 0.3
+- 586
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3-c3cc(O)cc(-n4ccnc4)c3)CC2=O)cc1:
+- 0.2706766917293233
+- 584
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3-c3ccc(-c4ccc(OC(F)(F)F)cc4)cc3)CC2=O)cc1:
+- 0.3284671532846715
+- 431
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3-c3ccc(C(F)(F)F)o3)CC2=O)cc1:
+- 0.3739130434782609
+- 520
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3-c3ccc(CN4CCC(Cl)(Cl)C4)cc3)CC2=O)cc1:
+- 0.27941176470588236
+- 356
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3-c3ccc(OC(F)(F)F)cc3)CC2=O)cc1:
+- 0.37815126050420167
+- 347
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3-c3ccc(OC(F)(F)F)nc3)CC2=O)cc1:
+- 0.37815126050420167
+- 415
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3-c3ccc(OCCOC(F)(F)F)cc3)CC2=O)cc1:
+- 0.3515625
+- 383
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3-c3ccc(OCc4cccnc4)nc3)CC2=O)cc1:
+- 0.2753623188405797
+- 399
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3-c3ccc4c(c3)OC(F)(F)O4)CC2=O)cc1:
+- 0.32
+- 579
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3-c3cccc(-c4ncco4)n3)CC2=O)cc1:
+- 0.2748091603053435
+- 599
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3-c3cccc(N4CCCC4=O)c3)CC2=O)cc1:
+- 0.2803030303030303
+- 376
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3-c3cccc(OC(F)(F)F)c3)CC2=O)cc1:
+- 0.36666666666666664
+- 391
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3-c3ccccc3)CC2=O)cc1:
+- 0.3103448275862069
+- 270
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3-c3ccccc3-c3cnccc3C)CC2=O)cc1:
+- 0.2647058823529412
+- 425
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3-c3ccccc3OC(F)(F)F)CC2=O)cc1:
+- 0.3442622950819672
+- 351
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3-c3cncc(C(F)(F)F)c3)CC2=O)cc1:
+- 0.37606837606837606
+- 534
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3-c3csc(Cl)c3)CC2=O)cc1:
+- 0.3017241379310345
+- 427
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3-c3nc(C4CCC4)cs3)CC2=O)cc1:
+- 0.2698412698412698
+- 499
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3-c3ncc(C(F)(F)F)cc3C3CC3)CC2=O)cc1:
+- 0.3412698412698413
+- 410
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3-c3ncc(Oc4ccccn4)s3)CC2=O)cc1:
+- 0.25925925925925924
+- 560
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3-c3ncccc3OC(F)(F)F)CC2=O)cc1:
+- 0.3442622950819672
+- 521
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3-c3noc(C(F)(F)F)n3)CC2=O)cc1:
+- 0.3504273504273504
+- 413
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3/C=C/c3ccccc3C#N)CC2=O)cc1:
+- 0.2734375
+- 664
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C#N)CC2=O)cc1:
+- 0.28703703703703703
+- 585
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)NC(C)C)CC2=O)cc1:
+- 0.2627118644067797
+- 65
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)NCC3CCCC3)CC2=O)cc1:
+- 0.24031007751937986
+- 56
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)NCCN3CCCCC3)CC2=O)cc1:
+- 0.22962962962962963
+- 59
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)NCCc3cc(F)cc(F)c3)CC2=O)cc1:
+- 0.26865671641791045
+- 47
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)NCCc3ccccc3)CC2=O)cc1:
+- 0.26717557251908397
+- 49
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)NCCc3ccco3)CC2=O)cc1:
+- 0.26356589147286824
+- 69
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)NCCc3cccs3)CC2=O)cc1:
+- 0.26356589147286824
+- 33
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)NCc3ccc(Br)cc3)CC2=O)cc1:
+- 0.2692307692307692
+- 58
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)NCc3ccc(Cl)cc3)CC2=O)cc1:
+- 0.2692307692307692
+- 46
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)NCc3ccccc3)CC2=O)cc1:
+- 0.2734375
+- 21
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)NCc3ccco3)CC2=O)cc1:
+- 0.2698412698412698
+- 54
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)NCc3cccs3)CC2=O)cc1:
+- 0.2698412698412698
+- 51
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3cc(C(F)(F)F)cc(C(F)(F)F)c3)CC2=O)cc1:
+- 0.3088235294117647
+- 133
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3cc(C(F)(F)F)ccc3F)CC2=O)cc1:
+- 0.3464566929133858
+- 157
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3cc(C)c(C)cc3C)CC2=O)cc1:
+- 0.25757575757575757
+- 124
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3cc(C)c(Cl)c(C)c3)CC2=O)cc1:
+- 0.25757575757575757
+- 142
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3cc(C)cc(C)c3)CC2=O)cc1:
+- 0.26153846153846155
+- 22
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3cc(C)n(C)n3)CC2=O)cc1:
+- 0.288
+- 159
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3cc(Cl)cc(Cl)c3)CC2=O)cc1:
+- 0.26153846153846155
+- 94
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3cc(Cl)ccc3Cl)CC2=O)cc1:
+- 0.28125
+- 149
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3cc(F)c(F)c(F)c3)CC2=O)cc1:
+- 0.2868217054263566
+- 158
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3cc(F)cc(Cl)c3)CC2=O)cc1:
+- 0.2713178294573643
+- 169
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3cc(F)cc(F)c3)CC2=O)cc1:
+- 0.28125
+- 99
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(-c4ccsc4)cc3)CC2=O)cc1:
+- 0.2773722627737226
+- 161
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(Br)c(C(F)(F)F)c3)CC2=O)cc1:
+- 0.3464566929133858
+- 141
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(Br)c(Cl)c3)CC2=O)cc1:
+- 0.28125
+- 90
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(Br)c(F)c3)CC2=O)cc1:
+- 0.29133858267716534
+- 82
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(Br)c(F)c3F)CC2=O)cc1:
+- 0.2868217054263566
+- 146
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(Br)cc3)CC2=O)cc1:
+- 0.2755905511811024
+- 67
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(Br)cc3C(F)(F)F)CC2=O)cc1:
+- 0.3464566929133858
+- 249
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(Br)cc3C)CC2=O)cc1:
+- 0.28125
+- 175
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(Br)cc3F)CC2=O)cc1:
+- 0.29133858267716534
+- 96
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(C#N)cc3Cl)CC2=O)cc1:
+- 0.2748091603053435
+- 106
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(C(=O)N(C)C)cc3)CC2=O)cc1:
+- 0.25547445255474455
+- 77
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(C(C)(C)C)cc3)CC2=O)cc1:
+- 0.2706766917293233
+- 129
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(C(C)(C)O)cc3)CC2=O)cc1:
+- 0.2706766917293233
+- 139
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(C(F)(F)F)c(C(F)(F)F)c3)CC2=O)cc1:
+- 0.3283582089552239
+- 166
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(C(F)(F)F)c(Cl)c3)CC2=O)cc1:
+- 0.3464566929133858
+- 136
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(C(F)(F)F)c(F)c3)CC2=O)cc1:
+- 0.3464566929133858
+- 93
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(C(F)(F)F)c(F)c3)CC2=O)cc1C:
+- 0.27205882352941174
+- 182
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(C(F)(F)F)c(OC(F)F)c3)CC2=O)cc1:
+- 0.32592592592592595
+- 105
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(C(F)(F)F)cc3)CC2=O)cc1:
+- 0.3412698412698413
+- 68
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(C(F)(F)F)cc3C(F)(F)F)CC2=O)cc1:
+- 0.3283582089552239
+- 145
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(C(F)(F)F)cc3C)CC2=O)cc1:
+- 0.3464566929133858
+- 144
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(C(F)(F)F)cc3Cl)CC2=O)cc1:
+- 0.3464566929133858
+- 115
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(C(F)(F)F)cc3F)CC2=O)cc1:
+- 0.3464566929133858
+- 114
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(C(F)(F)F)cc3F)CC2=O)cc1C:
+- 0.27205882352941174
+- 162
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(C(F)F)c(F)c3)CC2=O)cc1:
+- 0.3
+- 122
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(C)c(C)c3)CC2=O)cc1:
+- 0.28125
+- 70
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(C)cc3C)CC2=O)cc1:
+- 0.28125
+- 118
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(Cl)c(Br)c3)CC2=O)cc1:
+- 0.28125
+- 147
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(Cl)c(C(F)(F)F)c3)CC2=O)cc1:
+- 0.3464566929133858
+- 125
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(Cl)c(C)c3)CC2=O)cc1:
+- 0.28125
+- 110
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(Cl)c(Cl)c3)CC2=O)cc1:
+- 0.28125
+- 86
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(Cl)c(F)c3)CC2=O)cc1:
+- 0.29133858267716534
+- 170
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(Cl)cc3)CC2=O)cc1:
+- 0.2755905511811024
+- 108
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(Cl)cc3C(C)C)CC2=O)cc1:
+- 0.2706766917293233
+- 113
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(Cl)cc3C(F)(F)F)CC2=O)cc1:
+- 0.3464566929133858
+- 138
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(Cl)cc3C)CC2=O)cc1:
+- 0.28125
+- 73
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(Cl)cc3Cl)CC2=O)cc1:
+- 0.28125
+- 269
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(Cl)cc3F)CC2=O)cc1:
+- 0.29133858267716534
+- 150
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(Cl)cc3OC(F)(F)F)CC2=O)cc1:
+- 0.3282442748091603
+- 127
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(F)c(C(F)(F)F)c3)CC2=O)cc1:
+- 0.3464566929133858
+- 151
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(F)c(F)c3)CC2=O)cc1:
+- 0.30158730158730157
+- 111
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(F)cc3)CC2=O)cc1:
+- 0.2857142857142857
+- 98
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(F)cc3Cl)CC2=O)cc1:
+- 0.29133858267716534
+- 126
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(F)cc3F)CC2=O)cc1:
+- 0.30158730158730157
+- 100
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(I)cc3)CC2=O)cc1:
+- 0.2755905511811024
+- 45
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(I)cc3)CC2=O)cc1C:
+- 0.23308270676691728
+- 71
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(OC(C)C)c(Cl)c3)CC2=O)cc1:
+- 0.2647058823529412
+- 148
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(OC(F)(F)F)c(Cl)c3)CC2=O)cc1:
+- 0.3282442748091603
+- 172
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(OC(F)(F)F)cc3)CC2=O)cc1:
+- 0.3230769230769231
+- 97
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc([N+](=O)[O-])cc3)CC2=O)cc1:
+- 0.26515151515151514
+- 120
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc([N+](=O)[O-])cc3C)CC2=O)cc1:
+- 0.2706766917293233
+- 176
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc4ccccc4c3)CC2=O)cc1:
+- 0.2647058823529412
+- 91
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3cccc(Br)c3)CC2=O)cc1:
+- 0.2857142857142857
+- 255
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3cccc(C(F)(F)F)c3)CC2=O)cc1:
+- 0.352
+- 84
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3cccc(C(F)(F)F)c3)CC2=O)cc1C:
+- 0.27611940298507465
+- 107
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3cccc(C4CCCCC4)c3)CC2=O)cc1:
+- 0.2535211267605634
+- 253
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3cccc(Cl)c3)CC2=O)cc1:
+- 0.2857142857142857
+- 95
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3cccc(F)c3)CC2=O)cc1:
+- 0.296
+- 165
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3cccc(F)c3F)CC2=O)cc1:
+- 0.29133858267716534
+- 130
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3cccc(OC(F)(F)F)c3)CC2=O)cc1:
+- 0.3333333333333333
+- 239
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3cccc(S(F)(F)(F)(F)F)c3)CC2=O)cc1:
+- 0.291044776119403
+- 278
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3cccc4ccccc34)CC2=O)cc1:
+- 0.25547445255474455
+- 76
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccccc3)CC2=O)cc1:
+- 0.28
+- 66
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccccc3Br)CC2=O)cc1:
+- 0.2755905511811024
+- 89
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccccc3C(C)C)CC2=O)cc1:
+- 0.26515151515151514
+- 112
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccccc3C(F)(F)F)CC2=O)cc1:
+- 0.3412698412698413
+- 102
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccccc3C)CC2=O)cc1:
+- 0.2755905511811024
+- 186
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccccc3Cl)CC2=O)cc1:
+- 0.2755905511811024
+- 128
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccccc3F)CC2=O)cc1:
+- 0.2857142857142857
+- 116
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccccc3OC(C)C)CC2=O)cc1:
+- 0.25925925925925924
+- 140
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3cccnc3)CC2=O)cc1:
+- 0.28
+- 88
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3oc(C)nc3C)CC2=O)cc1:
+- 0.2578125
+- 298
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(C)C)CC2=O)cc1:
+- 0.2818181818181818
+- 691
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(F)(F)F)CC2=O)cc1:
+- 0.375
+- 596
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(O)Cc3ccc(F)c(Cl)c3)CC2=O)cc1:
+- 0.29133858267716534
+- 346
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C3(C)CCN(S(C)(=O)=O)CC3)CC2=O)cc1:
+- 0.26356589147286824
+- 369
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C3CC4C=CC3C4)CC2=O)cc1:
+- 0.2601626016260163
+- 732
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CC(=O)Nc3ccc(Br)cc3F)CC2=O)cc1:
+- 0.2846153846153846
+- 198
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CC(=O)Nc3ccccc3[N+](=O)[O-])CC2=O)cc1:
+- 0.25925925925925924
+- 264
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CC(O)C(F)(F)c3ccccn3)CC2=O)cc1:
+- 0.3253968253968254
+- 725
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCCNc3ccccc3OC(F)(F)F)CC2=O)cc1:
+- 0.31343283582089554
+- 359
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCCc3ccc(C#N)cc3)CC2=O)cc1:
+- 0.26717557251908397
+- 469
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCCc3ccc(C(F)(F)F)nc3)CC2=O)cc1:
+- 0.3709677419354839
+- 288
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCCc3ccc(C)nc3C)CC2=O)cc1:
+- 0.27906976744186046
+- 342
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCNc3cc(F)cc(C(F)(F)F)c3)CC2=O)cc1:
+- 0.3230769230769231
+- 313
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCNc3nc(C)ccc3F)CC2=O)cc1:
+- 0.2890625
+- 337
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCNc3ncc(C(F)(F)F)cc3Cl)CC2=O)cc1:
+- 0.3333333333333333
+- 402
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCOCc3cc(Cl)nc(Cl)c3)CC2=O)cc1:
+- 0.2631578947368421
+- 373
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCOc3cc(C(F)(F)F)ccn3)CC2=O)cc1:
+- 0.3492063492063492
+- 374
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCOc3cccc(-c4cccs4)n3)CC2=O)cc1:
+- 0.2571428571428571
+- 389
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCOc3cccc(C(F)(F)F)c3)CC2=O)cc1:
+- 0.3492063492063492
+- 465
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCOc3cccc(C(F)(F)F)n3)CC2=O)cc1:
+- 0.3709677419354839
+- 320
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCOc3cccc(Cl)n3)CC2=O)cc1:
+- 0.28346456692913385
+- 362
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCSc3noc(C)n3)CC2=O)cc1:
+- 0.25984251968503935
+- 649
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCc3cc(C#N)cc(C(F)(F)F)c3)CC2=O)cc1:
+- 0.3230769230769231
+- 307
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCc3cc(C(F)(F)F)ccn3)CC2=O)cc1:
+- 0.35772357723577236
+- 398
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCc3cc(Cl)nc(Cl)c3)CC2=O)cc1:
+- 0.2755905511811024
+- 308
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCc3ccc(Br)cc3C(F)(F)F)CC2=O)cc1:
+- 0.352
+- 256
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCc3ccc(C#N)nc3)CC2=O)cc1:
+- 0.28346456692913385
+- 407
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCc3ccc(C(F)(F)F)cc3)CC2=O)cc1:
+- 0.3467741935483871
+- 242
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCc3ccc(C(F)(F)F)cc3Cl)CC2=O)cc1:
+- 0.352
+- 214
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCc3ccc(C(F)(F)F)cn3)CC2=O)cc1:
+- 0.35772357723577236
+- 459
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCc3ccc(C(F)(F)F)nc3)CC2=O)cc1:
+- 0.38016528925619836
+- 358
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCc3ccc(C)s3)CC2=O)cc1:
+- 0.28688524590163933
+- 666
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCc3ccc(F)cn3)CC2=O)cc1:
+- 0.3008130081300813
+- 381
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCc3ccc(OC(F)(F)F)cc3)CC2=O)cc1:
+- 0.328125
+- 326
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCc3ccc4oc(C)nc4c3F)CC2=O)cc1:
+- 0.27611940298507465
+- 422
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCc3cccc(C(F)(F)F)c3)CC2=O)cc1:
+- 0.35772357723577236
+- 332
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCc3cccc(C(F)(F)F)n3)CC2=O)cc1:
+- 0.38016528925619836
+- 430
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCc3cccc(OC(F)(F)F)c3)CC2=O)cc1:
+- 0.33858267716535434
+- 311
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCc3ccccc3)CC2=O)cc1:
+- 0.2845528455284553
+- 409
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCc3ncc(Cl)cc3Cl)CC2=O)cc1:
+- 0.2755905511811024
+- 444
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCc3ncccc3C(F)(F)F)CC2=O)cc1:
+- 0.3467741935483871
+- 388
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCc3nnc(-c4ccsc4)o3)CC2=O)cc1:
+- 0.26865671641791045
+- 363
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCc3noc(C(F)(F)F)n3)CC2=O)cc1:
+- 0.3333333333333333
+- 400
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCn3c(C(F)(F)F)nnc3C(F)(F)F)CC2=O)cc1:
+- 0.3106060606060606
+- 309
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CCn3nc(C)cc3C)CC2=O)cc1:
+- 0.2926829268292683
+- 473
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CN(C)S(=O)(=O)c3cccs3)CC2=O)cc1:
+- 0.29133858267716534
+- 429
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CN(C)c3ccc(C(F)(F)F)c(C)c3)CC2=O)cc1:
+- 0.3464566929133858
+- 262
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CN(c3cc(C)ncn3)C(F)(F)F)CC2=O)cc1:
+- 0.33070866141732286
+- 547
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNCc3ccc(C(F)(F)F)cc3F)CC2=O)cc1:
+- 0.34375
+- 231
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNCc3ccc(F)c(C(F)(F)F)c3)CC2=O)cc1:
+- 0.34375
+- 191
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNCc3ccccc3C(F)(F)F)CC2=O)cc1:
+- 0.33858267716535434
+- 195
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNCc3ccccc3OC(F)(F)F)CC2=O)cc1:
+- 0.32061068702290074
+- 190
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CN[C@@H]3CC4CCCC3(C)C4(C)C)CC2=O)cc1:
+- 0.22302158273381295
+- 206
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3c(Br)cc(C)cc3Br)CC2=O)cc1:
+- 0.26153846153846155
+- 273
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cc(C#N)ccn3)CC2=O)cc1:
+- 0.28346456692913385
+- 434
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cc(C(F)(F)F)c(C)cc3C)CC2=O)cc1:
+- 0.32558139534883723
+- 240
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cc(C(F)(F)F)cc(F)c3F)CC2=O)cc1:
+- 0.32558139534883723
+- 289
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cc(C(F)(F)F)ccc3C(F)(F)F)CC2=O)cc1:
+- 0.3333333333333333
+- 281
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cc(C(F)(F)F)ccc3F)CC2=O)cc1:
+- 0.352
+- 192
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cc(C)c(=O)n(C)c3)CC2=O)cc1:
+- 0.26153846153846155
+- 293
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cc(C)c(Cl)cn3)CC2=O)cc1:
+- 0.2755905511811024
+- 171
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cc(C)cc(C(F)(F)F)n3)CC2=O)cc1:
+- 0.3629032258064516
+- 287
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cc(C)ccc3C)CC2=O)cc1:
+- 0.2857142857142857
+- 226
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cc(C)nc(C(F)(F)F)c3)CC2=O)cc1:
+- 0.3629032258064516
+- 280
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cc(C)nc(OCC(C)C)c3)CC2=O)cc1:
+- 0.2536231884057971
+- 314
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cc(Cl)ccc3C(F)(F)F)CC2=O)cc1:
+- 0.352
+- 243
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cc(F)c(F)c(F)c3)CC2=O)cc1:
+- 0.29133858267716534
+- 241
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cc(F)cc(C(F)(F)F)c3)CC2=O)cc1:
+- 0.33070866141732286
+- 250
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(Br)c(C(F)(F)F)c3)CC2=O)cc1:
+- 0.352
+- 184
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(Br)c(Cl)c3)CC2=O)cc1:
+- 0.2857142857142857
+- 202
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(Br)c(F)c3F)CC2=O)cc1:
+- 0.29133858267716534
+- 212
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(Br)cc3C(F)(F)F)CC2=O)cc1:
+- 0.352
+- 167
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(Br)cc3C)CC2=O)cc1:
+- 0.2857142857142857
+- 228
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(Br)cc3Cl)CC2=O)cc1:
+- 0.2857142857142857
+- 219
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(Br)cc3F)CC2=O)cc1:
+- 0.296
+- 177
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(Br)cc3OC(F)(F)F)CC2=O)cc1:
+- 0.3333333333333333
+- 224
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(C#N)c(C(F)(F)F)c3)CC2=O)cc1:
+- 0.34375
+- 230
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(C#N)cc3)CC2=O)cc1:
+- 0.2734375
+- 247
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(C#N)cc3C)CC2=O)cc1:
+- 0.27906976744186046
+- 155
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(C(C)C)cc3)CC2=O)cc1:
+- 0.2692307692307692
+- 156
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(C(F)(F)F)c(Cl)c3)CC2=O)cc1:
+- 0.352
+- 211
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(C(F)(F)F)cc3)CC2=O)cc1:
+- 0.3467741935483871
+- 196
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(C(F)(F)F)cc3C(F)(F)F)CC2=O)cc1:
+- 0.3333333333333333
+- 193
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(C(F)(F)F)cc3C)CC2=O)cc1:
+- 0.352
+- 168
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(C(F)(F)F)cc3Cl)CC2=O)cc1:
+- 0.352
+- 210
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(C(F)(F)F)cc3F)CC2=O)cc1:
+- 0.352
+- 152
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(C)c(F)c3)CC2=O)cc1:
+- 0.296
+- 213
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(C4CC4)cc3Cl)CC2=O)cc1:
+- 0.2727272727272727
+- 180
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(Cl)c(C(F)(F)F)c3)CC2=O)cc1:
+- 0.352
+- 194
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(Cl)c(C(F)F)n3)CC2=O)cc1:
+- 0.29457364341085274
+- 644
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(Cl)c(Cl)c3)CC2=O)cc1:
+- 0.2857142857142857
+- 209
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(Cl)c(F)c3)CC2=O)cc1:
+- 0.296
+- 197
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(Cl)c(F)c3F)CC2=O)cc1:
+- 0.29133858267716534
+- 258
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(Cl)cc3C(F)(F)F)CC2=O)cc1:
+- 0.352
+- 187
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(Cl)cc3C)CC2=O)cc1:
+- 0.2857142857142857
+- 185
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(Cl)cc3F)CC2=O)cc1:
+- 0.296
+- 160
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(Cl)cc3OC(F)(F)F)CC2=O)cc1:
+- 0.3333333333333333
+- 272
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(F)c(C(F)(F)F)c3)CC2=O)cc1:
+- 0.352
+- 207
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(F)c(Cl)c3)CC2=O)cc1:
+- 0.296
+- 260
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(F)cc3Cl)CC2=O)cc1:
+- 0.296
+- 223
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(OC(F)(F)F)cc3)CC2=O)cc1:
+- 0.328125
+- 234
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccc(OC(F)(F)F)cc3C)CC2=O)cc1:
+- 0.3333333333333333
+- 254
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cccc(-n4cccn4)c3)CC2=O)cc1:
+- 0.27205882352941174
+- 246
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cccc(Br)c3)CC2=O)cc1:
+- 0.2903225806451613
+- 229
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cccc(C#N)c3)CC2=O)cc1:
+- 0.28346456692913385
+- 297
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cccc(C(C)(C)C#N)c3)CC2=O)cc1:
+- 0.2781954887218045
+- 294
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cccc(C(F)(F)F)c3)CC2=O)cc1:
+- 0.35772357723577236
+- 188
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cccc(C(F)(F)F)c3)CC2=O)cc1N(C)C:
+- 0.27007299270072993
+- 248
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cccc(C(F)(F)F)c3C(F)(F)F)CC2=O)cc1:
+- 0.3233082706766917
+- 201
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cccc(C)c3)CC2=O)cc1:
+- 0.2903225806451613
+- 227
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cccc(C4CC4)c3F)CC2=O)cc1:
+- 0.2727272727272727
+- 244
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cccc(Cl)c3)CC2=O)cc1:
+- 0.2903225806451613
+- 286
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cccc(Cl)c3F)CC2=O)cc1:
+- 0.2857142857142857
+- 296
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cccc(F)c3)CC2=O)cc1:
+- 0.3008130081300813
+- 245
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cccc(N4CC[C@H](C(F)(F)F)C4)c3)CC2=O)cc1:
+- 0.30935251798561153
+- 217
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cccc(OC(F)(F)F)c3)CC2=O)cc1:
+- 0.33858267716535434
+- 218
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cccc4cnccc34)CC2=O)cc1:
+- 0.26865671641791045
+- 285
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccccc3C(F)(F)F)CC2=O)cc1:
+- 0.3467741935483871
+- 199
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccccc3C)CC2=O)cc1:
+- 0.28
+- 271
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccccc3CN3C(=O)C(Cl)=C(Cl)C3=O)CC2=O)cc1:
+- 0.2348993288590604
+- 284
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ccccc3Cl)CC2=O)cc1:
+- 0.28
+- 183
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cccnc3)CC2=O)cc1:
+- 0.2845528455284553
+- 451
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3cnc(C(F)(F)F)s3)CC2=O)cc1:
+- 0.3442622950819672
+- 292
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3ncc(N)cc3C)CC2=O)cc1:
+- 0.2857142857142857
+- 334
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CNc3nccc(F)c3F)CC2=O)cc1:
+- 0.296
+- 610
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3COc3cc(OC(F)(F)F)ccn3)CC2=O)cc1:
+- 0.33858267716535434
+- 587
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3COc3ccc(C(F)(F)F)cc3F)CC2=O)cc1:
+- 0.352
+- 189
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3COc3cccc(C(F)(F)F)c3)CC2=O)cc1:
+- 0.35772357723577236
+- 295
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3COc3cccc(C(F)(F)F)c3F)CC2=O)cc1:
+- 0.3412698412698413
+- 617
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3COc3ccccc3C(F)(F)F)CC2=O)cc1:
+- 0.3467741935483871
+- 355
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3COc3ccccc3OC(F)(F)F)CC2=O)cc1:
+- 0.328125
+- 317
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3COc3cnc(C(F)(F)F)s3)CC2=O)cc1:
+- 0.3442622950819672
+- 336
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CSC(F)(F)F)CC2=O)cc1:
+- 0.34234234234234234
+- 715
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CSc3ccc(C(F)(F)F)cn3)CC2=O)cc1:
+- 0.35772357723577236
+- 375
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CSc3ccc(Cl)cn3)CC2=O)cc1:
+- 0.2903225806451613
+- 439
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CSc3cccc(C(F)(F)F)n3)CC2=O)cc1:
+- 0.38016528925619836
+- 676
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3CSc3ccccc3C(F)(F)F)CC2=O)cc1:
+- 0.3467741935483871
+- 315
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3cc(C#N)ccc3OC(F)(F)F)CC2=O)cc1:
+- 0.3333333333333333
+- 404
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3cc(C(F)(F)F)cc(C(F)(F)F)c3Cl)CC2=O)cc1:
+- 0.3157894736842105
+- 708
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3cc(C(F)(F)F)cc(C(F)(F)F)n3)CC2=O)cc1:
+- 0.3515625
+- 508
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3cc(C)cc(C)n3)CC2=O)cc1:
+- 0.28225806451612906
+- 401
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3cc(Cl)cc(Cl)c3N)CC2=O)cc1:
+- 0.2777777777777778
+- 488
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3cc(OC(F)F)nc(Cl)n3)CC2=O)cc1:
+- 0.2846153846153846
+- 423
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3cc4ccccc4o3)CC2=O)cc1:
+- 0.28125
+- 495
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3ccc(C(C)C)nc3)CC2=O)cc1:
+- 0.2857142857142857
+- 417
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3ccc(C(F)(F)F)cn3)CC2=O)cc1:
+- 0.36666666666666664
+- 395
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3ccc(C(F)F)nc3)CC2=O)cc1:
+- 0.3064516129032258
+- 387
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3ccc(C)c(C(F)(F)F)n3)CC2=O)cc1:
+- 0.36065573770491804
+- 350
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3ccc(C4CC4)c(Cl)c3)CC2=O)cc1:
+- 0.27906976744186046
+- 236
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3ccc(CO)c(F)c3)CC2=O)cc1:
+- 0.296
+- 681
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3ccc(Cl)cc3)CC2=O)cc1:
+- 0.28688524590163933
+- 421
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3ccc(Cl)nc3)CC2=O)cc1:
+- 0.2975206611570248
+- 408
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3ccc(OC(F)(F)F)c(C)c3)CC2=O)cc1:
+- 0.3412698412698413
+- 367
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3ccc(OC(F)(F)F)cc3)CC2=O)cc1:
+- 0.336
+- 405
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3ccc(OC(F)(F)F)nc3)CC2=O)cc1:
+- 0.3467741935483871
+- 443
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3ccc4occc4n3)CC2=O)cc1:
+- 0.28125
+- 636
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3cccc(C(F)(F)F)c3)CC2=O)cc1:
+- 0.36666666666666664
+- 331
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3cccc(C(F)(F)F)n3)CC2=O)cc1:
+- 0.3898305084745763
+- 303
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3cccc(C(F)F)n3)CC2=O)cc1:
+- 0.3064516129032258
+- 595
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3cccc(C)n3)CC2=O)cc1:
+- 0.2975206611570248
+- 484
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3cccc(C4CC4)n3)CC2=O)cc1:
+- 0.28346456692913385
+- 637
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3cccc(Cl)n3)CC2=O)cc1:
+- 0.2975206611570248
+- 727
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3cccc(F)c3)CC2=O)cc1:
+- 0.30833333333333335
+- 394
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3cccc(F)n3)CC2=O)cc1:
+- 0.30833333333333335
+- 424
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3cccc(OC(F)(F)F)c3)CC2=O)cc1:
+- 0.3467741935483871
+- 327
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3ccccc3C(F)(F)F)CC2=O)cc1:
+- 0.35537190082644626
+- 277
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3ccccc3Cl)CC2=O)cc1:
+- 0.28688524590163933
+- 539
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3cccnc3)CC2=O)cc1:
+- 0.2916666666666667
+- 707
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3ccnc(C)c3)CC2=O)cc1:
+- 0.2975206611570248
+- 393
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3ccnc(F)c3)CC2=O)cc1:
+- 0.30833333333333335
+- 380
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3ccnnc3C(F)(F)F)CC2=O)cc1:
+- 0.35537190082644626
+- 684
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3cn(-c4ccc(F)c(F)c4)cn3)CC2=O)cc1:
+- 0.28888888888888886
+- 390
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3cncc(Cl)c3)CC2=O)cc1:
+- 0.28688524590163933
+- 721
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3cnn(C(C)C)c3)CC2=O)cc1:
+- 0.272
+- 614
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3cnn(Cc4cccnc4)c3F)CC2=O)cc1:
+- 0.2589928057553957
+- 526
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3coc(C(F)(F)F)n3)CC2=O)cc1:
+- 0.35294117647058826
+- 494
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3nc4ccccc4s3)CC2=O)cc1:
+- 0.28125
+- 575
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3nccc(C(F)(F)F)c3F)CC2=O)cc1:
+- 0.34959349593495936
+- 601
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3nccc(C(F)(F)F)n3)CC2=O)cc1:
+- 0.37815126050420167
+- 540
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3nccn3C[C@H](O)CO)CC2=O)cc1:
+- 0.2595419847328244
+- 441
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3nn(C)cc3C(F)(F)F)CC2=O)cc1:
+- 0.35833333333333334
+- 576
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3noc(-c4ccccc4Cl)n3)CC2=O)cc1:
+- 0.2647058823529412
+- 590
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cl)CC2=O)cc1:
+- 0.29523809523809524
+- 471
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cn3cccc(C(F)(F)F)c3=O)CC2=O)cc1:
+- 0.3387096774193548
+- 453
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cn3cnc(-c4ccc(F)c(F)c4F)c3)CC2=O)cc1:
+- 0.2846715328467153
+- 385
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3N(C)C(=O)C(F)(F)F)CC2=O)cc1:
+- 0.33043478260869563
+- 545
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3N3C(=O)CCc4sc(C)nc43)CC2=O)cc1:
+- 0.25
+- 310
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3NCc3cccc(C(F)(F)F)n3)CC2=O)cc1:
+- 0.38016528925619836
+- 449
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3NCc3cccc(F)c3)CC2=O)cc1:
+- 0.3008130081300813
+- 619
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3NCc3ccncc3)CC2=O)cc1:
+- 0.29508196721311475
+- 426
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Nc3cc(C(F)F)ncn3)CC2=O)cc1:
+- 0.296
+- 511
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Nc3cc(C)c(C(F)(F)F)cn3)CC2=O)cc1:
+- 0.34959349593495936
+- 615
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Nc3cc(CF)nc(C(F)(F)F)c3)CC2=O)cc1:
+- 0.3629032258064516
+- 301
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Nc3ccc(-c4ccsc4)nc3F)CC2=O)cc1:
+- 0.2835820895522388
+- 416
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Nc3ccc(Cl)c(C#N)c3)CC2=O)cc1:
+- 0.2857142857142857
+- 475
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Nc3ccc(Cl)c(F)c3)CC2=O)cc1:
+- 0.30327868852459017
+- 291
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Nc3ccc(F)c(Cl)c3)CC2=O)cc1:
+- 0.30327868852459017
+- 259
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Nc3cccc(C(F)(F)F)c3)CC2=O)cc1:
+- 0.36666666666666664
+- 266
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Nc3cccc(C(F)(F)F)n3)CC2=O)cc1:
+- 0.3898305084745763
+- 582
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Nc3cccc(C)c3)CC2=O)cc1:
+- 0.2975206611570248
+- 562
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Nc3cccc4cnccc34)CC2=O)cc1:
+- 0.2748091603053435
+- 537
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Nc3ccccc3C(N)=O)CC2=O)cc1:
+- 0.2857142857142857
+- 497
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Nc3ccccc3Cl)CC2=O)cc1:
+- 0.28688524590163933
+- 578
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Nc3ccnc(C(F)F)n3)CC2=O)cc1:
+- 0.296
+- 343
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Nc3ncc(Br)cc3F)CC2=O)cc1:
+- 0.2926829268292683
+- 571
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3OC(F)F)CC2=O)cc1:
+- 0.2972972972972973
+- 483
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3OCCc3ccc(F)nc3)CC2=O)cc1:
+- 0.29365079365079366
+- 325
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3OCc3ccc(Cl)cc3)CC2=O)cc1:
+- 0.28
+- 335
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Oc3cc(C(=O)c4ccccc4)ccn3)CC2=O)cc1:
+- 0.2624113475177305
+- 333
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Oc3cc(C(F)(F)F)ccn3)CC2=O)cc1:
+- 0.36666666666666664
+- 302
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Oc3cc(Cl)ccn3)CC2=O)cc1:
+- 0.2975206611570248
+- 616
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Oc3cc(F)nc(F)c3)CC2=O)cc1:
+- 0.30327868852459017
+- 330
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Oc3ccc(C#N)nc3)CC2=O)cc1:
+- 0.2903225806451613
+- 699
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Oc3ccc(C(F)(F)F)cn3)CC2=O)cc1:
+- 0.36666666666666664
+- 447
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Oc3ccc(F)cc3Cl)CC2=O)cc1:
+- 0.30327868852459017
+- 501
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Oc3ccc(F)cn3)CC2=O)cc1:
+- 0.30833333333333335
+- 660
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Oc3ccc(OC(F)(F)F)cc3)CC2=O)cc1:
+- 0.336
+- 386
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Oc3ccc4c(c3)CN(C)C4=O)CC2=O)cc1:
+- 0.2727272727272727
+- 600
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Oc3cccc(C(F)(F)C#N)c3)CC2=O)cc1:
+- 0.3253968253968254
+- 304
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Oc3cccc(C(F)(F)F)c3)CC2=O)cc1:
+- 0.36666666666666664
+- 290
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Oc3ncc(C(F)(F)F)cn3)CC2=O)cc1:
+- 0.3442622950819672
+- 613
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3SCC(O)c3ccc(C(F)(F)F)cn3)CC2=O)cc1:
+- 0.34375
+- 455
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3SCc3ccc(C(F)(F)F)cc3Cl)CC2=O)cc1:
+- 0.352
+- 482
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3SCc3ncc(Cl)cc3Cl)CC2=O)cc1:
+- 0.2755905511811024
+- 568
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Sc3cc(C(C)(C)C)ccn3)CC2=O)cc1:
+- 0.29133858267716534
+- 653
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Sc3cc(C(F)(F)F)nc(C)n3)CC2=O)cc1:
+- 0.371900826446281
+- 638
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Sc3cc(C)ccn3)CC2=O)cc1:
+- 0.2975206611570248
+- 432
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Sc3cc([N+](=O)[O-])cc([N+](=O)[O-])n3)CC2=O)cc1:
+- 0.26119402985074625
+- 487
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Sc3ccc(C(F)(F)F)cn3)CC2=O)cc1:
+- 0.36666666666666664
+- 463
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Sc3ccc(C)nc3)CC2=O)cc1:
+- 0.2975206611570248
+- 646
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Sc3ccc(OC(F)(F)F)c(C)n3)CC2=O)cc1:
+- 0.3412698412698413
+- 464
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Sc3ccc([N+](=O)[O-])s3)CC2=O)cc1:
+- 0.28225806451612906
+- 566
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Sc3cccc(C#N)n3)CC2=O)cc1:
+- 0.2903225806451613
+- 500
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Sc3cccc(C(F)(F)F)n3)CC2=O)cc1:
+- 0.3898305084745763
+- 397
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Sc3cccc(Cl)n3)CC2=O)cc1:
+- 0.2975206611570248
+- 672
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Sc3cccc(OCC(F)(F)F)n3)CC2=O)cc1:
+- 0.33858267716535434
+- 538
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Sc3cccc(S(F)(F)(F)(F)F)n3)CC2=O)cc1:
+- 0.3023255813953488
+- 433
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Sc3cccc(SC(F)(F)F)n3)CC2=O)cc1:
+- 0.3467741935483871
+- 513
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Sc3ccnc(C#N)c3)CC2=O)cc1:
+- 0.2903225806451613
+- 478
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Sc3ccnc(C(F)(F)F)c3)CC2=O)cc1:
+- 0.3898305084745763
+- 468
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Sc3cnc(C(F)(F)F)nc3)CC2=O)cc1:
+- 0.3442622950819672
+- 514
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Sc3cnc(C)c(C)n3)CC2=O)cc1:
+- 0.272
+- 445
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Sc3cnc(Cl)c(Cl)n3)CC2=O)cc1:
+- 0.272
+- 505
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Sc3cncc(C(F)(F)F)c3)CC2=O)cc1:
+- 0.35537190082644626
+- 479
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Sc3cncc(C)c3)CC2=O)cc1:
+- 0.28688524590163933
+- 697
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Sc3nc(C#N)ns3)CC2=O)cc1:
+- 0.2661290322580645
+- 591
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Sc3nc(C(C)C)cs3)CC2=O)cc1:
+- 0.272
+- 659
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Sc3nc(C(F)(F)F)cs3)CC2=O)cc1:
+- 0.37606837606837606
+- 502
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Sc3nc(Cl)ccc3C(F)(F)F)CC2=O)cc1:
+- 0.36065573770491804
+- 541
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Sc3nc4ccccc4o3)CC2=O)cc1:
+- 0.28125
+- 594
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Sc3nccc(CN)n3)CC2=O)cc1:
+- 0.2903225806451613
+- 512
+Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3[C@@H]3C[C@@H]3c3ccc(F)c(Cl)c3)CC2=O)cc1:
+- 0.2890625
+- 420
+Cc1ccc(N2C[C@H](C(=O)Nc3cccnc3Br)CC2=O)cc1:
+- 0.2830188679245283
+- 510
+Cc1ccc(N2C[C@H](C(=O)Nc3cccnc3F)CC2=O)cc1:
+- 0.29523809523809524
+- 863
+Cc1ccc(N2C[C@H](C(=O)Nc3ccnc(C#N)c3)CC2=O)cc1:
+- 0.28703703703703703
+- 894
+Cc1ccc(N2C[C@H](C(=O)Nc3ccncc3Cl)CC2=O)cc1:
+- 0.2830188679245283
+- 821
+Cc1ccc(N2C[C@H](C(=O)Nc3cn(-c4cccnn4)nc3Br)CC2=O)cc1:
+- 0.2796610169491525
+- 858
+Cc1ccc(N2C[C@H](C(=O)Nc3cnc(N)c(N)c3)CC2=O)cc1:
+- 0.2897196261682243
+- 1005
+Cc1ccc(N2C[C@H](C(=O)Nc3cnc(OC(F)(F)F)cn3)CC2=O)cc1:
+- 0.3153153153153153
+- 989
+Cc1ccc(N2C[C@H](C(=O)Nc3cnc([N+](=O)[O-])c(Br)c3)CC2=O)cc1:
+- 0.26548672566371684
+- 749
+Cc1ccc(N2C[C@H](C(=O)Nc3cnc4[nH]ncc4c3)CC2=O)cc1:
+- 0.2767857142857143
+- 504
+Cc1ccc(N2C[C@H](C(=O)Nc3cnc4nc(Cl)cnc4c3)CC2=O)cc1:
+- 0.26495726495726496
+- 1002
+Cc1ccc(N2C[C@H](C(=O)Nc3nc(C)cs3)CC2=O)cc1:
+- 0.25471698113207547
+- 714
+Cc1ccc(N2C[C@H](C(=O)Nc3ncc(Cl)c(C(F)(F)F)n3)CC2=O)cc1:
+- 0.3302752293577982
+- 663
+Cc1ccc(N2C[C@H](C(=O)Nc3nccc(Cl)n3)CC2=O)cc1:
+- 0.27102803738317754
+- 758
+Cc1ccc(N2C[C@H](C(=O)Nc3ncccc3F)CC2=O)cc1:
+- 0.29523809523809524
+- 604
+Cc1ccc(N2C[C@H](C(=O)Nc3nccs3)CC2=O)cc1:
+- 0.25961538461538464
+- 944
+Cc1ccc(N2C[C@H](C(=O)Nc3sccc3-c3cccnc3)CC2=O)cc1:
+- 0.30701754385964913
+- 940
+Cc1ccc(N2C[C@H](C(=O)Oc3cccnc3F)CC2=O)cc1:
+- 0.29523809523809524
+- 811
+Cc1ccc(N2C[C@H](Nc3ccc(-n4nccn4)cc3C)CC2=O)cc1:
+- 0.30357142857142855
+- 812
+Cc1ccc(NC(=O)c2ccccc2NC(=O)[C@@H]2CC(=O)N(c3ccc(Br)cc3)C2)cc1:
+- 0.2755905511811024
+- 81
+Cc1ccc(NC(=O)c2ccccc2NC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)cc1:
+- 0.2755905511811024
+- 55
+Cc1ccc(NC(=O)c2ccccc2NC(=O)[C@@H]2CC(=O)N(c3ccccc3)C2)cc1:
+- 0.25984251968503935
+- 64
+Cc1ccc(NC(=O)c2ccccc2NC(=O)[C@H]2CC(=O)N(c3ccc(C)cc3)C2)cc1:
+- 0.2755905511811024
+- 79
+Cc1ccc(NCc2ccccc2NC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)cc1:
+- 0.28
+- 275
+Cc1ccc([C@H]2CCNS2(=O)=O)cc1:
+- 0.1956521739130435
+- 655
+Cc1ccc2nc(S[C@H](C)C(=O)NC3CCC(C)CC3)n(C)c(=O)c2c1:
+- 0.1532258064516129
+- 12
+Cc1cccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(C(F)(F)F)cc3F)CC2=O)c1:
+- 0.27611940298507465
+- 137
+Cc1cccc(N2C[C@H](C(=O)Nc3ccccc3Sc3cccc(C(F)(F)F)n3)CC2=O)c1:
+- 0.3225806451612903
+- 651
+Cc1cccc(NC(=O)Cc2coc3ccc(C(C)(C)C)cc23)c1:
+- 0.21052631578947367
+- 42
+Cc1ccccc1C(=O)N1CCC2(CC1)C[C@H](c1ccccc1)C(=O)N2C:
+- 0.1746031746031746
+- 14
+Cc1ccccc1N1C[C@H](C(=O)Nc2ccccc2CNc2ccc(C(F)(F)F)cc2F)CC1=O:
+- 0.26119402985074625
+- 203
+Cc1ccccc1N1C[C@H](C(=O)Nc2ccccc2Nc2cccc(C(F)(F)F)c2)CC1=O:
+- 0.2713178294573643
+- 321
+Cc1cncc(N2C[C@H](C(=O)NCc3cccc(C(F)(F)F)n3)CC2=O)c1:
+- 0.2807017543859649
+- 784
+Cc1nc(N2C[C@H](C(=O)Nc3ccccc3Cc3cccc(C(F)(F)F)n3)CC2=O)n(-c2ccccc2)n1:
+- 0.2971014492753623
+- 673
+Cn1ccc(Oc2ccc(N3C[C@H](C(=O)Nc4cccc(-c5cccc(C(F)(F)F)c5)n4)CC3=O)cc2)n1:
+- 0.30656934306569344
+- 635
+Cn1ccnc1-c1ccc(-c2ccc(N3C[C@H](C(=O)Nc4cccc(C(F)(F)F)n4)CC3=O)cc2)cc1:
+- 0.3333333333333333
+- 934
+Cn1cncc1-c1ccc(N2C[C@H](C(=O)Nc3cccc(-c4cccc(C(F)(F)F)c4)n3)CC2=O)cc1:
+- 0.3435114503816794
+- 777
+N#CC1=C(N)N(c2ccccc2C(F)(F)F)C2=C(C(=O)CCC2)[C@H]1C(=O)NCCOCCO:
+- 0.17391304347826086
+- 38
+N#CC1=C(N)N(c2ccccc2C(F)(F)F)C2=C(C(=O)CCC2)[C@H]1c1ccnc2c(C#N)cccc12:
+- 0.22857142857142856
+- 39
+N#CC1=C(SCC(=O)Nc2cccc(Cl)c2)N=C([O-])[C@H](C#N)C12CCCCC2:
+- 0.10294117647058823
+- 5
+N#Cc1ccc(-c2ccc(O[C@@H](C(=O)N3CCCC3)c3ccccc3)cc2)cc1:
+- 0.20930232558139536
+- 3
+N#Cc1ccc(-c2ccc(O[C@@H](CCCc3ccccc3)C(=O)N3CCCC3)cc2)cc1:
+- 0.1956521739130435
+- 24
+N#Cc1ccc(N2C[C@H](C(=O)NCc3ccc(C(F)(F)F)nc3)CC2=O)cc1:
+- 0.30701754385964913
+- 470
+N#Cc1ccc(N2C[C@H](C(=O)NCc3cccc(C(F)(F)F)n3)CC2=O)cc1:
+- 0.30701754385964913
+- 761
+N#Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3cccc(C(F)(F)F)n3)CC2=O)cc1:
+- 0.31496062992125984
+- 436
+NC(=O)[C@H]1C[C@@H](C(=O)Nc2ccccc2Sc2cccc(C(F)(F)F)n2)C1:
+- 0.25
+- 532
+NC(=O)c1ccc(N2C[C@H](C(=O)Nc3ccccc3Cc3cccc(C(F)(F)F)n3)CC2=O)cc1:
+- 0.3203125
+- 705
+Nc1ccc(N2C[C@H](C(=O)NCc3ccc(C(F)(F)F)nc3)CC2=O)cc1:
+- 0.32727272727272727
+- 554
+Nc1ccc(N2C[C@H](C(=O)Nc3cccc(C(F)(F)F)n3)CC2=O)cc1:
+- 0.3364485981308411
+- 963
+Nc1ncc(-c2ccc(N3C[C@H](C(=O)Nc4cccc(C(F)(F)F)n4)CC3=O)cc2)cn1:
+- 0.35294117647058826
+- 703
+O=C(N1CCc2c(F)ccc(F)c2C1)C1(O)Cc2ccccc2C1:
+- 0.16806722689075632
+- 13
+O=C(NCc1ccc(C(F)(F)F)nc1)[C@@H]1CC(=O)N(c2ccc(Br)cc2)C1:
+- 0.3153153153153153
+- 790
+O=C(NCc1ccc(C(F)(F)F)nc1)[C@@H]1CC(=O)N(c2ccc(C(F)(F)F)cc2)C1:
+- 0.2966101694915254
+- 650
+O=C(NCc1ccc(C(F)(F)F)nc1)[C@@H]1CC(=O)N(c2ccc(C3OC3N3CCOCC3)cc2)C1:
+- 0.25735294117647056
+- 700
+O=C(NCc1ccc(C(F)(F)F)nc1)[C@@H]1CC(=O)N(c2ccc(CC3CCCC3)cc2)C1:
+- 0.2755905511811024
+- 353
+O=C(NCc1ccc(C(F)(F)F)nc1)[C@@H]1CC(=O)N(c2ccc(Cl)cc2)C1:
+- 0.3153153153153153
+- 361
+O=C(NCc1ccc(C(F)(F)F)nc1)[C@@H]1CC(=O)N(c2ccc(F)cc2)C1:
+- 0.3153153153153153
+- 339
+O=C(NCc1ccc(C(F)(F)F)nc1)[C@@H]1CC(=O)N(c2ccc(SC(F)(F)F)cc2)C1:
+- 0.2892561983471074
+- 632
+O=C(NCc1ccc(C(F)(F)F)nc1)[C@@H]1CC(=O)N(c2cccc(C(F)(F)F)n2)C1:
+- 0.23387096774193547
+- 665
+O=C(NCc1ccc(C(F)(F)F)nc1)[C@@H]1CC(=O)N(c2cccc(Cl)n2)C1:
+- 0.24786324786324787
+- 799
+O=C(NCc1ccc(C(F)(F)F)nc1)[C@H]1CC(=O)N(c2ccc(-c3ccc(OC(F)(F)F)cc3)cc2)C1:
+- 0.3282442748091603
+- 392
+O=C(NCc1ccc(C(F)(F)F)nc1)[C@H]1CC(=O)N(c2ccncc2Cl)C1:
+- 0.23728813559322035
+- 698
+O=C(NCc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(CCc2ccccc2)C1:
+- 0.25
+- 762
+O=C(NCc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(Cc2cccs2)C1:
+- 0.23076923076923078
+- 775
+O=C(NCc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2cc(Cl)cc(Cl)c2)C1:
+- 0.2542372881355932
+- 729
+O=C(NCc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2ccc(-c3ccccc3)cc2)C1:
+- 0.36134453781512604
+- 735
+O=C(NCc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2ccc(Cl)cc2)C1:
+- 0.3153153153153153
+- 719
+O=C(NCc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2ccc(F)cc2)C1:
+- 0.3153153153153153
+- 763
+O=C(NCc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2ccc(F)cc2Cl)C1:
+- 0.26495726495726496
+- 738
+O=C(NCc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2ccc3ccccc3c2)C1:
+- 0.3220338983050847
+- 734
+O=C(NCc1cccc(C(F)(F)F)n1)[C@H]1CC(=O)N(c2ccc(Br)nc2)C1:
+- 0.26956521739130435
+- 741
+O=C(Nc1ccc(C(F)(F)F)c(F)c1)c1ccccc1NC(=O)[C@@H]1CC(=O)N(c2ccc(F)c(Cl)c2)C1:
+- 0.2536231884057971
+- 164
+O=C(Nc1ccc(C(F)(F)F)c(F)c1)c1ccccc1NC(=O)[C@H]1CC(=O)N(c2ccc([N+](=O)[O-])c(F)c2)C1:
+- 0.24475524475524477
+- 174
+O=C(Nc1ccc(C(F)(F)F)c(F)c1)c1ccccc1NC(=O)[C@H]1CN(c2cccc(Cl)c2)C1=O:
+- 0.2537313432835821
+- 181
+O=C(Nc1ccc(C(F)(F)F)cc1)c1ccccc1NC(=O)[C@@H]1CC(=O)N(c2ccc(C(F)(F)F)cc2)C1:
+- 0.26618705035971224
+- 104
+O=C(Nc1ccc(C(F)(F)F)cc1)c1ccccc1NC(=O)[C@@H]1CC(=O)N(c2ccc(F)c(F)c2)C1:
+- 0.27611940298507465
+- 121
+O=C(Nc1ccc(C(F)(F)F)cc1)c1ccccc1NC(=O)[C@@H]1CC(=O)N(c2ccc(OC(F)(F)F)cc2)C1:
+- 0.2605633802816901
+- 101
+O=C(Nc1ccc(Cl)c(C(F)(F)F)c1)c1ccccc1NC(=O)[C@@H]1CC(=O)N(c2ccc(F)cc2F)C1:
+- 0.2357142857142857
+- 131
+O=C(Nc1cccc(-c2ccc(C(F)(F)F)cc2)n1)[C@@H]1CC(=O)N(CCCc2ccccc2)C1:
+- 0.2923076923076923
+- 841
+O=C(Nc1cccc(-c2ccc(C(F)(F)F)cc2)n1)[C@@H]1CC(=O)N(c2ccc(CF)cc2)C1:
+- 0.3333333333333333
+- 984
+O=C(Nc1cccc(-c2ccc(C(F)(F)F)nc2)n1)[C@@H]1CC(=O)N(c2ccc(Cl)c(Cl)c2Cl)C1:
+- 0.27906976744186046
+- 946
+O=C(Nc1cccc(-c2ccc(C(F)(F)F)nc2)n1)[C@@H]1CC(=O)N(c2ccccc2O)C1:
+- 0.29838709677419356
+- 996
+O=C(Nc1cccc(-c2cccc(C(F)(F)F)c2)n1)[C@@H](O)C(=O)OCc1ccccn1:
+- 0.25396825396825395
+- 706
+O=C(Nc1cccc(-c2cccc(C(F)(F)F)c2)n1)[C@@H]1CC(=O)N(Cc2ccc(C(F)(F)F)cc2)C1:
+- 0.27611940298507465
+- 720
+O=C(Nc1cccc(-c2cccc(C(F)(F)F)c2)n1)[C@@H]1CC(=O)N(c2ccc(Br)c(Cl)c2)C1:
+- 0.29365079365079366
+- 911
+O=C(Nc1cccc(-c2cccc(C(F)(F)F)c2)n1)[C@@H]1CC(=O)N(c2ccc(Br)cc2)C1:
+- 0.3305785123966942
+- 641
+O=C(Nc1cccc(-c2cccc(C(F)(F)F)c2)n1)[C@@H]1CC(=O)N(c2ccc(C(F)(F)F)cc2)C1:
+- 0.3125
+- 900
+O=C(Nc1cccc(-c2cccc(C(F)(F)F)c2)n1)[C@@H]1CC(=O)N(c2ccc(C(F)(F)F)cn2)C1:
+- 0.2631578947368421
+- 789
+O=C(Nc1cccc(-c2cccc(C(F)(F)F)c2)n1)[C@@H]1CC(=O)N(c2ccc(Cl)cc2)C1:
+- 0.3305785123966942
+- 718
+O=C(Nc1cccc(-c2cccc(C(F)(F)F)c2)n1)[C@@H]1CC(=O)N(c2ccc(F)cc2)C1:
+- 0.3305785123966942
+- 555
+O=C(Nc1cccc(-c2cccc(C(F)(F)F)c2)n1)[C@@H]1CC(=O)N(c2ccc(N3CCC(O)CC3)cc2)C1:
+- 0.28776978417266186
+- 889
+O=C(Nc1cccc(-c2cccc(C(F)(F)F)c2)n1)[C@@H]1CC(=O)N(c2ccc(OC(F)(F)F)cc2)C1:
+- 0.3053435114503817
+- 941
+O=C(Nc1cccc(-c2cccc(C(F)(F)F)c2)n1)[C@@H]1CC(=O)N(c2ccc([N+](=O)[O-])cn2)C1:
+- 0.26717557251908397
+- 977
+O=C(Nc1cccc(-c2cccc(C(F)(F)F)c2)n1)[C@@H]1CC(=O)N(c2cccc(F)c2)C1:
+- 0.288
+- 622
+O=C(Nc1cccc(-c2cccc(C(F)(F)F)c2)n1)[C@@H]1CC(=O)N(c2cncs2)C1:
+- 0.2682926829268293
+- 770
+O=C(Nc1cccc(-c2cccc(C(F)(F)F)c2)n1)[C@H]1CC(=O)N(c2ccccc2C(F)F)C1:
+- 0.26717557251908397
+- 865
+O=C(Nc1cccc(-c2cccc(C(F)(F)F)n2)n1)[C@@H]1CC(=O)N(Cc2cnc3c(c2)OCCO3)C1:
+- 0.23404255319148937
+- 869
+O=C(Nc1cccc(-c2cccc(C(F)(F)F)n2)n1)[C@@H]1CC(=O)N(c2ccc(CO)cc2)C1:
+- 0.3225806451612903
+- 928
+O=C(Nc1cccc(-c2cccc(C(F)(F)F)n2)n1)[C@@H]1CC(=O)N(c2ccc(OC(F)(F)F)cc2)C1:
+- 0.3053435114503817
+- 882
+O=C(Nc1cccc(-c2cccc(C(F)(F)F)n2)n1)[C@@H]1CC(=O)N(c2cccc(Cl)c2)C1:
+- 0.29838709677419356
+- 896
+O=C(Nc1cccc(-c2ccnc(C(F)(F)F)c2)n1)[C@@H]1CC(=O)N(c2cc(C(F)(F)F)ccn2)C1:
+- 0.2631578947368421
+- 980
+O=C(Nc1cccc(-c2ccnc(C(F)(F)F)c2)n1)[C@@H]1CC(=O)N(c2ccc(C(F)(F)F)cc2)C1:
+- 0.3228346456692913
+- 792
+O=C(Nc1cccc(-c2ccnc(C(F)(F)F)c2)n1)[C@@H]1CC(=O)N(c2ccc(Cl)nc2)C1:
+- 0.3089430894308943
+- 746
+O=C(Nc1cccc(-c2ccnc(C(F)(F)F)c2)n1)[C@@H]1CC(=O)N(c2cccc(Cl)c2Cl)C1:
+- 0.28346456692913385
+- 849
+O=C(Nc1cccc(-c2ccnc(C(F)(F)F)c2)n1)[C@@H]1CC(=O)N(c2ncc(Br)c(F)n2)C1:
+- 0.24427480916030533
+- 893
+O=C(Nc1cccc(-c2ccnc(C(F)(F)F)c2)n1)[C@@H]1CC(=O)N(c2ncccn2)C1:
+- 0.272
+- 857
+O=C(Nc1cccc(-c2ccnc(C(F)(F)F)c2)n1)[C@H]1CC(=O)N(CC(F)(F)F)C1:
+- 0.24390243902439024
+- 752
+O=C(Nc1cccc(-c2ccnc(C(F)(F)F)c2)n1)[C@H]1CC(=O)N(c2ccc(Cl)cc2)C1:
+- 0.3416666666666667
+- 937
+O=C(Nc1cccc(C(F)(F)F)c1)c1ccccc1NC(=O)[C@@H]1CC(=O)N(c2ccc(C(F)(F)F)cc2)C1:
+- 0.2753623188405797
+- 117
+O=C(Nc1cccc(C(F)(F)F)c1)c1ccccc1NC(=O)[C@@H]1CC(=O)N(c2ccc(Cl)cc2C(F)(F)F)C1:
+- 0.22758620689655173
+- 232
+O=C(Nc1cccc(C(F)(F)F)c1)c1ccccc1NC(=O)[C@@H]1CC(=O)N(c2ccc(Cl)cc2F)C1:
+- 0.2391304347826087
+- 221
+O=C(Nc1cccc(C(F)(F)F)c1)c1ccccc1NC(=O)[C@@H]1CC(=O)N(c2ccc(OC(F)(F)F)cc2)C1:
+- 0.2695035460992908
+- 103
+O=C(Nc1cccc(C(F)(F)F)c1)c1ccccc1NC(=O)[C@@H]1CC(=O)N(c2nc3ccccc3s2)C1:
+- 0.23943661971830985
+- 282
+O=C(Nc1cccc(C(F)(F)F)c1)c1ccccc1NC(=O)[C@H]1CC(=O)N(c2cc(Cl)cc(Cl)c2)C1:
+- 0.2302158273381295
+- 267
+O=C(Nc1cccc(C(F)(F)F)c1)c1ccccc1NC(=O)[C@H]1CC(=O)N(c2ccc(C(F)(F)F)cc2)C1:
+- 0.2753623188405797
+- 163
+O=C(Nc1cccc(C(F)(F)F)c1)c1ccccc1NC(=O)[C@H]1CC(=O)N(c2ccc(OC(F)(F)F)cc2)C1:
+- 0.2695035460992908
+- 200
+O=C(Nc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(Cc2cccc(F)c2)C1:
+- 0.26956521739130435
+- 680
+O=C(Nc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2ccc(-c3cc(Cl)cc(C4CC4)n3)cc2)C1:
+- 0.33070866141732286
+- 621
+O=C(Nc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2ccc(-c3ccncc3)cc2)C1:
+- 0.3706896551724138
+- 593
+O=C(Nc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2ccc(-c3cncc(F)c3)cc2)C1:
+- 0.35294117647058826
+- 522
+O=C(Nc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2ccc(-c3cnco3)cc2)C1:
+- 0.3565217391304348
+- 657
+O=C(Nc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2ccc(Br)cc2)C1:
+- 0.32407407407407407
+- 645
+O=C(Nc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2ccc(C(F)(F)F)cc2)C1:
+- 0.30434782608695654
+- 570
+O=C(Nc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2ccc(C(F)F)cc2)C1:
+- 0.30973451327433627
+- 658
+O=C(Nc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2ccc(CF)cc2)C1:
+- 0.3153153153153153
+- 730
+O=C(Nc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2ccc(CN3[C@H](F)C[C@H]4C[C@H]43)cc2)C1:
+- 0.2713178294573643
+- 926
+O=C(Nc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2ccc(CNc3cncc(Cl)c3)cc2)C1:
+- 0.3046875
+- 810
+O=C(Nc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2ccc(Cc3cccc(C(F)(F)F)c3)cc2)C1:
+- 0.3153846153846154
+- 466
+O=C(Nc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2ccc(Cc3ccccc3OC(F)(F)F)cc2)C1:
+- 0.29850746268656714
+- 717
+O=C(Nc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2ccc(Cc3coc(C(F)(F)F)n3)cc2)C1:
+- 0.2824427480916031
+- 440
+O=C(Nc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2ccc(F)cc2)C1:
+- 0.32407407407407407
+- 765
+O=C(Nc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2ccc(Nc3cc(C(F)(F)F)ccn3)cc2)C1:
+- 0.3053435114503817
+- 492
+O=C(Nc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2ccc(OC(F)F)cc2)C1:
+- 0.3017241379310345
+- 435
+O=C(Nc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2ccc(OCC3CCCCC3)cc2)C1:
+- 0.2692307692307692
+- 577
+O=C(Nc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2ccc(OCc3cscc3C(F)(F)F)cc2)C1:
+- 0.2857142857142857
+- 760
+O=C(Nc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2ccc(Sc3ccc(C(F)(F)F)cn3)cc2)C1:
+- 0.3053435114503817
+- 496
+O=C(Nc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2cccc(C(F)(F)F)c2)C1:
+- 0.2711864406779661
+- 507
+O=C(Nc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2cccc(Cl)c2)C1:
+- 0.2882882882882883
+- 618
+O=C(Nc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2ncc(Br)cn2)C1:
+- 0.2222222222222222
+- 909
+O=C(Nc1cccc(C(F)(F)F)n1)[C@H]1CC(=O)N(Cc2ccc3c(c2)CCC3)C1:
+- 0.2540983606557377
+- 530
+O=C(Nc1cccc(C(F)(F)F)n1)[C@H]1CC(=O)N(c2cc([N+](=O)[O-])ccc2Cl)C1:
+- 0.2605042016806723
+- 481
+O=C(Nc1cccc(C(F)(F)F)n1)[C@H]1CC(=O)N(c2ccc(-c3ccc(F)cc3F)cc2)C1:
+- 0.3697478991596639
+- 802
+O=C(Nc1cccc(C(F)(F)F)n1)[C@H]1CC(=O)N(c2ccc(-c3ccccn3)cc2)C1:
+- 0.358974358974359
+- 602
+O=C(Nc1cccc(C(F)(F)F)n1)[C@H]1CC(=O)N(c2ccc(C(F)F)cc2)C1:
+- 0.30973451327433627
+- 927
+O=C(Nc1cccc(C(F)(F)F)n1)[C@H]1CC(=O)N(c2cnsc2)C1:
+- 0.23214285714285715
+- 962
+O=C(Nc1cccc(C(F)(F)F)n1)[C@H]1CC(=O)N(c2ncc(C(F)(F)F)s2)C1:
+- 0.20491803278688525
+- 783
+O=C(Nc1ccccc1)c1ccccc1NC(=O)[C@@H]1CC(=O)N(c2ccc(I)cc2)C1:
+- 0.22137404580152673
+- 72
+O=C(Nc1ccccc1)c1ccccc1NC(=O)[C@@H]1CC(=O)N(c2cccc(F)c2)C1:
+- 0.20300751879699247
+- 83
+O=C(Nc1ccccc1)c1ccccc1NC(=O)[C@@H]1CC(=O)N(c2ccccc2)C1:
+- 0.1791044776119403
+- 75
+O=C(Nc1ccccc1CNc1cccc(C(F)(F)F)c1)[C@H]1CC(=O)N(c2ccc3c(c2)OCO3)C1:
+- 0.2517985611510791
+- 257
+O=C(Nc1ccccc1Cc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2cc(C(F)(F)F)ccc2C(F)(F)F)C1:
+- 0.25
+- 531
+O=C(Nc1ccccc1Cc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2ccc(Br)cc2)C1:
+- 0.3225806451612903
+- 563
+O=C(Nc1ccccc1Cc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2ccc(Cl)cc2)C1:
+- 0.3225806451612903
+- 345
+O=C(Nc1ccccc1Cc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2ccc(OC(F)F)cc2)C1:
+- 0.30303030303030304
+- 543
+O=C(Nc1ccccc1Cc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2cccc(Cl)c2)C1:
+- 0.29133858267716534
+- 354
+O=C(Nc1ccccc1Nc1cccc(C(F)(F)F)c1)[C@@H]1CC(=O)N(c2ccc(NCc3cn[nH]c3)cc2)C1:
+- 0.2708333333333333
+- 306
+O=C(Nc1ccccc1Sc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(Cc2cc(Cl)cc(Cl)c2)C1:
+- 0.2518518518518518
+- 687
+O=C(Nc1ccccc1Sc1cccc(C(F)(F)F)n1)[C@@H]1CC(=O)N(c2ccc(Cl)cc2)C1:
+- 0.3225806451612903
+- 606
+O=C(Nc1ccccc1Sc1cccc(C(F)(F)F)n1)[C@@H]1C[C@@H](C(=O)Nc2ccccc2-c2cc[nH]n2)NC1=O:
+- 0.23333333333333334
+- 631
+O=C(Nc1ccccc1Sc1cccc(C(F)(F)F)n1)[C@H]1CC(=O)N(c2ccc3scnc3c2)C1:
+- 0.2857142857142857
+- 493
+O=C(Nc1ccccc1Sc1ccnc(C(F)(F)F)c1)[C@@H]1CC(=O)N(c2ccc(Br)cc2)C1:
+- 0.3225806451612903
+- 536
+O=C(Nc1nc[nH]n1)c1cccnc1Nc1cccc(F)c1:
+- 0.17391304347826086
+- 8
+O=C(O)Cc1ccc(N2C[C@H](C(=O)Nc3ccccc3C(=O)Nc3ccc(C(F)(F)F)cc3F)CC2=O)cc1:
+- 0.2695035460992908
+- 154
+O=C([C@H](Oc1ccc(-c2ccc(Cl)nc2)cc1)c1ccccc1)N1CCCC1:
+- 0.224
+- 35
+O=C([C@H](Oc1ccc(-c2cn[nH]c2)cc1)c1ccccc1)N1CCCC1:
+- 0.2032520325203252
+- 34
+O=C1CC(CN2CCC(C(=O)Nc3cccc(-c4ccnc(C(F)(F)F)c4)n3)CC2)C1:
+- 0.234375
+- 745
+'[3*]=Nc1cccc(NC(=O)[C@@H]2CC(=O)N(c3ccc(C)cc3)C2)n1':
+- 0.28703703703703703
+- 640

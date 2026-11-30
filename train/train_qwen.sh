@@ -10,11 +10,11 @@ model="qwenatom"
 # model="../models/qwen/stage2_chembl_opt_train"
 # model="stage1_final_train"
 # model='stage1_final_train+stage15_chembl_pred_train'
-# datas=('train_drd_qed_frag')
 # datas=('stage2_final_shufflefrag_train')
-# datas=('stage2_fianl_train')
+# datas=('stage2_sme_multiturn_train')
 # datas=('train_drd_qed_frag')
-datas=('stage1_final_train')
+datas=('stage2_smeorigin_train')
+# datas=('stage1_final_train')
 # For stage1
 # datas=('stage1_final_train')
 # For stage2
@@ -22,7 +22,7 @@ datas=('stage1_final_train')
 
 
 [ -z "${MLP_WORKER_0_HOST}" ] && MLP_WORKER_0_HOST=127.0.0.1 # master IP address
-[ -z "${MLP_WORKER_0_PORT}" ] && MLP_WORKER_0_PORT=1253 # master port number
+[ -z "${MLP_WORKER_0_PORT}" ] && MLP_WORKER_0_PORT=$(python -c 'import socket; s=socket.socket(); s.bind(("", 0)); print(s.getsockname()[1]); s.close()') # master port number
 [ -z "${MLP_ROLE_INDEX}" ] && MLP_ROLE_INDEX=0 # current worker index
 [ -z "${MLP_WORKER_NUM}" ] && MLP_WORKER_NUM=1 # t
 
@@ -47,9 +47,10 @@ echo "DISTRIBUTED_ARGS: ${DISTRIBUTED_ARGS}"
 for data in "${datas[@]}"
 do
     echo "Processing ${data}"
-    data_path="../sme_data/leakage_free_v3/${data}.json"
-    output_dir="../models/qwen/clean${model}+${data}"
+    data_path="../sme_data/${data}.json"
+    output_dir="../models/qwen/${model}+${data}"
     model_dir="../models/qwen/${model}"
+    CUDA_VISIBLE_DEVICES=2 \
     torchrun ${DISTRIBUTED_ARGS} \
         train_qwen.py \
         --wandb_offline True \
@@ -59,9 +60,9 @@ do
         --output_dir $output_dir \
         --data_path $data_path \
         --num_train_epochs 3 \
-        --per_device_train_batch_size 2\
+        --per_device_train_batch_size 4\
         --per_device_eval_batch_size 1 \
-        --gradient_accumulation_steps 4 \
+        --gradient_accumulation_steps 1 \
         --save_strategy steps \
         --save_steps 5000 \
         --save_total_limit 20 \
@@ -71,7 +72,6 @@ do
         --lr_scheduler_type "cosine" \
         --logging_steps 10 \
         --tf32 True \
-        --deepspeed "ds_config.json" \
         --save_only_model True\
         # --data_path "/home/user/workspace/Prompt-MolOpt/sme_opt_utils/data/stage1/${property}_train.json"
 done

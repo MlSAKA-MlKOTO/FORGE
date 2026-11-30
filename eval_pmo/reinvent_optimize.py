@@ -83,7 +83,7 @@ class MolPool:
         self.max_size = max_size
         self.entries = {}  # smiles -> score
         self.pair_history = []  # list of {src_smi, tgt_smi, frag_src, frag_tgt, score}
-
+        self.whole_history = []
     def add(self, smiles_list, scores):
         for smi, sc in zip(smiles_list, scores):
             if smi not in self.entries or sc > self.entries[smi]:
@@ -94,14 +94,16 @@ class MolPool:
 
     def add_pair(self, src_smi, tgt_smi, frag_src, frag_tgt, src_score, score):
         """Record a successful modification with before/after scores."""
-        self.pair_history.append({
+        pair={
             "src_smi": src_smi,
             "tgt_smi": tgt_smi,
             "frag_src": frag_src,
             "frag_tgt": frag_tgt,
             "src_score": src_score,
             "score": score,
-        })
+        }
+        self.pair_history.append(pair)
+        self.whole_history.append(pair)
         # Keep sorted by score, deduplicate by tgt_smi
         seen = {}
         for p in self.pair_history:
@@ -516,7 +518,9 @@ def reinvent_optimize(agent, prior, tokenizer, oracle, config):
     print(f"Bootstrap: {len(pool)} molecules from ZINC, max_score={max_score:.4f}")
 
     micro_bs = rc.get("micro_batch_size", 4)
-
+    n_repeat=0
+    n_all=0
+    n_none=0
     while not oracle.finish:
         agent.eval()
         batch_size = config["generation_batch_size"]
@@ -574,14 +578,20 @@ def reinvent_optimize(agent, prior, tokenizer, oracle, config):
         molecules = []  # (smi, prompt, completion, query_smi, frag_src, frag_tgt)
         mol_prompts = []
         mol_completions = []
+
+
         for i, text in enumerate(output_texts):
             # Parse Result SMILES directly from model output
             smi = parse_result_smiles(text)
+            n_all+=1
             if smi is None:
+                n_none+=1
                 continue
             if smi in oracle.mol_buffer:
+                n_repeat+=1
                 continue
             if any(s == smi for s, _, _, _, _, _ in molecules):
+                n_repeat+=1
                 continue
 
             # Also parse modification for pair history (optional, best-effort)
@@ -767,6 +777,11 @@ def reinvent_optimize(agent, prior, tokenizer, oracle, config):
         gc.collect()
         torch.cuda.empty_cache()
 
+    print('statistic',n_all,n_repeat,n_none)
+    import json
+    with open('whole_history.jsonl', "a", encoding="utf-8") as f:
+        for item in pool.whole_history:
+            f.write(json.dumps(item, ensure_ascii=False) + "\n")
     file.close()
 
 
