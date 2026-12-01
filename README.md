@@ -58,6 +58,8 @@ pip install accelerate pydantic anthropic openai
 pip install unimol-tools
 pip install tokenizers datasets
 pip install ijson PyYAML huggingface_hub
+
+git clone https://github.com/wzxxxx/Prompt-MolOpt.git repos/Prompt-MolOpt
 ```
 
 
@@ -168,37 +170,15 @@ python ./make_data/build_stage2_chembl_opt_data.py
 
 ### Leakage Filtering and Release Training Data
 
-After constructing the source pools, we apply the following filtering and
-verification steps before assembling the final training sets:
+Before assembling the final training sets, we apply five leakage-prevention and verification steps:
 
-1. **Freeze benchmark exclusions.** Resolve benchmark targets to ChEMBL target
-   IDs using target names and component gene symbols, including related target
-   entries. Collect reference molecules from PMO oracles, lead-optimization
-   starting molecules, and the fixed downstream test sets configured in
-   `make_data/rebuild_leakage_free.py`. Save these exclusions in a shared
-   `exclusion_manifest.json` before rebuilding either stage.
-2. **Filter the ChEMBL MMP pool.** Remove pairs whose target ID is excluded or
-   whose source or target molecule matches an excluded structure. Structure
-   matching canonicalizes the largest molecular fragment without stereochemistry,
-   so stereoisomers of an excluded parent are excluded as well.
-3. **Verify fragment replacements.** For Stage 2, check that the unchanged context
-   plus the source/replacement fragments reconstruct the recorded source/target
-   molecules. The v5 ChEMBL rebuild aligns target traversal while preserving
-   target stereochemistry. SME verification assigns matching attachment labels;
-   failed transitions are removed and trajectories split into contiguous valid
-   segments before multi-turn examples are built.
-4. **Filter the assembled examples again.** Reject an entire training example
-   when any complete molecule in its instruction, answer, or in-context
-   demonstrations matches the frozen structure exclusions. Apply this check to
-   the final Stage 1, Stage 2, and multi-turn training sets.
-5. **Audit the final outputs.** Check the retained MMP pool and final training
-   examples against the exclusions, record removal counts and verification
-   results, and compute SHA-256 hashes of the final training files.
+1. Freeze exclusions. Map benchmark targets to ChEMBL IDs (including related entries) and collect all reference molecules from PMO oracles, lead-optimization starting points, and downstream test sets into a shared exclusion manifest.
 
-This policy excludes the configured target IDs and exact parent structures;
-it does not impose a scaffold split. The v5 Stage 2 rebuild reuses the frozen
-v4 exclusion manifest and filtered MMP pool so all variants use the same
-holdouts.
+2. Filter the MMP pool. Remove pairs matching excluded targets or structures, using stereochemistry-agnostic canonicalization of the largest fragment so stereoisomers are also excluded.
+
+3. Verify fragment edits. For Stage 2, ensure context-plus-fragment reconstruction matches the recorded molecules (preserving target stereochemistry) with valid attachment labels; remove failed transitions and split trajectories into contiguous valid segments for multi-turn construction.
+
+4. Re-filter training examples. Drop any Stage 1, Stage 2, or multi-turn example containing an excluded molecule in its instruction, answer, or in-context demonstrations.
 
 Run from the repository root after preparing the source pools described above:
 
@@ -217,20 +197,6 @@ python make_data/rebuild_stage2_v5.py chembl
 python make_data/rebuild_stage2_v5.py sme
 python make_data/rebuild_stage2_v5.py assemble
 ```
-
-Stage 1 uses `sme_data/leakage_free_v4/stage1_clean_train.json`. Stage 2 uses
-`sme_data/leakage_free_v5/stage2_clean_train.json`, with
-`stage2_sme_multiturn_clean_train.json` for Prompt-MolOpt fine-tuning;
-`nofrag` and `shufflefrag` variants are ablations. Configure the training
-script to select these files. The current `train/train_qwen.sh` contains
-experiment-specific defaults.
-
-Filtering uses target IDs and canonical largest-fragment structures without
-stereochemistry; all complete molecules in instructions, answers, and
-demonstrations are checked. This is an exact parent-structure exclusion, not
-a scaffold split. Keep `exclusion_manifest.json`, filter counts,
-`verification.json`, and `sha256.json` with the released dataset. The scripts
-refuse to overwrite outputs; use their `--help` options when resuming phases.
 
 ### Legacy Data Aggregation
 
@@ -260,8 +226,8 @@ bash train_qwen.sh
 ```
 
 The backbone training includes:
-- **Stage 1** (~2M samples): Fragment ranking, decomposition, vulnerability prediction, ICL ranking; using `leakage_free_v4/stage1_clean_train.json`
-- **Stage 2**: SME+ trajectories (5 ADMET properties) + ChEMBL MMPs; using `leakage_free_v5/stage2_clean_train.json`
+- **Stage 1** (~2M samples): Fragment ranking, decomposition, vulnerability prediction, ICL ranking; using `stage1_clean_train.json`
+- **Stage 2**: SME+ trajectories (5 ADMET properties) + ChEMBL MMPs; using `stage2_clean_train.json`
 
 
 ### Benchmark-Specific Fine-tuning
@@ -270,18 +236,18 @@ For specific benchmarks, continue training from the backbone:
 
 **Prompt-MolOpt** (multi-turn trajectories):
 Fine-tune on multi-turn SME+ data
-using `leakage_free_v5/stage2_sme_multiturn_clean_train.json`
+using `stage2_sme_multiturn_clean_train.json`
 See train_qwen.sh for configuration
 
 
 **ChemCOTBench** (extract pairs from official training set):
 Extract fragment replacements from 5k training pairs
-using train_chemcot_frag.json
+using `train_chemcot_frag.json`
 Fine-tune in modification format without external data
 
 **QEDDRD2** (extract pairs from official training set):
 Extract fragment replacements from 272k training pairs
-using train_drd_qed_frag.json
+using `train_drd_qed_frag.json`
 Fine-tune in modification format without external data
 
 ## Evaluation
@@ -292,56 +258,8 @@ Prompt-MolOpt generation and mean/std aggregation protocol.
 
 ### 1. Prompt-MolOpt (Similarity-Constrained ADMET Optimization, need SFT)
 
-Evaluate ESOL, BBBP, hERG, lipop, and Mutagenicity at similarity constraints
-δ = 0.0, 0.4, and 0.6. Run from the repository root with a checkpoint fine-tuned
-on the multi-turn data described above. In the example below,
-`models/qwen/FORGE-MolOpt` is the local path to that fine-tuned checkpoint;
-replace it with your checkpoint path. The released backbone is downloaded to
-`models/qwen/FORGE-0.6B` by the command above.
-
-Clone the upstream Prompt-MolOpt repository from the repository root:
-
-```bash
-git clone https://github.com/wzxxxx/Prompt-MolOpt.git repos/Prompt-MolOpt
-```
-
-`repos/` is kept as a dependency directory; its subdirectories are ignored by
-Git. Follow the upstream setup instructions for any required oracle weights
-and result assets.
-
-The evaluator also requires the original Prompt-MolOpt assets under
-`repos/Prompt-MolOpt/`: the SME oracle checkpoints in `checkpoints/sme/`,
-`result/hyperparameter_{TASK}.pkl`, and
-`result/Prompt_MolOpt_ADMET_result_all_pred.csv`.
-The default test set is
-`sme_data/single_opt_test_originpromptmolopt.json` (10,485 examples in the
-current experiment). Use the same `--test-set` for generation and aggregation
-when evaluating another test set.
-
-```bash
-# Generate and score seeds 0–4; save one CSV per seed plus raw generations.
-CUDA_VISIBLE_DEVICES=0 python -m eval_molopt.run \
-  --model-path models/qwen/FORGE-MolOpt \
-  --test-set sme_data/single_opt_test_originpromptmolopt.json
-
-# Aggregate the saved runs and the Prompt-MolOpt baseline; no LLM loading.
-python -m eval_molopt.summarize \
-  --results molopt_results/FORGE-MolOpt[0-4].csv \
-  --test-set sme_data/single_opt_test_originpromptmolopt.json \
-  --baseline repos/Prompt-MolOpt/result/Prompt_MolOpt_ADMET_result_all_pred.csv
-```
-
-Results are saved to `molopt_results/summary/per_run.csv` and `mean_std.csv`.
-Success rates use all test examples for each task as the denominator, including
-failed generations. Standard deviation defaults to sample std (`ddof=1`);
-`--ddof 0` selects population std. FORGE mean/std is computed across generation
-seeds. The baseline's five output columns are beam-search candidate ranks, so
-its mean/std is computed across candidate columns, not independent seed runs;
-the `unit` field distinguishes these in the output.
-
-The root `python eval_molopt.py` entry point remains supported. See
-[the MolOpt evaluation guide](eval_molopt/README.md) for success criteria,
-threshold conventions, and all command options.
+See
+[the MolOpt evaluation guide](eval_molopt/README.md) for detail.
 
 ### 2. PMO-1K (Black-Box Oracle Optimization, OOD)
 

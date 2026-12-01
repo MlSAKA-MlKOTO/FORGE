@@ -13,16 +13,10 @@ and SME oracle environment, the FORGE checkpoint, and the original
 `repos/Prompt-MolOpt/{result,checkpoints/sme}` assets. Aggregating FORGE CSVs
 requires only NumPy/pandas; aggregating the baseline also requires RDKit.
 
-Clone the upstream dependency from the repository root and follow its setup
-instructions for the oracle checkpoints and result assets:
-
-```bash
-git clone https://github.com/wzxxxx/Prompt-MolOpt.git repos/Prompt-MolOpt
-```
 
 ```bash
 # Five independent generation seeds (0..4); CUDA_VISIBLE_DEVICES selects the GPU.
-CUDA_VISIBLE_DEVICES=0 python -m eval_molopt.run --model-path models/qwen/FORGE-MolOpt
+CUDA_VISIBLE_DEVICES=0 python -m eval_molopt.run --model-path models/qwen/YourFinetunedModel
 
 # A single model's runs. Quote nothing around the glob so the shell expands it.
 python -m eval_molopt.summarize \
@@ -71,17 +65,3 @@ multi-task rows are excluded. Each `opt smi 1` … `opt smi 5` column is one can
 (`n_best=5`), not an independent seed run. Baseline mean/std describes variation
 across these five candidate columns; FORGE mean/std describes variation across
 generation seeds. The output `unit` column makes this distinction explicit.
-
-Outputs under `molopt_results/summary/`:
-
-- `per_run.csv`: per-seed or per-candidate-column successes, denominators, and rates.
-- `mean_std.csv`: mean and standard deviation across values for each model/task/constraint.
-
-CSV rates are fractions; printed rates are percentages. Standard deviation is
-sample std (`ddof=1`); use `--ddof 0` for population std. A single run gives
-`n_values=1` and undefined sample std (`NaN`). Different model filename prefixes
-are grouped separately, so incomplete experiments are visible.
-
-```bash
-python -m unittest eval_molopt.test_metrics -v
-```
