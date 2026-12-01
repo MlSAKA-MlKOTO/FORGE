@@ -35,6 +35,8 @@ pydantic==2.12.5
 pydantic-settings==2.13.1
 
 # Data processing
+ijson>=3.2
+PyYAML>=6.0
 pandas==2.3.3
 numpy==1.26.4
 scipy==1.15.3

@@ -3,15 +3,15 @@ __pycache__/
 .vscode/
 sme_data/
 models/
-./fragment_decoupling_analysis/models_chemberta
-./fragment_decoupling_analysis/data
-./fragment_decoupling_analysis/exp
-./fragment_decoupling_analysis/figures
-./deprecated
+/fragment_decoupling_analysis/models_chemberta
+/fragment_decoupling_analysis/data
+/fragment_decoupling_analysis/exp
+/fragment_decoupling_analysis/figures
+/deprecated
 */deprecated
-./old
-./eval_pmo/result
-./audit_results
+/old
+/eval_pmo/result
+/audit_results
 .claude
 analysis/
 chembl_36
@@ -23,13 +23,17 @@ _mol-opt/
 Prompt-MolOpt
 mymcts/
 paperwork/
-repos/
+molopt_results/
+eval_pmo/result/
+# Keep the dependency directory; cloned repositories stay local.
+/repos/*/
 property_prediction/
 cache
 *.out
 *.pkl
 *.csv
 *.json
+*.jsonl
 # C extensions
 
 /paperwork2
@@ -228,3 +232,33 @@ cython_debug/
 chrometrace-*
 
 10BT
+
+# Release hygiene: generated results and local-only tools
+/.release_cleanup/
+/.agents/
+/.codex/
+/.aws/
+/eval_chemcotbench/logs/
+/eval_stage1/results/
+/eval_lead/results/
+/fragment_decoupling_analysis/results/
+/MOLLEO/**/results_*.yaml
+/rsync.sh
+/upload.py
+/uploaddata.py
+/upload.ipynb
+/* copy*.ipynb
+/make_data/given_pair.ipynb
+/make_data/test_data.ipynb
+/smep/test_frag.ipynb
+/smep/test_sme.ipynb
+/train/testtok.ipynb
+/MOLLEO/single_objective/test.ipynb
+/fragment_decoupling_analysis/reviewer_response_vr.md
+/eval_pmo/modification_consistency_sample_report.md
+
+# Keep reproducibility configs and fixed evaluation inputs visible.
+!/train/ds_config.json
+!/train/fsdp_config.json
+!/eval_chemcotbench/test_chemcot_frag_addition.json
+!/eval_lead/docking/actives.csv
